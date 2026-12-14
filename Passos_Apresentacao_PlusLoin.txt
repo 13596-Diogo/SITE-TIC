@@ -1,0 +1,11 @@
+PLUS LOIN - ABRIR O SITE
+
+1. Abrir o XAMPP Control Panel
+2. Carregar em Start no Apache e no MySQL (ficam verdes)
+3. No Chrome escrever: localhost/plus-loin/
+4. Base de dados: localhost/phpmyadmin -> plusloin
+
+Admin: ana@exemplo.pt / Exemplo123
+
+Reembolso (phpMyAdmin -> SQL):
+CALL reembolsar_pagamento('PL-2026-000004', NULL);

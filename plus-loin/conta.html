@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Definições da conta: perfil, plano, pagamentos, segurança e privacidade.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="A minha conta | Plus Loin">
+    <meta property="og:description" content="Definições da conta: perfil, plano, pagamentos, segurança e privacidade.">
+    <meta property="og:locale" content="pt_PT">
+    <title>A minha conta | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="js/plano.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <!-- Definições da conta -->
+    <script src="js/conta.js" defer></script>
+</head>
+<body>
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html#linguas">Línguas</a>
+                <a href="index.html#niveis">Níveis</a>
+                <a href="index.html#como-funciona">Como funciona</a>
+                <a href="index.html#faq">Perguntas</a>
+                <a href="progresso.html">O meu progresso</a>
+                <a href="sobre.html">Sobre o projeto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="index.html">Início</a> <span>/</span> A minha conta</nav>
+                <h1>A minha conta</h1>
+                <p>O teu perfil, o teu plano, os pagamentos e a privacidade.</p>
+            </div>
+        </section>
+
+        <section class="secao secao-conta">
+            <div class="container">
+                <div class="cartao aviso-servidor" id="sem-servidor" hidden>
+                    <span class="checkout-sucesso-icone" aria-hidden="true">🔌</span>
+                    <h2>A base de dados não está ligada</h2>
+                    <p class="aviso-motivo" id="sem-servidor-motivo">As contas são guardadas numa base de dados MySQL, por isso é preciso abrir o site através do XAMPP:</p>
+                    <ol class="lista-passos">
+                        <li>Copia a pasta <code>plus-loin</code> para <code>C:\xampp\htdocs</code>.</li>
+                        <li>Abre o <strong>XAMPP Control Panel</strong> e carrega em <strong>Start</strong> no <strong>Apache</strong> e no <strong>MySQL</strong>.</li>
+                        <li>Na primeira vez, abre <a href="http://localhost/plus-loin/instalar.php">localhost/plus-loin/instalar.php</a> e cria a base de dados.</li>
+                        <li>Depois abre o site em <a href="http://localhost/plus-loin/">localhost/plus-loin</a>.</li>
+                    </ol>
+                    <p class="texto-suave pequeno">Sem o XAMPP, o resto do site funciona na mesma, mas o plano fica guardado só neste navegador.</p>
+                </div>
+
+                <div class="definicoes" id="definicoes" hidden>
+                    <!-- Menu lateral -->
+                    <nav class="definicoes-menu cartao" aria-label="Definições da conta">
+                        <div class="definicoes-perfil">
+                            <span class="avatar avatar-pequeno" id="def-avatar">?</span>
+                            <div><strong id="def-nome">—</strong><span class="texto-suave pequeno" id="def-email">—</span></div>
+                        </div>
+                        <a href="#perfil" class="ativo" data-aba="perfil">👤 Perfil</a>
+                        <a href="#plano" data-aba="plano">⭐ O meu plano</a>
+                        <a href="#pagamentos" data-aba="pagamentos">🧾 Pagamentos</a>
+                        <a href="#seguranca" data-aba="seguranca">🔒 Segurança</a>
+                        <a href="#privacidade" data-aba="privacidade">🛡️ Privacidade</a>
+                        <a href="admin.html" class="definicoes-admin" id="def-admin" hidden>📊 Base de dados (admin)</a>
+                        <button type="button" class="link-botao definicoes-sair" id="def-sair">Terminar sessão</button>
+                    </nav>
+
+                    <div class="definicoes-conteudo">
+                        <!-- Perfil -->
+                        <section class="cartao aba" id="aba-perfil" aria-labelledby="t-perfil">
+                            <h2 id="t-perfil">Perfil</h2>
+                            <form id="form-perfil" class="def-form">
+                                <div class="campo">
+                                    <label for="perfil-nome">Nome</label>
+                                    <input type="text" id="perfil-nome" maxlength="80" required>
+                                </div>
+                                <div class="campo">
+                                    <label for="perfil-email">Email</label>
+                                    <input type="email" id="perfil-email" readonly>
+                                </div>
+                                <div class="campo">
+                                    <label for="perfil-lingua">Língua que estou a aprender</label>
+                                    <select id="perfil-lingua">
+                                        <option value="">— Escolher —</option>
+                                        <option value="ingles">Inglês</option>
+                                        <option value="frances">Francês</option>
+                                        <option value="espanhol">Espanhol</option>
+                                        <option value="alemao">Alemão</option>
+                                        <option value="italiano">Italiano</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="botao botao-primario botao-pequeno">Guardar alterações</button>
+                                <p class="codigo-mensagem" id="perfil-msg" aria-live="polite"></p>
+                            </form>
+                            <dl class="def-dados">
+                                <div><dt>Membro desde</dt><dd id="perfil-desde">—</dd></div>
+                                <div><dt>Último início de sessão</dt><dd id="perfil-login">—</dd></div>
+                                <div><dt>Tipo de conta</dt><dd id="perfil-papel">—</dd></div>
+                                <div><dt>Progresso nos estudos</dt><dd>☁️ Guardado na conta</dd></div>
+                            </dl>
+                        </section>
+
+                        <!-- Plano -->
+                        <section class="cartao aba" id="aba-plano" aria-labelledby="t-plano" hidden>
+                            <h2 id="t-plano">O meu plano</h2>
+                            <div class="plano-atual-caixa" id="plano-caixa"></div>
+                        </section>
+
+                        <!-- Pagamentos -->
+                        <section class="cartao aba" id="aba-pagamentos" aria-labelledby="t-pag" hidden>
+                            <h2 id="t-pag">Pagamentos</h2>
+                            <p class="texto-suave">Todos os pagamentos registados na base de dados para a tua conta.</p>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Data</th><th>Descrição</th><th>Método</th><th>Fatura</th><th>Estado</th><th class="num">Valor</th><th><span class="sr-only">Ações</span></th></tr></thead>
+                                    <tbody id="pag-linhas"></tbody>
+                                </table>
+                            </div>
+                            <p class="texto-suave" id="pag-vazio" hidden>Ainda não fizeste nenhum pagamento.</p>
+                            <p class="codigo-mensagem" id="pag-msg" aria-live="polite"></p>
+                            <p class="texto-suave pequeno">Pagamentos simulados, sem valor fiscal. Tens 14 dias depois da compra para pedir o reembolso.</p>
+                        </section>
+
+                        <!-- Segurança -->
+                        <section class="cartao aba" id="aba-seguranca" aria-labelledby="t-seg" hidden>
+                            <h2 id="t-seg">Segurança</h2>
+                            <form id="form-pp" class="def-form">
+                                <div class="campo">
+                                    <label for="pp-atual">Palavra-passe atual</label>
+                                    <input type="password" id="pp-atual" autocomplete="current-password" required>
+                                </div>
+                                <div class="campo">
+                                    <label for="pp-nova">Nova palavra-passe</label>
+                                    <input type="password" id="pp-nova" autocomplete="new-password" minlength="8" required>
+                                </div>
+                                <button type="submit" class="botao botao-primario botao-pequeno">Mudar a palavra-passe</button>
+                                <p class="codigo-mensagem" id="pp-msg" aria-live="polite"></p>
+                            </form>
+                            <p class="texto-suave pequeno">Ao mudares a palavra-passe, as sessões abertas noutros navegadores são terminadas. Depois de 5 palavras-passe erradas seguidas, o início de sessão fica bloqueado 15 minutos.</p>
+
+                            <h3 class="def-subtitulo">Últimos inícios de sessão</h3>
+                            <p class="texto-suave pequeno">Se vires um início de sessão que não reconheces, muda já a palavra-passe.</p>
+                            <ul class="lista-sessoes" id="seg-sessoes"></ul>
+
+                            <h3 class="def-subtitulo">Atividade da conta</h3>
+                            <ul class="lista-atividade" id="seg-atividade"></ul>
+                        </section>
+
+                        <!-- Privacidade (RGPD) -->
+                        <section class="cartao aba" id="aba-privacidade" aria-labelledby="t-priv" hidden>
+                            <h2 id="t-priv">Privacidade e os teus dados</h2>
+                            <p class="texto-suave">De acordo com o RGPD, tens direito a aceder aos teus dados, levá-los contigo e apagá-los.</p>
+                            <div class="def-bloco">
+                                <h3>📦 Descarregar os meus dados</h3>
+                                <p class="texto-suave">Um ficheiro JSON com a tua conta, os planos, os pagamentos, as faturas, o progresso, os inícios de sessão e a atividade.</p>
+                                <a href="api/index.php/exportar" class="botao botao-contorno botao-pequeno" download>Descarregar</a>
+                            </div>
+                            <div class="def-bloco def-perigo">
+                                <h3>🗑️ Apagar a conta</h3>
+                                <p class="texto-suave">Apaga a conta, os planos, os pagamentos, as faturas e o progresso da base de dados. Não pode ser desfeito.</p>
+                                <form id="form-apagar" class="codigo-form">
+                                    <label for="apagar-pp" class="sr-only">Palavra-passe</label>
+                                    <input type="password" id="apagar-pp" placeholder="Confirma com a palavra-passe" autocomplete="current-password">
+                                    <button type="submit" class="botao botao-perigo botao-pequeno">Apagar conta</button>
+                                </form>
+                                <p class="codigo-mensagem" id="apagar-msg" aria-live="polite"></p>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="index.html#linguas" class="botao botao-primario botao-pequeno">Escolher uma língua</a>
+                </div>
+                <div>
+                    <h4>Línguas</h4>
+                    <ul>
+                        <li><a href="ingles/index.html"><img src="img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a></li>
+                        <li><a href="frances/index.html"><img src="img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a></li>
+                        <li><a href="espanhol/index.html"><img src="img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a></li>
+                        <li><a href="alemao/index.html"><img src="img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a></li>
+                        <li><a href="italiano/index.html"><img src="img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="index.html#niveis">Os níveis do QECR</a></li>
+                        <li><a href="index.html#como-funciona">Como funciona</a></li>
+                        <li><a href="index.html#faq">Perguntas frequentes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="planos.html">Planos e preços</a></li>
+                        <li><a href="conta.html">A minha conta</a></li>
+                        <li><a href="progresso.html">O meu progresso</a></li>
+                        <li><a href="sobre.html">Sobre o projeto</a></li>
+                        <li><a href="sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Podcasts, vídeos e textos autênticos em italiano, com exercícios.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Compreensão oral e escrita — Italiano | Plus Loin">
+    <meta property="og:description" content="Podcasts, vídeos e textos autênticos em italiano, com exercícios.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Compreensão oral e escrita — Italiano | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="../js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="../js/plano.js" defer></script>
+    <script src="../js/api.js" defer></script>
+    <script src="../js/main.js" defer></script>
+</head>
+<body data-lingua="italiano" data-lingua-codigo="it" data-lingua-nome="Italiano">
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="../planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="../entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Seletor de língua -->
+            <details class="seletor-lingua">
+                <summary aria-label="Mudar de língua"><img src="../img/bandeiras/it.svg" alt="" class="bandeira seletor-bandeira" width="21" height="14"> <span class="seletor-nome">Italiano</span></summary>
+                <div class="seletor-lista">
+                    <p class="seletor-titulo">Mudar de língua</p>
+                    <a href="../ingles/compreensao.html"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a>
+                    <a href="../frances/compreensao.html"><img src="../img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a>
+                    <a href="../espanhol/compreensao.html"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a>
+                    <a href="../alemao/compreensao.html"><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a>
+                    <a href="../italiano/compreensao.html" class="atual" aria-current="true"><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a>
+                    <a href="../index.html" class="seletor-todas">← Ver todas as línguas</a>
+                </div>
+            </details>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="teste-nivel.html">Teste de nível</a>
+                <a href="exercicios.html">Exercícios</a>
+                <a href="gramatica.html">Gramática</a>
+                <a href="vocabulario.html">Vocabulário</a>
+                <a href="compreensao.html" class="ativo" aria-current="page">Compreensão</a>
+                <a href="escrita-conversacao.html">Escrita e oral</a>
+                <a href="exames.html">Exames</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="../index.html">Línguas</a> <span>/</span> <a href="index.html"><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a> <span>/</span> Compreensão oral e escrita</nav>
+                <h1>Compreensão oral e escrita</h1>
+                <p>Podcasts, vídeos e textos autênticos em italiano, com exercícios.</p>
+            </div>
+        </section>
+
+        <!-- ========== COMPREENSÃO ORAL ========== -->
+        <section class="secao">
+            <div class="container">
+                <span class="sobretitulo">Compreensão oral</span>
+                <h2>Podcasts e vídeos recomendados</h2>
+                <p class="subtitulo-secao">Fontes gratuitas e fiáveis em italiano, criadas para falantes nativos ou para estudantes. Os links abrem num novo separador.</p>
+
+                <div class="grelha grelha-3">
+                    <article class="cartao">
+                        <p class="recurso-tipo">🎙️ Podcast</p>
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b1">B1</span> <span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span>
+                        </div>
+                        <h3 lang="it">Podcast Italiano</h3>
+                        <p class="recurso-fonte">Davide Gemello</p>
+                        <p class="texto-suave">Episódios em italiano claro sobre cultura e língua, com transcrições.</p>
+                        <a href="https://www.podcastitaliano.com" class="cartao-link link-externo" target="_blank" rel="noopener">Ouvir o Podcast Italiano</a>
+                    </article>
+                    <article class="cartao">
+                        <p class="recurso-tipo">🎙️ Rádio</p>
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span> <span class="etiqueta etiqueta-c2">C2</span>
+                        </div>
+                        <h3 lang="it">RaiPlay Sound</h3>
+                        <p class="recurso-fonte">Rai</p>
+                        <p class="texto-suave">Podcasts e programas de rádio da rádio pública italiana.</p>
+                        <a href="https://www.raiplaysound.it" class="cartao-link link-externo" target="_blank" rel="noopener">Ouvir na RaiPlay Sound</a>
+                    </article>
+                    <article class="cartao">
+                        <p class="recurso-tipo">📺 Televisão</p>
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span> <span class="etiqueta etiqueta-c2">C2</span>
+                        </div>
+                        <h3 lang="it">RaiPlay</h3>
+                        <p class="recurso-fonte">Rai</p>
+                        <p class="texto-suave">Séries, documentários e programas da televisão pública italiana.</p>
+                        <a href="https://www.raiplay.it" class="cartao-link link-externo" target="_blank" rel="noopener">Ver na RaiPlay</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== COMPREENSÃO ESCRITA (um texto por nível) ========== -->
+        <section class="secao secao-alt" id="leitura">
+            <div class="container">
+                <span class="sobretitulo">Compreensão escrita</span>
+                <h2>Lê e responde</h2>
+                <p class="subtitulo-secao">Um texto autêntico em italiano para cada nível, com perguntas. Escolhe o teu nível.</p>
+
+                <div class="separadores" role="tablist" aria-label="Escolher o nível do texto">
+                    <button type="button" class="separador ativo" role="tab" aria-selected="true" aria-controls="texto-b1" id="sep-b1"><span class="etiqueta etiqueta-b1">B1</span> <span>Il mio primo mese a Torino</span></button>
+                    <button type="button" class="separador" role="tab" aria-selected="false" aria-controls="texto-b2" id="sep-b2"><span class="etiqueta etiqueta-b2">B2</span> <span>Venezia e il turismo di massa</span></button>
+                    <button type="button" class="separador" role="tab" aria-selected="false" aria-controls="texto-c1" id="sep-c1"><span class="etiqueta etiqueta-c1">C1</span> <span>Elogio del viaggio lento</span> <span class="sep-premium" data-so-gratuito title="Premium">⭐</span></button>
+                    <button type="button" class="separador" role="tab" aria-selected="false" aria-controls="texto-c2" id="sep-c2"><span class="etiqueta etiqueta-c2">C2</span> <span>Elogio della noia</span> <span class="sep-premium" data-so-gratuito title="Premium">⭐</span></button>
+                </div>
+
+                <div class="painel-texto duas-colunas alinhar-topo" id="texto-b1" role="tabpanel" aria-labelledby="sep-b1">
+                    <article class="cartao texto-leitura" lang="it" id="texto-leitura-b1">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b1">B1</span>
+                            <span class="etiqueta etiqueta-clara">Blogue</span>
+                        </div>
+                        <h3>Il mio primo mese a Torino</h3>
+                        <button type="button" class="botao botao-contorno botao-pequeno botao-ouvir-texto" data-ouvir-alvo="texto-leitura-b1" lang="pt-PT" hidden>🔊 Ouvir o texto</button>
+                            <p>Il mese scorso mi sono trasferito a Torino per un nuovo lavoro. All'inizio era tutto difficile: non conoscevo nessuno, faceva freddo e mi perdevo ogni volta che prendevo il tram. Abitavo in un piccolo appartamento con due coinquilini, ma lavoravano di notte, quindi ci vedevamo raramente.</p>
+                            <p>Le cose sono migliorate quando mi sono iscritto a un gruppo di corsa. Ogni sabato mattina corriamo lungo il Po e poi facciamo colazione insieme. Adesso ho dei buoni amici e conosco molto meglio la città. Mi manca ancora la mia famiglia, ma sono contento di essere venuto.</p>
+                    </article>
+                        <div class="cartao quiz">
+                            <h3>Escolhe a opção correta</h3>
+                            <ol class="quiz-lista" lang="it">
+                                <li class="item" data-certa="Per un nuovo lavoro">
+                                    <p class="item-frase">Perché l'autore si è trasferito a Torino?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-B1-0" value="Per un nuovo lavoro"> <span>Per un nuovo lavoro</span></label><label><input type="radio" name="leitura-B1-0" value="Per studiare"> <span>Per studiare</span></label><label><input type="radio" name="leitura-B1-0" value="Per stare vicino alla famiglia"> <span>Per stare vicino alla famiglia</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Lavoravano di notte">
+                                    <p class="item-frase">Perché vedeva raramente i coinquilini?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-B1-1" value="Erano in vacanza"> <span>Erano in vacanza</span></label><label><input type="radio" name="leitura-B1-1" value="Lavoravano di notte"> <span>Lavoravano di notte</span></label><label><input type="radio" name="leitura-B1-1" value="Non gli erano simpatici"> <span>Non gli erano simpatici</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Iscriversi a un gruppo di corsa">
+                                    <p class="item-frase">Che cosa lo ha aiutato di più?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-B1-2" value="Prendere il tram"> <span>Prendere il tram</span></label><label><input type="radio" name="leitura-B1-2" value="Iscriversi a un gruppo di corsa"> <span>Iscriversi a un gruppo di corsa</span></label><label><input type="radio" name="leitura-B1-2" value="Cambiare appartamento"> <span>Cambiare appartamento</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Contento della sua scelta">
+                                    <p class="item-frase">Come si sente adesso?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-B1-3" value="Contento della sua scelta"> <span>Contento della sua scelta</span></label><label><input type="radio" name="leitura-B1-3" value="Pronto a tornare a casa"> <span>Pronto a tornare a casa</span></label><label><input type="radio" name="leitura-B1-3" value="Annoiato dalla città"> <span>Annoiato dalla città</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                            </ol>
+                            <div class="grupo-botoes">
+                                <button type="button" class="botao botao-primario botao-pequeno" data-quiz="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno botao-pequeno" data-quiz="repetir">↺ Repetir</button>
+                            </div>
+                            <p class="ficha-resultado" data-quiz-resultado hidden></p>
+                        </div>
+                </div>
+
+                <div class="painel-texto duas-colunas alinhar-topo" id="texto-b2" role="tabpanel" aria-labelledby="sep-b2" hidden>
+                    <article class="cartao texto-leitura" lang="it" id="texto-leitura-b2">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b2">B2</span>
+                            <span class="etiqueta etiqueta-clara">Artigo</span>
+                        </div>
+                        <h3>Venezia e il turismo di massa</h3>
+                        <button type="button" class="botao botao-contorno botao-pequeno botao-ouvir-texto" data-ouvir-alvo="texto-leitura-b2" lang="pt-PT" hidden>🔊 Ouvir o texto</button>
+                            <p>Negli ultimi anni Venezia ha introdotto un biglietto d'ingresso per i visitatori giornalieri nei giorni di maggiore affluenza. L'obiettivo è ridurre il sovraffollamento e proteggere una città fragile.</p>
+                            <p>I sostenitori ritengono che la misura aiuti a gestire meglio i flussi turistici. I critici, invece, sostengono che una città non dovrebbe trasformarsi in un museo a pagamento e che il vero problema sia la mancanza di abitanti.</p>
+                    </article>
+                        <div class="cartao">
+                            <h3>Perguntas de resposta aberta</h3>
+                            <p class="ficha-instrucao">Responde por escrito em italiano e depois compara com as respostas.</p>
+                            <ul class="lista-pontos" lang="it">
+                                <li>1. Che cosa ha introdotto Venezia?</li>
+                                <li>2. Qual è l'obiettivo della misura?</li>
+                                <li>3. Trova nel testo una parola che significhi «troppa gente in un luogo».</li>
+                                <li>4. Che cosa pensano i critici?</li>
+                            </ul>
+                            <details class="resposta">
+                                <summary>Ver respostas</summary>
+                                <p lang="it">1. Un biglietto d'ingresso per i visitatori giornalieri.<br>2. Ridurre il sovraffollamento e proteggere la città.<br>3. Sovraffollamento.<br>4. Che la città non dovrebbe diventare un museo a pagamento e che il vero problema è la mancanza di abitanti.</p>
+                            </details>
+                        </div>
+                </div>
+
+                <div class="painel-texto duas-colunas alinhar-topo" id="texto-c1" role="tabpanel" aria-labelledby="sep-c1" hidden data-premium="Texto de nível C1 e exercícios">
+                    <article class="cartao texto-leitura" lang="it" id="texto-leitura-c1">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-c1">C1</span>
+                            <span class="etiqueta etiqueta-clara">Artigo de opinião</span>
+                        </div>
+                        <h3>Elogio del viaggio lento</h3>
+                        <button type="button" class="botao botao-contorno botao-pequeno botao-ouvir-texto" data-ouvir-alvo="texto-leitura-c1" lang="pt-PT" hidden>🔊 Ouvir o texto</button>
+                            <p>Per decenni la vacanza ideale ha significato vedere il maggior numero possibile di luoghi nel minor tempo possibile. I voli low cost permettevano di passare un fine settimana in tre capitali diverse, spuntando i monumenti come voci di una lista della spesa. Eppure sempre più viaggiatori mettono in discussione questo modello, che li lascia esausti anziché ispirati.</p>
+                            <p>Il viaggio lento propone il contrario: fermarsi più a lungo in un solo posto, spostarsi in treno o in autobus e conoscere una regione attraverso le persone che la abitano invece che attraverso le cartoline. I suoi sostenitori affermano che questo modo di viaggiare è più arricchente e anche più rispettoso dell'ambiente. I critici, invece, fanno notare che pochi lavoratori possono permettersi lunghe vacanze, il che rende il viaggio lento una sorta di privilegio.</p>
+                    </article>
+                        <div class="cartao quiz">
+                            <h3>Escolhe a opção correta</h3>
+                            <ol class="quiz-lista" lang="it">
+                                <li class="item" data-certa="Vedere molti luoghi in fretta">
+                                    <p class="item-frase">Secondo il testo, in che cosa consisteva la vacanza ideale?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C1-0" value="Vedere molti luoghi in fretta"> <span>Vedere molti luoghi in fretta</span></label><label><input type="radio" name="leitura-C1-0" value="Restare a casa"> <span>Restare a casa</span></label><label><input type="radio" name="leitura-C1-0" value="Viaggiare solo in treno"> <span>Viaggiare solo in treno</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Esausti">
+                                    <p class="item-frase">Come si sentono alcuni viaggiatori con quel modello?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C1-1" value="Ispirati"> <span>Ispirati</span></label><label><input type="radio" name="leitura-C1-1" value="Esausti"> <span>Esausti</span></label><label><input type="radio" name="leitura-C1-1" value="Indifferenti"> <span>Indifferenti</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Prendere diversi voli low cost">
+                                    <p class="item-frase">Quale di questi elementi NON fa parte del viaggio lento?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C1-2" value="Fermarsi a lungo in un posto"> <span>Fermarsi a lungo in un posto</span></label><label><input type="radio" name="leitura-C1-2" value="Spostarsi in treno o in autobus"> <span>Spostarsi in treno o in autobus</span></label><label><input type="radio" name="leitura-C1-2" value="Prendere diversi voli low cost"> <span>Prendere diversi voli low cost</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Non tutti possono permettersi lunghe vacanze">
+                                    <p class="item-frase">Qual è la critica principale?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C1-3" value="Inquina di più"> <span>Inquina di più</span></label><label><input type="radio" name="leitura-C1-3" value="Non tutti possono permettersi lunghe vacanze"> <span>Non tutti possono permettersi lunghe vacanze</span></label><label><input type="radio" name="leitura-C1-3" value="È noioso"> <span>È noioso</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                            </ol>
+                            <div class="grupo-botoes">
+                                <button type="button" class="botao botao-primario botao-pequeno" data-quiz="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno botao-pequeno" data-quiz="repetir">↺ Repetir</button>
+                            </div>
+                            <p class="ficha-resultado" data-quiz-resultado hidden></p>
+                        </div>
+                </div>
+
+                <div class="painel-texto duas-colunas alinhar-topo" id="texto-c2" role="tabpanel" aria-labelledby="sep-c2" hidden data-premium="Texto de nível C2 e exercícios">
+                    <article class="cartao texto-leitura" lang="it" id="texto-leitura-c2">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-c2">C2</span>
+                            <span class="etiqueta etiqueta-clara">Ensaio</span>
+                        </div>
+                        <h3>Elogio della noia</h3>
+                        <button type="button" class="botao botao-contorno botao-pequeno botao-ouvir-texto" data-ouvir-alvo="texto-leitura-c2" lang="pt-PT" hidden>🔊 Ouvir o texto</button>
+                            <p>Siamo diventati straordinariamente intolleranti alla noia. Appena una fila rallenta o una conversazione si affievolisce, afferriamo il telefono e riempiamo ogni secondo di inattività con un flusso di notifiche. Non sorprende, dunque, che la noia si sia guadagnata la fama di qualcosa da sradicare, sintomo di tempo sprecato più che esperienza degna di essere vissuta.</p>
+                            <p>Eppure diversi psicologi sostengono che la noia sia tutt'altro che inutile. Lungi dall'essere un vuoto, agisce come un segnale che l'attività del momento non ci soddisfa più e ci spinge verso nuovi obiettivi. Alcuni studi suggeriscono perfino che le persone a cui è concesso annoiarsi abbiano poi idee più originali. Se così fosse, la nostra fuga continua dalla noia potrebbe costarci più di quanto immaginiamo.</p>
+                    </article>
+                        <div class="cartao quiz">
+                            <h3>Escolhe a opção correta</h3>
+                            <ol class="quiz-lista" lang="it">
+                                <li class="item" data-certa="Afferriamo il telefono">
+                                    <p class="item-frase">Secondo l'autore, che cosa facciamo appena abbiamo un momento libero?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C2-0" value="Parliamo con gli sconosciuti"> <span>Parliamo con gli sconosciuti</span></label><label><input type="radio" name="leitura-C2-0" value="Afferriamo il telefono"> <span>Afferriamo il telefono</span></label><label><input type="radio" name="leitura-C2-0" value="Leggiamo un libro"> <span>Leggiamo un libro</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Come qualcosa da eliminare">
+                                    <p class="item-frase">Come viene vista di solito la noia?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C2-1" value="Come qualcosa da eliminare"> <span>Come qualcosa da eliminare</span></label><label><input type="radio" name="leitura-C2-1" value="Come un&#x27;esperienza utile"> <span>Come un'esperienza utile</span></label><label><input type="radio" name="leitura-C2-1" value="Come un segno di intelligenza"> <span>Come un segno di intelligenza</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="segnala che abbiamo bisogno di qualcosa di nuovo">
+                                    <p class="item-frase">Secondo alcuni psicologi, la noia…</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C2-2" value="non serve a niente"> <span>non serve a niente</span></label><label><input type="radio" name="leitura-C2-2" value="segnala che abbiamo bisogno di qualcosa di nuovo"> <span>segnala che abbiamo bisogno di qualcosa di nuovo</span></label><label><input type="radio" name="leitura-C2-2" value="ci rende meno creativi"> <span>ci rende meno creativi</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Fuggire dalla noia potrebbe avere un costo nascosto">
+                                    <p class="item-frase">Qual è l'idea finale dell'autore?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C2-3" value="Fuggire dalla noia potrebbe avere un costo nascosto"> <span>Fuggire dalla noia potrebbe avere un costo nascosto</span></label><label><input type="radio" name="leitura-C2-3" value="Bisogna vietare i telefoni"> <span>Bisogna vietare i telefoni</span></label><label><input type="radio" name="leitura-C2-3" value="La noia è pericolosa"> <span>La noia è pericolosa</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                            </ol>
+                            <div class="grupo-botoes">
+                                <button type="button" class="botao botao-primario botao-pequeno" data-quiz="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno botao-pequeno" data-quiz="repetir">↺ Repetir</button>
+                            </div>
+                            <p class="ficha-resultado" data-quiz-resultado hidden></p>
+                        </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========== ESTRATÉGIAS ========== -->
+        <section class="secao">
+            <div class="container centrado">
+                <span class="sobretitulo">Estratégias</span>
+                <h2>Como compreender melhor</h2>
+                <p class="subtitulo-secao">Não precisas de perceber todas as palavras para compreender um texto ou uma conversa.</p>
+                <div class="grelha grelha-3">
+                    <div class="passo">
+                        <div class="passo-numero">1</div>
+                        <h3>Antecipa o tema</h3>
+                        <p class="texto-suave">Lê o título e pensa no vocabulário que poderá aparecer.</p>
+                    </div>
+                    <div class="passo">
+                        <div class="passo-numero">2</div>
+                        <h3>Procura a ideia geral</h3>
+                        <p class="texto-suave">Na primeira leitura ou audição, foca-te apenas no essencial.</p>
+                    </div>
+                    <div class="passo">
+                        <div class="passo-numero">3</div>
+                        <h3>Deduz pelo contexto</h3>
+                        <p class="texto-suave">Usa as palavras à volta para adivinhar o significado das desconhecidas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="teste-nivel.html" class="botao botao-primario botao-pequeno">Fazer o teste de italiano</a>
+                </div>
+                <div>
+                    <h4><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</h4>
+                    <ul>
+                        <li><a href="gramatica.html">Gramática</a></li>
+                        <li><a href="vocabulario.html">Vocabulário</a></li>
+                        <li><a href="compreensao.html">Compreensão</a></li>
+                        <li><a href="escrita-conversacao.html">Escrita e conversação</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="teste-nivel.html">Teste de nível</a></li>
+                        <li><a href="exercicios.html">Percurso de exercícios</a></li>
+                        <li><a href="exames.html">Preparação para exames</a></li>
+                        <li><a href="../index.html#linguas">Mudar de língua</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="../planos.html">Planos e preços</a></li>
+                        <li><a href="../conta.html">A minha conta</a></li>
+                        <li><a href="../progresso.html">O meu progresso</a></li>
+                        <li><a href="../sobre.html">Sobre o projeto</a></li>
+                        <li><a href="../sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="../sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

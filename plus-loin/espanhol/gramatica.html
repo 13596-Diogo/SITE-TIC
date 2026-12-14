@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quatro unidades de gramática de espanhol: tempos verbais, subjuntivo, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Livro de gramática — Espanhol | Plus Loin">
+    <meta property="og:description" content="Quatro unidades de gramática de espanhol: tempos verbais, subjuntivo, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Livro de gramática — Espanhol | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="../js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="../js/plano.js" defer></script>
+    <script src="../js/api.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <!-- Correção das fichas de exercícios -->
+    <script src="../js/livro.js" defer></script>
+</head>
+<body data-lingua="espanhol" data-lingua-codigo="es" data-lingua-nome="Espanhol">
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="../planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="../entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Seletor de língua -->
+            <details class="seletor-lingua">
+                <summary aria-label="Mudar de língua"><img src="../img/bandeiras/es.svg" alt="" class="bandeira seletor-bandeira" width="21" height="14"> <span class="seletor-nome">Espanhol</span></summary>
+                <div class="seletor-lista">
+                    <p class="seletor-titulo">Mudar de língua</p>
+                    <a href="../ingles/gramatica.html"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a>
+                    <a href="../frances/gramatica.html"><img src="../img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a>
+                    <a href="../espanhol/gramatica.html" class="atual" aria-current="true"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a>
+                    <a href="../alemao/gramatica.html"><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a>
+                    <a href="../italiano/gramatica.html"><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a>
+                    <a href="../index.html" class="seletor-todas">← Ver todas as línguas</a>
+                </div>
+            </details>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="teste-nivel.html">Teste de nível</a>
+                <a href="exercicios.html">Exercícios</a>
+                <a href="gramatica.html" class="ativo" aria-current="page">Gramática</a>
+                <a href="vocabulario.html">Vocabulário</a>
+                <a href="compreensao.html">Compreensão</a>
+                <a href="escrita-conversacao.html">Escrita e oral</a>
+                <a href="exames.html">Exames</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="../index.html">Línguas</a> <span>/</span> <a href="index.html"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a> <span>/</span> Livro de gramática</nav>
+                <h1>Livro de gramática</h1>
+                <p>Quatro unidades de gramática de espanhol: tempos verbais, subjuntivo, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.</p>
+            </div>
+        </section>
+
+        <!-- ========== LIVRO DE GRAMÁTICA ========== -->
+        <!-- Cada unidade tem explicação, quadro, exemplos, erros frequentes e uma ficha de exercícios -->
+        <section class="secao livro">
+            <div class="container com-indice">
+
+                <!-- Índice do livro -->
+                <aside class="indice">
+                    <h4>Índice</h4>
+                    <a href="#tempos"><span class="indice-num">1</span> Tempos verbais complexos <span class="indice-progresso" data-progresso="espanhol-tempos"></span></a>
+                    <a href="#conjuntivo"><span class="indice-num">2</span> Subjuntivo <span class="indice-progresso" data-progresso="espanhol-conjuntivo"></span></a>
+                    <a href="#passiva"><span class="indice-num">3</span> Voz passiva <span class="indice-premium" data-so-gratuito title="Ficha Premium">⭐</span> <span class="indice-progresso" data-progresso="espanhol-passiva"></span></a>
+                    <a href="#conectores"><span class="indice-num">4</span> Conectores <span class="indice-premium" data-so-gratuito title="Ficha Premium">⭐</span> <span class="indice-progresso" data-progresso="espanhol-conectores"></span></a>
+                    <p class="indice-nota">As tuas respostas ficam guardadas neste navegador.</p>
+                </aside>
+
+                <div class="livro-paginas">
+                    <!-- =============== UNIDADE 1 =============== -->
+                    <article class="unidade" id="tempos">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 1</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b1">B1</span> <span class="etiqueta etiqueta-b2">B2</span></div>
+                            <h2>Tempos verbais complexos</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Distinguir o pretérito indefinido, o imperfecto e o perfecto</li>
+                            <li>Usar o pluscuamperfecto para ações anteriores</li>
+                            <li>Usar o futuro perfecto para o futuro e para suposições</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>O <strong>pretérito indefinido</strong> (fui, comí) apresenta ações concluídas num tempo terminado (<em>ayer, el año pasado</em>). O <strong>imperfecto</strong> (iba, comía) descreve situações, hábitos e ações em curso no passado. Em Espanha, o <strong>pretérito perfecto</strong> (he comido) usa-se para ações num tempo ainda não terminado (<em>hoy, esta semana</em>).</p>
+                        <p>O <strong>pluscuamperfecto</strong> (había + particípio) indica uma ação anterior a outra no passado. O <strong>futuro perfecto</strong> (habré + particípio) indica uma ação concluída antes de um momento futuro e também serve para fazer suposições sobre o passado: <em>Habrá salido</em> (deve ter saído).</p>
+
+                        <div class="regra">
+                            <h4>📋 Formação dos tempos</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Tempo</th><th>Formação</th><th>Exemplo</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>Pretérito indefinido</td><td>hablé, comí, viví</td><td lang="es">Ayer hablé con Ana.</td></tr>
+                                    <tr><td>Pretérito imperfecto</td><td>hablaba, comía, vivía</td><td lang="es">De niño, vivía en Sevilla.</td></tr>
+                                    <tr><td>Pretérito perfecto</td><td>he + particípio</td><td lang="es">Hoy he trabajado mucho.</td></tr>
+                                    <tr><td>Pluscuamperfecto</td><td>había + particípio</td><td lang="es">Ya había salido.</td></tr>
+                                    <tr><td>Futuro perfecto</td><td>habré + particípio</td><td lang="es">Para junio habré terminado.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Pretérito pluscuamperfecto</h4>
+                                <p class="texto-suave">Ação anterior a outra ação passada.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="es">Cuando llegué, la película ya <strong>había empezado</strong>.</span></p>
+                                <p class="traducao">Quando cheguei, o filme já tinha começado.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Futuro perfecto</h4>
+                                <p class="texto-suave">Ação que estará concluída antes de um momento futuro.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="es">Para 2030 <strong>habremos terminado</strong> el proyecto.</span></p>
+                                <p class="traducao">Até 2030 teremos terminado o projeto.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="es">✗ Ayer he ido al cine.</span>
+                                <span class="certo" lang="es">✓ Ayer fui al cine.</span>
+                                <span class="nota">Com «ayer» usa-se o pretérito indefinido.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="es">✗ Cuando era pequeño, fui a la playa todos los veranos.</span>
+                                <span class="certo" lang="es">✓ Cuando era pequeño, iba a la playa todos los veranos.</span>
+                                <span class="nota">Hábitos no passado pedem o imperfecto.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="espanhol-tempos">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 1</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="fuimos">
+                                    <p class="item-frase" lang="es">El verano pasado ___ a Italia.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-tempos-a0" value="fuimos"> <span lang="es">fuimos</span></label><label><input type="radio" name="espanhol-tempos-a0" value="íbamos"> <span lang="es">íbamos</span></label><label><input type="radio" name="espanhol-tempos-a0" value="hemos ido"> <span lang="es">hemos ido</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="había empezado">
+                                    <p class="item-frase" lang="es">Cuando llegué, la clase ya ___.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-tempos-a1" value="empezó"> <span lang="es">empezó</span></label><label><input type="radio" name="espanhol-tempos-a1" value="había empezado"> <span lang="es">había empezado</span></label><label><input type="radio" name="espanhol-tempos-a1" value="ha empezado"> <span lang="es">ha empezado</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="preparaba">
+                                    <p class="item-frase" lang="es">Mientras yo ___ la cena, sonó el teléfono.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-tempos-a2" value="preparaba"> <span lang="es">preparaba</span></label><label><input type="radio" name="espanhol-tempos-a2" value="preparé"> <span lang="es">preparé</span></label><label><input type="radio" name="espanhol-tempos-a2" value="he preparado"> <span lang="es">he preparado</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="he trabajado">
+                                    <p class="item-frase" lang="es">Esta semana ___ mucho. (Espanha)</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-tempos-a3" value="trabajé"> <span lang="es">trabajé</span></label><label><input type="radio" name="espanhol-tempos-a3" value="he trabajado"> <span lang="es">he trabajado</span></label><label><input type="radio" name="espanhol-tempos-a3" value="trabajaba"> <span lang="es">trabajaba</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="habremos terminado">
+                                    <p class="item-frase" lang="es">Para el año 2030, ___ el proyecto.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-tempos-a4" value="habremos terminado"> <span lang="es">habremos terminado</span></label><label><input type="radio" name="espanhol-tempos-a4" value="terminábamos"> <span lang="es">terminábamos</span></label><label><input type="radio" name="espanhol-tempos-a4" value="hemos terminado"> <span lang="es">hemos terminado</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="vi">
+                                    <p class="item-frase" lang="es">Ayer <input type="text" class="item-lacuna" size="4" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (ver, yo) a tu hermano en el mercado.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="jugaba">
+                                    <p class="item-frase" lang="es">Cuando era niño, <input type="text" class="item-lacuna" size="8" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> (jugar, yo) al fútbol todos los días.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="había salido">
+                                    <p class="item-frase" lang="es">Cuando llegamos, el tren ya <input type="text" class="item-lacuna" size="14" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> (salir).</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="hemos comido">
+                                    <p class="item-frase" lang="es">Hoy <input type="text" class="item-lacuna" size="14" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> (comer, nosotros) en un restaurante japonés.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="habré terminado">
+                                    <p class="item-frase" lang="es">Mañana a las diez ya <input type="text" class="item-lacuna" size="17" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (terminar, yo) el examen.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Cuando salí, ya había terminado los deberes.">
+                                    <p class="item-frase" lang="es">Terminé los deberes. Después salí.</p>
+                                    <input type="text" class="item-campo" lang="es" placeholder="Cuando salí, ya…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Habrá perdido el autobús.">
+                                    <p class="item-frase" lang="es">Juan no ha llegado; probablemente ha perdido el autobús.</p>
+                                    <input type="text" class="item-campo" lang="es" placeholder="Habrá…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Cuando era niño, íbamos a la playa todos los veranos.|Cuando era niño, todos los veranos íbamos a la playa.|Cuando era niño, iba a la playa todos los veranos.|Cuando era niño, todos los veranos iba a la playa.">
+                                    <p class="item-frase" lang="es">Todos los veranos vamos a la playa.</p>
+                                    <input type="text" class="item-campo" lang="es" placeholder="Cuando era niño…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve 3 ou 4 frases em espanhol sobre a tua infância: como era a tua vida (imperfecto) e uma coisa especial que aconteceu (indefinido).</p>
+                                <textarea class="ficha-aberta" lang="es" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="es">Cuando era niño, vivía en un pueblo pequeño cerca del mar. Todos los días jugaba en la calle con mis amigos. Un verano, mi padre me regaló una bicicleta y aprendí a montar en una semana. Fue uno de los días más felices de mi vida.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 2 =============== -->
+                    <article class="unidade" id="conjuntivo">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 2</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span></div>
+                            <h2>Subjuntivo</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Formar o presente de subjuntivo</li>
+                            <li>Usar o subjuntivo depois de verbos de vontade, emoção e dúvida</li>
+                            <li>Usar o subjuntivo em orações temporais com valor de futuro</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>O <strong>presente de subjuntivo</strong> forma-se a partir da 1.ª pessoa do presente do indicativo: <em>hablo → hable, como → coma, tengo → tenga</em>. Os verbos em -ar passam a terminar em -e, e os verbos em -er/-ir em -a.</p>
+                        <p>Usa-se depois de expressões de desejo (<em>quiero que, espero que, ojalá</em>), emoção (<em>me alegro de que</em>), dúvida ou negação de opinião (<em>no creo que</em>), finalidade (<em>para que</em>) e em orações temporais com valor de futuro (<em>cuando llegues</em>). Funciona de forma muito parecida com o conjuntivo português.</p>
+
+                        <div class="regra">
+                            <h4>📋 Presente de subjuntivo</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Verbo</th><th>yo</th><th>tú</th><th>nosotros</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>hablar</td><td>hable</td><td>hables</td><td lang="es">hablemos</td></tr>
+                                    <tr><td>comer</td><td>coma</td><td>comas</td><td lang="es">comamos</td></tr>
+                                    <tr><td>tener</td><td>tenga</td><td>tengas</td><td lang="es">tengamos</td></tr>
+                                    <tr><td>ser</td><td>sea</td><td>seas</td><td lang="es">seamos</td></tr>
+                                    <tr><td>ir</td><td>vaya</td><td>vayas</td><td lang="es">vayamos</td></tr>
+                                    <tr><td>hacer</td><td>haga</td><td>hagas</td><td lang="es">hagamos</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Orações temporais com valor de futuro</h4>
+                                <p class="texto-suave">cuando, en cuanto, hasta que…</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="es">Cuando <strong>llegues</strong>, llámame.</span></p>
+                                <p class="traducao">Quando chegares, liga-me.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Depois de verbos de vontade</h4>
+                                <p class="texto-suave">querer que, pedir que, esperar que…</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="es">Quiero que <strong>vengas</strong> a mi fiesta.</span></p>
+                                <p class="traducao">Quero que venhas à minha festa.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="es">✗ Cuando llegarás, llámame.</span>
+                                <span class="certo" lang="es">✓ Cuando llegues, llámame.</span>
+                                <span class="nota">«Cuando» com valor de futuro pede subjuntivo.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="es">✗ No creo que tienes razón.</span>
+                                <span class="certo" lang="es">✓ No creo que tengas razón.</span>
+                                <span class="nota">«No creer que» pede subjuntivo; «creer que» pede indicativo.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="espanhol-conjuntivo">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 2</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="vengas">
+                                    <p class="item-frase" lang="es">Quiero que ___ conmigo.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-conjuntivo-a0" value="vienes"> <span lang="es">vienes</span></label><label><input type="radio" name="espanhol-conjuntivo-a0" value="vengas"> <span lang="es">vengas</span></label><label><input type="radio" name="espanhol-conjuntivo-a0" value="vendrás"> <span lang="es">vendrás</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="estés">
+                                    <p class="item-frase" lang="es">Me alegro de que ___ bien.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-conjuntivo-a1" value="estás"> <span lang="es">estás</span></label><label><input type="radio" name="espanhol-conjuntivo-a1" value="estés"> <span lang="es">estés</span></label><label><input type="radio" name="espanhol-conjuntivo-a1" value="estarás"> <span lang="es">estarás</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="tienes">
+                                    <p class="item-frase" lang="es">Creo que ___ razón.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-conjuntivo-a2" value="tienes"> <span lang="es">tienes</span></label><label><input type="radio" name="espanhol-conjuntivo-a2" value="tengas"> <span lang="es">tengas</span></label><label><input type="radio" name="espanhol-conjuntivo-a2" value="tuvieras"> <span lang="es">tuvieras</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="sea">
+                                    <p class="item-frase" lang="es">Cuando ___ mayor, seré médico.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-conjuntivo-a3" value="soy"> <span lang="es">soy</span></label><label><input type="radio" name="espanhol-conjuntivo-a3" value="sea"> <span lang="es">sea</span></label><label><input type="radio" name="espanhol-conjuntivo-a3" value="seré"> <span lang="es">seré</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="entiendas">
+                                    <p class="item-frase" lang="es">Te lo explico para que lo ___.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-conjuntivo-a4" value="entiendes"> <span lang="es">entiendes</span></label><label><input type="radio" name="espanhol-conjuntivo-a4" value="entiendas"> <span lang="es">entiendas</span></label><label><input type="radio" name="espanhol-conjuntivo-a4" value="entenderás"> <span lang="es">entenderás</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="tengas">
+                                    <p class="item-frase" lang="es">Espero que <input type="text" class="item-lacuna" size="8" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (tener, tú) un buen día.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="haga">
+                                    <p class="item-frase" lang="es">Ojalá <input type="text" class="item-lacuna" size="6" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> (hacer) sol mañana.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="sea">
+                                    <p class="item-frase" lang="es">No creo que <input type="text" class="item-lacuna" size="5" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> (ser) una buena idea.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="lleguéis">
+                                    <p class="item-frase" lang="es">Cuando <input type="text" class="item-lacuna" size="10" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> (llegar, vosotros), avisadme.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="durmamos">
+                                    <p class="item-frase" lang="es">Es importante que <input type="text" class="item-lacuna" size="10" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (dormir, nosotros) bien.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Es necesario que estudies más.">
+                                    <p class="item-frase" lang="es">Tienes que estudiar más.</p>
+                                    <input type="text" class="item-campo" lang="es" placeholder="Es necesario que…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="No creo que sea verdad.">
+                                    <p class="item-frase" lang="es">Creo que es verdad.</p>
+                                    <input type="text" class="item-campo" lang="es" placeholder="No creo que…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Quiero que vengas a mi fiesta.">
+                                    <p class="item-frase" lang="es">Vienes a mi fiesta. Lo quiero.</p>
+                                    <input type="text" class="item-campo" lang="es" placeholder="Quiero que…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve 3 frases em espanhol com desejos para o próximo ano. Usa Espero que…, Ojalá… e Quiero que…</p>
+                                <textarea class="ficha-aberta" lang="es" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="es">Espero que mi familia tenga mucha salud. Ojalá pueda viajar a México este verano. Quiero que mis amigos y yo sigamos juntos aunque estudiemos en ciudades diferentes.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 3 =============== -->
+                    <article class="unidade" id="passiva">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 3</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b1">B1</span> <span class="etiqueta etiqueta-b2">B2</span></div>
+                            <h2>Voz passiva</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Formar a passiva com ser</li>
+                            <li>Usar a pasiva refleja com se</li>
+                            <li>Distinguir ser e estar + particípio</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>A passiva com <strong>ser</strong> (ser + particípio + por) é típica de textos formais e jornalísticos: <em>El puente fue construido por los romanos</em>. O particípio concorda com o sujeito.</p>
+                        <p>No dia a dia usa-se muito mais a <strong>pasiva refleja</strong>: se + verbo na 3.ª pessoa, que concorda com o nome (<em>Se vende piso / Se venden pisos</em>). <strong>Estar + particípio</strong> indica o resultado de uma ação: <em>La puerta está cerrada</em>.</p>
+
+                        <div class="regra">
+                            <h4>📋 Estruturas passivas</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Estrutura</th><th>Exemplo</th><th>Tradução</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>ser + particípio</td><td>La ley fue aprobada ayer.</td><td lang="es">A lei foi aprovada ontem.</td></tr>
+                                    <tr><td>se + verbo (singular)</td><td>Se habla español.</td><td lang="es">Fala-se espanhol.</td></tr>
+                                    <tr><td>se + verbo (plural)</td><td>Se alquilan habitaciones.</td><td lang="es">Alugam-se quartos.</td></tr>
+                                    <tr><td>estar + particípio</td><td>La tienda está cerrada.</td><td lang="es">A loja está fechada.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Pasiva con «ser»</h4>
+                                <p class="texto-suave">ser + particípio, que concorda com o sujeito.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="es">El puente <strong>fue construido</strong> en 1990.</span></p>
+                                <p class="traducao">A ponte foi construída em 1990.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Pasiva refleja</h4>
+                                <p class="texto-suave">se + verbo na 3.ª pessoa.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="es"><strong>Se venden</strong> pisos en el centro.</span></p>
+                                <p class="traducao">Vendem-se apartamentos no centro.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="es">✗ Se vende pisos.</span>
+                                <span class="certo" lang="es">✓ Se venden pisos.</span>
+                                <span class="nota">Na pasiva refleja o verbo concorda com o nome.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="es">✗ La casa fue construido en 1990.</span>
+                                <span class="certo" lang="es">✓ La casa fue construida en 1990.</span>
+                                <span class="nota">O particípio concorda com o sujeito.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="espanhol-passiva" data-premium="Ficha de exercícios da unidade 3">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 3</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="fue">
+                                    <p class="item-frase" lang="es">América ___ descubierta en 1492.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-passiva-a0" value="fue"> <span lang="es">fue</span></label><label><input type="radio" name="espanhol-passiva-a0" value="estuvo"> <span lang="es">estuvo</span></label><label><input type="radio" name="espanhol-passiva-a0" value="era"> <span lang="es">era</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="venden">
+                                    <p class="item-frase" lang="es">Se ___ coches de segunda mano.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-passiva-a1" value="vende"> <span lang="es">vende</span></label><label><input type="radio" name="espanhol-passiva-a1" value="venden"> <span lang="es">venden</span></label><label><input type="radio" name="espanhol-passiva-a1" value="vendan"> <span lang="es">vendan</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="estuvo">
+                                    <p class="item-frase" lang="es">La ventana ___ abierta toda la noche.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-passiva-a2" value="estuvo"> <span lang="es">estuvo</span></label><label><input type="radio" name="espanhol-passiva-a2" value="fue"> <span lang="es">fue</span></label><label><input type="radio" name="espanhol-passiva-a2" value="era"> <span lang="es">era</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="enviadas">
+                                    <p class="item-frase" lang="es">Las cartas fueron ___ ayer.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-passiva-a3" value="enviado"> <span lang="es">enviado</span></label><label><input type="radio" name="espanhol-passiva-a3" value="enviadas"> <span lang="es">enviadas</span></label><label><input type="radio" name="espanhol-passiva-a3" value="enviados"> <span lang="es">enviados</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="come">
+                                    <p class="item-frase" lang="es">En este restaurante se ___ muy bien.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-passiva-a4" value="come"> <span lang="es">come</span></label><label><input type="radio" name="espanhol-passiva-a4" value="comen"> <span lang="es">comen</span></label><label><input type="radio" name="espanhol-passiva-a4" value="comido"> <span lang="es">comido</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="fue inaugurado">
+                                    <p class="item-frase" lang="es">El museo <input type="text" class="item-lacuna" size="16" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (inaugurar) en 2010. (passiva com ser)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="necesitan">
+                                    <p class="item-frase" lang="es">Se <input type="text" class="item-lacuna" size="11" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> (necesitar) camareros. (pasiva refleja)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="fueron detenidos">
+                                    <p class="item-frase" lang="es">Los ladrones <input type="text" class="item-lacuna" size="18" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> (detener) por la policía ayer.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="habla">
+                                    <p class="item-frase" lang="es">En Brasil se <input type="text" class="item-lacuna" size="7" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> (hablar) portugués.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="están vendidas">
+                                    <p class="item-frase" lang="es">Las entradas ya <input type="text" class="item-lacuna" size="16" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (vender). (estar + particípio)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="El Quijote fue escrito por Cervantes.">
+                                    <p class="item-frase" lang="es">Cervantes escribió el Quijote.</p>
+                                    <input type="text" class="item-campo" lang="es" placeholder="El Quijote…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Mi bicicleta ha sido robada.">
+                                    <p class="item-frase" lang="es">Alguien ha robado mi bicicleta.</p>
+                                    <input type="text" class="item-campo" lang="es" placeholder="Mi bicicleta…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Se venden casas en esta calle.">
+                                    <p class="item-frase" lang="es">Venden casas en esta calle.</p>
+                                    <input type="text" class="item-campo" lang="es" placeholder="Se…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve um pequeno anúncio em espanhol (3–4 frases) para um jornal local, usando a pasiva refleja (Se vende…, Se busca…, Se ofrece…).</p>
+                                <textarea class="ficha-aberta" lang="es" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="es">Se vende piso en el centro de Madrid. Se ofrecen tres habitaciones y dos baños. Se aceptan mascotas. Se busca comprador con urgencia.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 4 =============== -->
+                    <article class="unidade" id="conectores">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 4</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span></div>
+                            <h2>Conectores</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Usar conectores de adição, contraste, causa e consequência</li>
+                            <li>Distinguir sino e pero</li>
+                            <li>Escrever textos coesos para o DELE</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>Os conectores dão coesão ao texto. Alguns ligam orações (<em>aunque, porque, ya que</em>), outros introduzem um nome (<em>a pesar de, debido a, gracias a</em>) e outros ligam frases (<em>sin embargo, por lo tanto, además</em>).</p>
+                        <p>Atenção a <strong>sino</strong>: usa-se depois de uma negação para corrigir a informação (<em>No es rojo, sino azul</em>). <strong>Pero</strong> introduz uma ideia contrária sem corrigir (<em>Es caro, pero bonito</em>).</p>
+
+                        <div class="regra">
+                            <h4>📋 Conectores por função</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Função</th><th>Conectores</th><th>Exemplo</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>Adição</td><td>además, asimismo, también</td><td lang="es">Además, es barato.</td></tr>
+                                    <tr><td>Contraste</td><td>sin embargo, no obstante, en cambio, aunque</td><td lang="es">Es caro; sin embargo, merece la pena.</td></tr>
+                                    <tr><td>Correção</td><td>sino, sino que</td><td lang="es">No es mi hermano, sino mi primo.</td></tr>
+                                    <tr><td>Causa</td><td>porque, ya que, puesto que, debido a</td><td lang="es">Debido a la lluvia, se suspendió el partido.</td></tr>
+                                    <tr><td>Consequência</td><td>por lo tanto, por eso, así que</td><td lang="es">Estaba cansado, así que me acosté.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Contraste</h4>
+                                <p class="texto-suave">sin embargo, no obstante, en cambio, aunque</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="es">Es caro; <strong>sin embargo</strong>, merece la pena.</span></p>
+                                <p class="traducao">É caro; no entanto, vale a pena.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Causa e consequência</h4>
+                                <p class="texto-suave">por lo tanto, por consiguiente, debido a, ya que</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="es"><strong>Debido a</strong> la huelga, se cancelaron los vuelos.</span></p>
+                                <p class="traducao">Devido à greve, os voos foram cancelados.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="es">✗ No es alto, pero bajo.</span>
+                                <span class="certo" lang="es">✓ No es alto, sino bajo.</span>
+                                <span class="nota">Para corrigir depois de uma negação usa-se «sino».</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="es">✗ A pesar de llovía, salimos.</span>
+                                <span class="certo" lang="es">✓ A pesar de la lluvia, salimos.</span>
+                                <span class="nota">«A pesar de» + nome; «aunque» + oração.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="espanhol-conectores" data-premium="Ficha de exercícios da unidade 4">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 4</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="sino">
+                                    <p class="item-frase" lang="es">No quiero té, ___ café.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-conectores-a0" value="pero"> <span lang="es">pero</span></label><label><input type="radio" name="espanhol-conectores-a0" value="sino"> <span lang="es">sino</span></label><label><input type="radio" name="espanhol-conectores-a0" value="aunque"> <span lang="es">aunque</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="A pesar de">
+                                    <p class="item-frase" lang="es">___ la lluvia, fuimos a la playa.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-conectores-a1" value="A pesar de"> <span lang="es">A pesar de</span></label><label><input type="radio" name="espanhol-conectores-a1" value="Aunque"> <span lang="es">Aunque</span></label><label><input type="radio" name="espanhol-conectores-a1" value="Sin embargo"> <span lang="es">Sin embargo</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="por lo tanto">
+                                    <p class="item-frase" lang="es">Estaba enfermo; ___, no fue a trabajar.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-conectores-a2" value="por lo tanto"> <span lang="es">por lo tanto</span></label><label><input type="radio" name="espanhol-conectores-a2" value="aunque"> <span lang="es">aunque</span></label><label><input type="radio" name="espanhol-conectores-a2" value="sino"> <span lang="es">sino</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="sin embargo">
+                                    <p class="item-frase" lang="es">Me gusta el cine; ___, prefiero el teatro.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-conectores-a3" value="sin embargo"> <span lang="es">sin embargo</span></label><label><input type="radio" name="espanhol-conectores-a3" value="porque"> <span lang="es">porque</span></label><label><input type="radio" name="espanhol-conectores-a3" value="así que"> <span lang="es">así que</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="porque">
+                                    <p class="item-frase" lang="es">No vino ___ estaba ocupado.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="espanhol-conectores-a4" value="porque"> <span lang="es">porque</span></label><label><input type="radio" name="espanhol-conectores-a4" value="por eso"> <span lang="es">por eso</span></label><label><input type="radio" name="espanhol-conectores-a4" value="sino"> <span lang="es">sino</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="además|asimismo|también">
+                                    <p class="item-frase" lang="es">El hotel es barato. <input type="text" class="item-lacuna" size="10" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off">, está en el centro. (adição)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="aunque|a pesar de que|pese a que">
+                                    <p class="item-frase" lang="es"><input type="text" class="item-lacuna" size="16" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> hacía frío, salimos a pasear. (concessão)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="sino">
+                                    <p class="item-frase" lang="es">No es francés, <input type="text" class="item-lacuna" size="6" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> belga. (correção)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="debido a|a causa de|por">
+                                    <p class="item-frase" lang="es">Llegué tarde <input type="text" class="item-lacuna" size="12" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> el tráfico. (causa)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="por lo tanto|por eso|por consiguiente|así que">
+                                    <p class="item-frase" lang="es">No estudió; <input type="text" class="item-lacuna" size="18" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off">, suspendió. (consequência)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Aunque llovía, salimos.">
+                                    <p class="item-frase" lang="es">Llovía. Salimos.</p>
+                                    <input type="text" class="item-campo" lang="es" placeholder="Aunque…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Como estaba cansado, me acosté pronto.">
+                                    <p class="item-frase" lang="es">Estaba cansado. Me acosté pronto.</p>
+                                    <input type="text" class="item-campo" lang="es" placeholder="Como…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Es caro; sin embargo, merece la pena.|Es caro. Sin embargo, merece la pena.">
+                                    <p class="item-frase" lang="es">Es caro. Merece la pena.</p>
+                                    <input type="text" class="item-campo" lang="es" placeholder="…sin embargo…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve um parágrafo (4–5 frases) em espanhol sobre as vantagens e desvantagens das redes sociais. Usa pelo menos 4 conectores diferentes.</p>
+                                <textarea class="ficha-aberta" lang="es" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="es">Las redes sociales tienen muchas ventajas. En primer lugar, nos permiten estar en contacto con amigos lejanos. Además, son una fuente rápida de información. Sin embargo, pueden crear adicción. Por lo tanto, es importante usarlas con moderación.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="teste-nivel.html" class="botao botao-primario botao-pequeno">Fazer o teste de espanhol</a>
+                </div>
+                <div>
+                    <h4><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</h4>
+                    <ul>
+                        <li><a href="gramatica.html">Gramática</a></li>
+                        <li><a href="vocabulario.html">Vocabulário</a></li>
+                        <li><a href="compreensao.html">Compreensão</a></li>
+                        <li><a href="escrita-conversacao.html">Escrita e conversação</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="teste-nivel.html">Teste de nível</a></li>
+                        <li><a href="exercicios.html">Percurso de exercícios</a></li>
+                        <li><a href="exames.html">Preparação para exames</a></li>
+                        <li><a href="../index.html#linguas">Mudar de língua</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="../planos.html">Planos e preços</a></li>
+                        <li><a href="../conta.html">A minha conta</a></li>
+                        <li><a href="../progresso.html">O meu progresso</a></li>
+                        <li><a href="../sobre.html">Sobre o projeto</a></li>
+                        <li><a href="../sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="../sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

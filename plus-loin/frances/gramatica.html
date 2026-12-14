@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quatro unidades de gramática de francês: tempos verbais, subjonctif, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Livro de gramática — Francês | Plus Loin">
+    <meta property="og:description" content="Quatro unidades de gramática de francês: tempos verbais, subjonctif, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Livro de gramática — Francês | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="../js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="../js/plano.js" defer></script>
+    <script src="../js/api.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <!-- Correção das fichas de exercícios -->
+    <script src="../js/livro.js" defer></script>
+</head>
+<body data-lingua="frances" data-lingua-codigo="fr" data-lingua-nome="Francês">
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="../planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="../entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Seletor de língua -->
+            <details class="seletor-lingua">
+                <summary aria-label="Mudar de língua"><img src="../img/bandeiras/fr.svg" alt="" class="bandeira seletor-bandeira" width="21" height="14"> <span class="seletor-nome">Francês</span></summary>
+                <div class="seletor-lista">
+                    <p class="seletor-titulo">Mudar de língua</p>
+                    <a href="../ingles/gramatica.html"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a>
+                    <a href="../frances/gramatica.html" class="atual" aria-current="true"><img src="../img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a>
+                    <a href="../espanhol/gramatica.html"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a>
+                    <a href="../alemao/gramatica.html"><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a>
+                    <a href="../italiano/gramatica.html"><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a>
+                    <a href="../index.html" class="seletor-todas">← Ver todas as línguas</a>
+                </div>
+            </details>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="teste-nivel.html">Teste de nível</a>
+                <a href="exercicios.html">Exercícios</a>
+                <a href="gramatica.html" class="ativo" aria-current="page">Gramática</a>
+                <a href="vocabulario.html">Vocabulário</a>
+                <a href="compreensao.html">Compreensão</a>
+                <a href="escrita-conversacao.html">Escrita e oral</a>
+                <a href="exames.html">Exames</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="../index.html">Línguas</a> <span>/</span> <a href="index.html"><img src="../img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a> <span>/</span> Livro de gramática</nav>
+                <h1>Livro de gramática</h1>
+                <p>Quatro unidades de gramática de francês: tempos verbais, subjonctif, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.</p>
+            </div>
+        </section>
+
+        <!-- ========== LIVRO DE GRAMÁTICA ========== -->
+        <!-- Cada unidade tem explicação, quadro, exemplos, erros frequentes e uma ficha de exercícios -->
+        <section class="secao livro">
+            <div class="container com-indice">
+
+                <!-- Índice do livro -->
+                <aside class="indice">
+                    <h4>Índice</h4>
+                    <a href="#tempos"><span class="indice-num">1</span> Tempos verbais complexos <span class="indice-progresso" data-progresso="frances-tempos"></span></a>
+                    <a href="#conjuntivo"><span class="indice-num">2</span> Subjonctif <span class="indice-progresso" data-progresso="frances-conjuntivo"></span></a>
+                    <a href="#passiva"><span class="indice-num">3</span> Voz passiva <span class="indice-premium" data-so-gratuito title="Ficha Premium">⭐</span> <span class="indice-progresso" data-progresso="frances-passiva"></span></a>
+                    <a href="#conectores"><span class="indice-num">4</span> Conectores <span class="indice-premium" data-so-gratuito title="Ficha Premium">⭐</span> <span class="indice-progresso" data-progresso="frances-conectores"></span></a>
+                    <p class="indice-nota">As tuas respostas ficam guardadas neste navegador.</p>
+                </aside>
+
+                <div class="livro-paginas">
+                    <!-- =============== UNIDADE 1 =============== -->
+                    <article class="unidade" id="tempos">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 1</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b1">B1</span> <span class="etiqueta etiqueta-b2">B2</span></div>
+                            <h2>Tempos verbais complexos</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Distinguir o passé composé e o imparfait</li>
+                            <li>Usar o plus-que-parfait para ações anteriores</li>
+                            <li>Usar o futur antérieur depois de quand e dès que</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>No passado, o <strong>passé composé</strong> apresenta ações concluídas e pontuais, enquanto o <strong>imparfait</strong> descreve situações, hábitos e ações em curso. O <strong>plus-que-parfait</strong> (imparfait de avoir/être + particípio) indica uma ação anterior a outra ação passada.</p>
+                        <p>Para o futuro, o <strong>futur antérieur</strong> (futur de avoir/être + particípio) indica uma ação que estará concluída antes de outra. Usa-se muito depois de <em>quand, lorsque, dès que</em> e <em>après que</em>.</p>
+
+                        <div class="regra">
+                            <h4>📋 Formação dos tempos</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Tempo</th><th>Formação</th><th>Exemplo</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>Passé composé</td><td>avoir/être (presente) + particípio</td><td lang="fr">J'ai mangé. / Je suis parti.</td></tr>
+                                    <tr><td>Imparfait</td><td>radical de «nous» + -ais, -ait…</td><td lang="fr">Je mangeais.</td></tr>
+                                    <tr><td>Plus-que-parfait</td><td>avoir/être (imparfait) + particípio</td><td lang="fr">J'avais mangé. / J'étais parti.</td></tr>
+                                    <tr><td>Futur antérieur</td><td>avoir/être (futur) + particípio</td><td lang="fr">J'aurai mangé. / Je serai parti.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Plus-que-parfait</h4>
+                                <p class="texto-suave">Ação anterior a outra ação passada.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="fr">Quand je suis arrivé, le train <strong>était</strong> déjà <strong>parti</strong>.</span></p>
+                                <p class="traducao">Quando cheguei, o comboio já tinha partido.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Futur antérieur</h4>
+                                <p class="texto-suave">Ação que estará concluída antes de outra no futuro.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="fr">Quand tu <strong>auras fini</strong>, appelle-moi.</span></p>
+                                <p class="traducao">Quando tiveres terminado, liga-me.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="fr">✗ Quand j'étais petit, j'ai joué au foot tous les jours.</span>
+                                <span class="certo" lang="fr">✓ Quand j'étais petit, je jouais au foot tous les jours.</span>
+                                <span class="nota">Hábitos no passado pedem o imparfait.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="fr">✗ Elle a parti hier.</span>
+                                <span class="certo" lang="fr">✓ Elle est partie hier.</span>
+                                <span class="nota">«Partir» forma o passé composé com être e concorda com o sujeito.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="frances-tempos">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 1</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="avait">
+                                    <p class="item-frase" lang="fr">Quand je suis arrivé, le film ___ déjà commencé.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-tempos-a0" value="a"> <span lang="fr">a</span></label><label><input type="radio" name="frances-tempos-a0" value="avait"> <span lang="fr">avait</span></label><label><input type="radio" name="frances-tempos-a0" value="aura"> <span lang="fr">aura</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="faisait">
+                                    <p class="item-frase" lang="fr">Hier, il ___ beau, alors nous sommes allés à la plage.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-tempos-a1" value="a fait"> <span lang="fr">a fait</span></label><label><input type="radio" name="frances-tempos-a1" value="faisait"> <span lang="fr">faisait</span></label><label><input type="radio" name="frances-tempos-a1" value="fera"> <span lang="fr">fera</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="auras fini">
+                                    <p class="item-frase" lang="fr">Dès que tu ___ tes devoirs, tu pourras sortir.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-tempos-a2" value="as fini"> <span lang="fr">as fini</span></label><label><input type="radio" name="frances-tempos-a2" value="auras fini"> <span lang="fr">auras fini</span></label><label><input type="radio" name="frances-tempos-a2" value="avais fini"> <span lang="fr">avais fini</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="dormais">
+                                    <p class="item-frase" lang="fr">Pendant que je ___, le téléphone a sonné.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-tempos-a3" value="dormais"> <span lang="fr">dormais</span></label><label><input type="radio" name="frances-tempos-a3" value="ai dormi"> <span lang="fr">ai dormi</span></label><label><input type="radio" name="frances-tempos-a3" value="dormirai"> <span lang="fr">dormirai</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="avait lu">
+                                    <p class="item-frase" lang="fr">Elle m'a dit qu'elle ___ déjà ce livre.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-tempos-a4" value="a lu"> <span lang="fr">a lu</span></label><label><input type="radio" name="frances-tempos-a4" value="avait lu"> <span lang="fr">avait lu</span></label><label><input type="radio" name="frances-tempos-a4" value="lira"> <span lang="fr">lira</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="étions déjà partis|étions déjà parties">
+                                    <p class="item-frase" lang="fr">Quand il est arrivé, nous <input type="text" class="item-lacuna" size="21" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (partir, déjà).</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="allais">
+                                    <p class="item-frase" lang="fr">Quand j'étais enfant, j'<input type="text" class="item-lacuna" size="8" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> (aller) souvent chez ma grand-mère.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="a regardé">
+                                    <p class="item-frase" lang="fr">Hier soir, elle <input type="text" class="item-lacuna" size="11" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> (regarder) un film.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="auras terminé">
+                                    <p class="item-frase" lang="fr">Quand tu <input type="text" class="item-lacuna" size="15" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> (terminer), envoie-moi le rapport.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="avais déménagé">
+                                    <p class="item-frase" lang="fr">Il ne savait pas que j'<input type="text" class="item-lacuna" size="16" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (déménager).</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Après avoir mangé, je suis sorti.">
+                                    <p class="item-frase" lang="fr">J'ai mangé. Ensuite, je suis sorti.</p>
+                                    <input type="text" class="item-campo" lang="fr" placeholder="Après avoir…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Quand j&#x27;aurai fini le travail, je t&#x27;appellerai.|Quand j&#x27;aurai terminé le travail, je t&#x27;appellerai.">
+                                    <p class="item-frase" lang="fr">Je finirai le travail. Ensuite, je t'appellerai.</p>
+                                    <input type="text" class="item-campo" lang="fr" placeholder="Quand j&#x27;aurai…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Il a cherché les clés qu&#x27;il avait perdues.">
+                                    <p class="item-frase" lang="fr">Il a perdu ses clés. Il les a cherchées.</p>
+                                    <input type="text" class="item-campo" lang="fr" placeholder="Il a cherché les clés qu&#x27;il…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve 3 ou 4 frases em francês sobre as férias da tua infância: descreve como eram (imparfait) e conta um acontecimento marcante (passé composé).</p>
+                                <textarea class="ficha-aberta" lang="fr" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="fr">Quand j'étais petit, nous passions les vacances à la campagne chez mes grands-parents. Il faisait toujours chaud et nous jouions dehors toute la journée. Un été, mon frère est tombé d'un arbre et nous sommes allés à l'hôpital. Heureusement, ce n'était pas grave.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 2 =============== -->
+                    <article class="unidade" id="conjuntivo">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 2</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span></div>
+                            <h2>Subjonctif</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Formar o subjonctif présent dos verbos regulares e irregulares</li>
+                            <li>Saber quando usar o subjonctif ou o indicatif</li>
+                            <li>Usar as conjunções que pedem subjonctif</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>O <strong>subjonctif présent</strong> forma-se a partir do radical da 3.ª pessoa do plural do presente (<em>ils parlent → que je parle</em>) com as terminações -e, -es, -e, -ions, -iez, -ent. Alguns verbos são irregulares: être (que je sois), avoir (que j'aie), faire (que je fasse), aller (que j'aille), pouvoir (que je puisse), savoir (que je sache).</p>
+                        <p>Usa-se depois de expressões de vontade, obrigação, emoção, dúvida e possibilidade (<em>vouloir que, il faut que, être content que, douter que</em>) e depois de conjunções como <em>bien que, pour que, avant que, à moins que</em>. Depois de <em>penser que</em> e <em>croire que</em> na afirmativa usa-se o indicatif.</p>
+
+                        <div class="regra">
+                            <h4>📋 Subjonctif présent</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Verbo</th><th>que je</th><th>que nous</th><th>qu'ils</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>parler</td><td>parle</td><td>parlions</td><td lang="fr">parlent</td></tr>
+                                    <tr><td>finir</td><td>finisse</td><td>finissions</td><td lang="fr">finissent</td></tr>
+                                    <tr><td>être</td><td>sois</td><td>soyons</td><td lang="fr">soient</td></tr>
+                                    <tr><td>avoir</td><td>aie</td><td>ayons</td><td lang="fr">aient</td></tr>
+                                    <tr><td>faire</td><td>fasse</td><td>fassions</td><td lang="fr">fassent</td></tr>
+                                    <tr><td>aller</td><td>aille</td><td>allions</td><td lang="fr">aillent</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Depois de expressões de obrigação</h4>
+                                <p class="texto-suave">il faut que, il est nécessaire que…</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="fr">Il faut que tu <strong>viennes</strong> demain.</span></p>
+                                <p class="traducao">É preciso que venhas amanhã.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Depois de expressões de emoção</h4>
+                                <p class="texto-suave">être content que, avoir peur que…</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="fr">Je suis content que tu <strong>sois</strong> là.</span></p>
+                                <p class="traducao">Estou contente por estares cá.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="fr">✗ Je pense qu'il soit malade.</span>
+                                <span class="certo" lang="fr">✓ Je pense qu'il est malade.</span>
+                                <span class="nota">«Penser que» na afirmativa pede o indicatif.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="fr">✗ Bien qu'il est riche, il vit simplement.</span>
+                                <span class="certo" lang="fr">✓ Bien qu'il soit riche, il vit simplement.</span>
+                                <span class="nota">«Bien que» pede sempre o subjonctif.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="frances-conjuntivo">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 2</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="remplissiez">
+                                    <p class="item-frase" lang="fr">Il faut que vous ___ ce formulaire.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-conjuntivo-a0" value="remplissez"> <span lang="fr">remplissez</span></label><label><input type="radio" name="frances-conjuntivo-a0" value="remplissiez"> <span lang="fr">remplissiez</span></label><label><input type="radio" name="frances-conjuntivo-a0" value="remplirez"> <span lang="fr">remplirez</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="sois">
+                                    <p class="item-frase" lang="fr">Je suis content que tu ___ là.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-conjuntivo-a1" value="es"> <span lang="fr">es</span></label><label><input type="radio" name="frances-conjuntivo-a1" value="sois"> <span lang="fr">sois</span></label><label><input type="radio" name="frances-conjuntivo-a1" value="seras"> <span lang="fr">seras</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="a">
+                                    <p class="item-frase" lang="fr">Je crois qu'il ___ raison.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-conjuntivo-a2" value="a"> <span lang="fr">a</span></label><label><input type="radio" name="frances-conjuntivo-a2" value="ait"> <span lang="fr">ait</span></label><label><input type="radio" name="frances-conjuntivo-a2" value="eût"> <span lang="fr">eût</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="pleuve">
+                                    <p class="item-frase" lang="fr">Je partirai avant qu'il ne ___.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-conjuntivo-a3" value="pleut"> <span lang="fr">pleut</span></label><label><input type="radio" name="frances-conjuntivo-a3" value="pleuve"> <span lang="fr">pleuve</span></label><label><input type="radio" name="frances-conjuntivo-a3" value="pleuvra"> <span lang="fr">pleuvra</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="soit">
+                                    <p class="item-frase" lang="fr">Bien qu'elle ___ fatiguée, elle a continué.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-conjuntivo-a4" value="était"> <span lang="fr">était</span></label><label><input type="radio" name="frances-conjuntivo-a4" value="soit"> <span lang="fr">soit</span></label><label><input type="radio" name="frances-conjuntivo-a4" value="sera"> <span lang="fr">sera</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="fasses">
+                                    <p class="item-frase" lang="fr">Il faut que tu <input type="text" class="item-lacuna" size="8" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (faire) attention.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="viennent">
+                                    <p class="item-frase" lang="fr">Je veux qu'ils <input type="text" class="item-lacuna" size="10" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> (venir) demain.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="puissiez">
+                                    <p class="item-frase" lang="fr">C'est dommage que vous ne <input type="text" class="item-lacuna" size="10" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> (pouvoir) pas venir.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="sache">
+                                    <p class="item-frase" lang="fr">Je doute qu'elle <input type="text" class="item-lacuna" size="7" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> (savoir) la réponse.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="comprennes">
+                                    <p class="item-frase" lang="fr">Je t'explique pour que tu <input type="text" class="item-lacuna" size="12" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (comprendre).</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Il faut que tu partes.">
+                                    <p class="item-frase" lang="fr">Tu dois partir.</p>
+                                    <input type="text" class="item-campo" lang="fr" placeholder="Il faut que…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Bien qu&#x27;il soit malade, il travaille.">
+                                    <p class="item-frase" lang="fr">Il est malade, mais il travaille.</p>
+                                    <input type="text" class="item-campo" lang="fr" placeholder="Bien qu&#x27;il…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Je suis heureux que vous soyez là.">
+                                    <p class="item-frase" lang="fr">Vous êtes là. Je suis heureux.</p>
+                                    <input type="text" class="item-campo" lang="fr" placeholder="Je suis heureux que…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve 3 frases em francês com conselhos para um amigo que vai estudar para França. Começa com: Il faut que…, Il est important que… e Je voudrais que…</p>
+                                <textarea class="ficha-aberta" lang="fr" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="fr">Il faut que tu fasses tes valises à l'avance. Il est important que tu ouvres un compte bancaire dès ton arrivée. Je voudrais que tu m'appelles chaque semaine pour me raconter ta vie là-bas.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 3 =============== -->
+                    <article class="unidade" id="passiva">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 3</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b1">B1</span> <span class="etiqueta etiqueta-b2">B2</span></div>
+                            <h2>Voz passiva</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Formar a voz passiva com être</li>
+                            <li>Fazer a concordância do particípio</li>
+                            <li>Usar as alternativas com on e com a forma pronominal</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>A voz passiva forma-se com o verbo <strong>être</strong> no tempo da frase ativa + o <strong>particípio passado</strong>, que concorda em género e número com o sujeito: <em>la maison a été vendue</em>. O agente é introduzido por <strong>par</strong> (ou <strong>de</strong> com verbos de sentimento: <em>il est aimé de tous</em>).</p>
+                        <p>No francês falado prefere-se muitas vezes a forma ativa com <strong>on</strong> (<em>On a vendu la maison</em>) ou a construção pronominal (<em>Ce livre se vend bien</em>).</p>
+
+                        <div class="regra">
+                            <h4>📋 Da ativa para a passiva</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Tempo</th><th>Voz ativa</th><th>Voz passiva</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>Présent</td><td>On construit un pont.</td><td lang="fr">Un pont est construit.</td></tr>
+                                    <tr><td>Passé composé</td><td>On a construit un pont.</td><td lang="fr">Un pont a été construit.</td></tr>
+                                    <tr><td>Imparfait</td><td>On construisait un pont.</td><td lang="fr">Un pont était construit.</td></tr>
+                                    <tr><td>Futur</td><td>On construira un pont.</td><td lang="fr">Un pont sera construit.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Voix passive</h4>
+                                <p class="texto-suave">être + particípio passado.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="fr">La loi <strong>a été votée</strong> par le Parlement.</span></p>
+                                <p class="traducao">A lei foi aprovada pelo Parlamento.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Alternativa com «on»</h4>
+                                <p class="texto-suave">Muito frequente na oralidade.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="fr"><strong>On a construit</strong> ce pont en 1990.</span></p>
+                                <p class="traducao">Esta ponte foi construída em 1990.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="fr">✗ Les lettres ont été envoyé.</span>
+                                <span class="certo" lang="fr">✓ Les lettres ont été envoyées.</span>
+                                <span class="nota">Na passiva o particípio concorda com o sujeito.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="fr">✗ La loi a été votée de le Parlement.</span>
+                                <span class="certo" lang="fr">✓ La loi a été votée par le Parlement.</span>
+                                <span class="nota">O agente é introduzido por «par».</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="frances-passiva" data-premium="Ficha de exercícios da unidade 3">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 3</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="a été construit">
+                                    <p class="item-frase" lang="fr">Ce château ___ au XVIe siècle.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-passiva-a0" value="a construit"> <span lang="fr">a construit</span></label><label><input type="radio" name="frances-passiva-a0" value="a été construit"> <span lang="fr">a été construit</span></label><label><input type="radio" name="frances-passiva-a0" value="est construisant"> <span lang="fr">est construisant</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="seront publiés">
+                                    <p class="item-frase" lang="fr">Les résultats ___ demain.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-passiva-a1" value="seront publiés"> <span lang="fr">seront publiés</span></label><label><input type="radio" name="frances-passiva-a1" value="publieront"> <span lang="fr">publieront</span></label><label><input type="radio" name="frances-passiva-a1" value="sont publiant"> <span lang="fr">sont publiant</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="réparée">
+                                    <p class="item-frase" lang="fr">La voiture a été ___ par mon père.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-passiva-a2" value="réparé"> <span lang="fr">réparé</span></label><label><input type="radio" name="frances-passiva-a2" value="réparée"> <span lang="fr">réparée</span></label><label><input type="radio" name="frances-passiva-a2" value="réparés"> <span lang="fr">réparés</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="de">
+                                    <p class="item-frase" lang="fr">Ce professeur est respecté ___ tous ses élèves.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-passiva-a3" value="de"> <span lang="fr">de</span></label><label><input type="radio" name="frances-passiva-a3" value="à"> <span lang="fr">à</span></label><label><input type="radio" name="frances-passiva-a3" value="pour"> <span lang="fr">pour</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="se parle">
+                                    <p class="item-frase" lang="fr">Le français ___ dans plusieurs pays.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-passiva-a4" value="se parle"> <span lang="fr">se parle</span></label><label><input type="radio" name="frances-passiva-a4" value="parle"> <span lang="fr">parle</span></label><label><input type="radio" name="frances-passiva-a4" value="est parlant"> <span lang="fr">est parlant</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="sont nettoyées">
+                                    <p class="item-frase" lang="fr">Les fenêtres <input type="text" class="item-lacuna" size="16" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (nettoyer) tous les lundis. (présent)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="a été arrêté">
+                                    <p class="item-frase" lang="fr">Le voleur <input type="text" class="item-lacuna" size="14" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> (arrêter) hier soir. (passé composé)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="sera annulée">
+                                    <p class="item-frase" lang="fr">La réunion <input type="text" class="item-lacuna" size="14" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> (annuler) demain. (futur)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="ont été vendues">
+                                    <p class="item-frase" lang="fr">Ces maisons <input type="text" class="item-lacuna" size="17" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> (vendre) l'année dernière. (passé composé)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="a été écrite">
+                                    <p class="item-frase" lang="fr">La lettre <input type="text" class="item-lacuna" size="14" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (écrire) par Marie. (passé composé)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="La souris a été mangée par le chat.">
+                                    <p class="item-frase" lang="fr">Le chat a mangé la souris.</p>
+                                    <input type="text" class="item-campo" lang="fr" placeholder="La souris…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Mon vélo a été volé.">
+                                    <p class="item-frase" lang="fr">On a volé mon vélo.</p>
+                                    <input type="text" class="item-campo" lang="fr" placeholder="Mon vélo…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="La bibliothèque sera inaugurée par le maire.">
+                                    <p class="item-frase" lang="fr">Le maire inaugurera la bibliothèque.</p>
+                                    <input type="text" class="item-campo" lang="fr" placeholder="La bibliothèque…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve 3 ou 4 frases em francês a explicar como se faz o pão. Usa a voz passiva ou a construção com on.</p>
+                                <textarea class="ficha-aberta" lang="fr" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="fr">D'abord, la farine est mélangée avec de l'eau, du sel et de la levure. Ensuite, la pâte est pétrie et on la laisse reposer. Puis, le pain est cuit au four. Enfin, il est vendu dans les boulangeries.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 4 =============== -->
+                    <article class="unidade" id="conectores">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 4</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span></div>
+                            <h2>Conectores</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Exprimir adição, contraste, causa e consequência</li>
+                            <li>Distinguir malgré e bien que</li>
+                            <li>Organizar um texto argumentativo</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>Os conectores lógicos são essenciais nas provas escritas do DELF e do DALF. Alguns introduzem uma oração (<em>parce que, bien que, alors que</em>), outros um nome (<em>grâce à, à cause de, malgré</em>) e outros ligam frases (<em>cependant, donc, par conséquent</em>).</p>
+                        <p>Atenção: <strong>grâce à</strong> introduz uma causa positiva e <strong>à cause de</strong> uma causa negativa. <strong>Bien que</strong> exige o subjonctif, enquanto <strong>malgré</strong> é seguido de um nome.</p>
+
+                        <div class="regra">
+                            <h4>📋 Conectores por função</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Função</th><th>Conectores</th><th>Exemplo</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>Adição</td><td>de plus, en outre, par ailleurs</td><td lang="fr">De plus, c'est gratuit.</td></tr>
+                                    <tr><td>Contraste</td><td>cependant, pourtant, en revanche, alors que</td><td lang="fr">Il est riche ; pourtant, il est malheureux.</td></tr>
+                                    <tr><td>Concessão</td><td>bien que (+ subj.), malgré (+ nome)</td><td lang="fr">Malgré la pluie, nous sommes sortis.</td></tr>
+                                    <tr><td>Causa</td><td>parce que, car, puisque, grâce à, à cause de</td><td lang="fr">Grâce à toi, j'ai réussi.</td></tr>
+                                    <tr><td>Consequência</td><td>donc, par conséquent, c'est pourquoi</td><td lang="fr">Il pleuvait, donc je suis resté.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Contraste</h4>
+                                <p class="texto-suave">cependant, pourtant, en revanche, alors que</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="fr">Il est riche ; <strong>pourtant</strong>, il vit simplement.</span></p>
+                                <p class="traducao">É rico; no entanto, vive de forma simples.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Causa e consequência</h4>
+                                <p class="texto-suave">donc, par conséquent, grâce à, à cause de</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="fr"><strong>À cause de</strong> la grève, les trains sont annulés.</span></p>
+                                <p class="traducao">Por causa da greve, os comboios foram cancelados.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="fr">✗ Malgré il pleut, je sors.</span>
+                                <span class="certo" lang="fr">✓ Malgré la pluie, je sors.</span>
+                                <span class="nota">«Malgré» + nome; «bien que» + subjonctif.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="fr">✗ Grâce à la grève, je suis arrivé en retard.</span>
+                                <span class="certo" lang="fr">✓ À cause de la grève, je suis arrivé en retard.</span>
+                                <span class="nota">«Grâce à» só se usa para causas positivas.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="frances-conectores" data-premium="Ficha de exercícios da unidade 4">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 4</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="Malgré">
+                                    <p class="item-frase" lang="fr">___ la pluie, le match a eu lieu.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-conectores-a0" value="Bien que"> <span lang="fr">Bien que</span></label><label><input type="radio" name="frances-conectores-a0" value="Malgré"> <span lang="fr">Malgré</span></label><label><input type="radio" name="frances-conectores-a0" value="Pourtant"> <span lang="fr">Pourtant</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="grâce à">
+                                    <p class="item-frase" lang="fr">J'ai réussi ___ tes conseils.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-conectores-a1" value="grâce à"> <span lang="fr">grâce à</span></label><label><input type="radio" name="frances-conectores-a1" value="à cause de"> <span lang="fr">à cause de</span></label><label><input type="radio" name="frances-conectores-a1" value="malgré"> <span lang="fr">malgré</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="cependant">
+                                    <p class="item-frase" lang="fr">Il est intelligent ; ___, il ne travaille pas.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-conectores-a2" value="cependant"> <span lang="fr">cependant</span></label><label><input type="radio" name="frances-conectores-a2" value="donc"> <span lang="fr">donc</span></label><label><input type="radio" name="frances-conectores-a2" value="car"> <span lang="fr">car</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="parce que">
+                                    <p class="item-frase" lang="fr">Je ne viens pas ___ je suis malade.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-conectores-a3" value="parce que"> <span lang="fr">parce que</span></label><label><input type="radio" name="frances-conectores-a3" value="donc"> <span lang="fr">donc</span></label><label><input type="radio" name="frances-conectores-a3" value="pourtant"> <span lang="fr">pourtant</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="alors que">
+                                    <p class="item-frase" lang="fr">Marie aime le sport, ___ son frère préfère lire.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="frances-conectores-a4" value="alors que"> <span lang="fr">alors que</span></label><label><input type="radio" name="frances-conectores-a4" value="malgré"> <span lang="fr">malgré</span></label><label><input type="radio" name="frances-conectores-a4" value="grâce à"> <span lang="fr">grâce à</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="de plus|en outre|par ailleurs|en plus">
+                                    <p class="item-frase" lang="fr">Le film était long. <input type="text" class="item-lacuna" size="14" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off">, il était ennuyeux. (adição)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="bien qu&#x27;|quoiqu&#x27;|bien que|quoique">
+                                    <p class="item-frase" lang="fr"><input type="text" class="item-lacuna" size="10" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> il soit tard, nous continuons. (concessão)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="par conséquent|donc|c&#x27;est pourquoi|en conséquence">
+                                    <p class="item-frase" lang="fr">Il a beaucoup neigé. <input type="text" class="item-lacuna" size="16" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off">, les écoles sont fermées. (consequência)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="à cause de|en raison de">
+                                    <p class="item-frase" lang="fr">Le vol a été annulé <input type="text" class="item-lacuna" size="14" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> la tempête. (causa negativa)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="en conclusion|pour conclure|en somme|bref|finalement">
+                                    <p class="item-frase" lang="fr"><input type="text" class="item-lacuna" size="15" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off">, ce projet a été une réussite. (conclusão)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Malgré la pluie, nous sommes sortis.">
+                                    <p class="item-frase" lang="fr">Il pleuvait. Nous sommes sortis.</p>
+                                    <input type="text" class="item-campo" lang="fr" placeholder="Malgré…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Bien qu&#x27;il soit malade, il travaille.">
+                                    <p class="item-frase" lang="fr">Il est malade. Il travaille.</p>
+                                    <input type="text" class="item-campo" lang="fr" placeholder="Bien qu&#x27;il…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Comme il était fatigué, il est rentré tôt.">
+                                    <p class="item-frase" lang="fr">Il était fatigué. Il est rentré tôt.</p>
+                                    <input type="text" class="item-campo" lang="fr" placeholder="Comme…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve um parágrafo (4–5 frases) em francês sobre as vantagens e as desvantagens do teletrabalho. Usa pelo menos 4 conectores diferentes.</p>
+                                <textarea class="ficha-aberta" lang="fr" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="fr">Le télétravail présente de nombreux avantages. D'abord, il permet de gagner du temps. De plus, on est souvent plus concentré à la maison. Cependant, certains salariés se sentent isolés. Par conséquent, il me semble important de garder quelques jours au bureau.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="teste-nivel.html" class="botao botao-primario botao-pequeno">Fazer o teste de francês</a>
+                </div>
+                <div>
+                    <h4><img src="../img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</h4>
+                    <ul>
+                        <li><a href="gramatica.html">Gramática</a></li>
+                        <li><a href="vocabulario.html">Vocabulário</a></li>
+                        <li><a href="compreensao.html">Compreensão</a></li>
+                        <li><a href="escrita-conversacao.html">Escrita e conversação</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="teste-nivel.html">Teste de nível</a></li>
+                        <li><a href="exercicios.html">Percurso de exercícios</a></li>
+                        <li><a href="exames.html">Preparação para exames</a></li>
+                        <li><a href="../index.html#linguas">Mudar de língua</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="../planos.html">Planos e preços</a></li>
+                        <li><a href="../conta.html">A minha conta</a></li>
+                        <li><a href="../progresso.html">O meu progresso</a></li>
+                        <li><a href="../sobre.html">Sobre o projeto</a></li>
+                        <li><a href="../sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="../sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

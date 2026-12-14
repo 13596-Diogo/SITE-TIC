@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Finalizar a subscrição do Plus Loin Premium (pagamento simulado).">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Assinar o Premium | Plus Loin">
+    <meta property="og:description" content="Finalizar a subscrição do Plus Loin Premium (pagamento simulado).">
+    <meta property="og:locale" content="pt_PT">
+    <title>Assinar o Premium | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="js/plano.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <!-- Pagamento simulado -->
+    <script src="js/planos.js" defer></script>
+</head>
+<body>
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html#linguas">Línguas</a>
+                <a href="index.html#niveis">Níveis</a>
+                <a href="index.html#como-funciona">Como funciona</a>
+                <a href="index.html#faq">Perguntas</a>
+                <a href="progresso.html">O meu progresso</a>
+                <a href="sobre.html">Sobre o projeto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="index.html">Início</a> <span>/</span> Assinar o Premium</nav>
+                <h1>Assinar o Premium</h1>
+                <p>Escolhe o plano, preenche os teus dados e confirma.</p>
+            </div>
+        </section>
+
+        <div class="container">
+            <p class="aviso-demo" role="note">🧪 <strong>Pagamento simulado.</strong> Nenhum valor é cobrado e não te pedimos dados bancários. Este passo mostra como funcionaria a compra num site real.</p>
+        </div>
+
+        <section class="secao checkout" id="checkout">
+            <div class="container checkout-grelha">
+
+                <!-- ===== Formulário ===== -->
+                <form class="cartao checkout-form" id="checkout-form" novalidate>
+                    <h2>Finalizar a subscrição</h2>
+
+                    <fieldset>
+                        <legend><span class="passo-numero">1</span> Escolhe o plano</legend>
+                        <div class="opcoes-plano">
+                            <label class="opcao-plano">
+                                <input type="radio" name="plano" value="mensal">
+                                <span><strong>Mensal</strong><span class="texto-suave">19,99 € por mês</span></span>
+                            </label>
+                            <label class="opcao-plano">
+                                <input type="radio" name="plano" value="anual" checked>
+                                <span><strong>Anual <span class="ciclo-poupanca">−37%</span></strong><span class="texto-suave">149,99 € por ano</span></span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend><span class="passo-numero">2</span> Os teus dados</legend>
+                        <div class="campo">
+                            <label for="ck-nome">Nome</label>
+                            <input type="text" id="ck-nome" autocomplete="name" required>
+                        </div>
+                        <div class="campo">
+                            <label for="ck-email">Email</label>
+                            <input type="email" id="ck-email" autocomplete="email" required>
+                        </div>
+                        <div class="campo">
+                            <label for="ck-nif">NIF <span class="texto-suave">(opcional, para a fatura)</span></label>
+                            <input type="text" id="ck-nif" inputmode="numeric" maxlength="9" autocomplete="off" placeholder="123456789">
+                        </div>
+                        <p class="texto-suave pequeno" id="ck-dados-nota">Sem servidor, os dados ficam só no teu navegador.</p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend><span class="passo-numero">3</span> Forma de pagamento</legend>
+                        <div class="metodos">
+                            <label class="metodo"><input type="radio" name="metodo" value="MB WAY" checked> <span>📱 MB WAY</span></label>
+                            <label class="metodo"><input type="radio" name="metodo" value="Cartão"> <span>💳 Cartão</span></label>
+                            <label class="metodo"><input type="radio" name="metodo" value="Multibanco"> <span>🏧 Multibanco</span></label>
+                            <label class="metodo"><input type="radio" name="metodo" value="PayPal"> <span>🅿️ PayPal</span></label>
+                        </div>
+                        <p class="metodo-info" id="metodo-info"></p>
+                    </fieldset>
+
+                    <label class="checkout-termos">
+                        <input type="checkbox" id="ck-termos" required>
+                        <span>Aceito que a subscrição se renova automaticamente até eu a cancelar.</span>
+                    </label>
+
+                    <p class="checkout-erro" id="checkout-erro" role="alert" hidden></p>
+                    <button type="submit" class="botao botao-primario botao-largo" id="checkout-pagar">Confirmar subscrição (simulação)</button>
+                </form>
+
+                <!-- ===== Resumo ===== -->
+                <aside class="cartao checkout-resumo" aria-labelledby="resumo-titulo">
+                    <h2 id="resumo-titulo">Resumo</h2>
+                    <dl class="resumo-linhas">
+                        <div><dt id="resumo-plano">Premium anual</dt><dd id="resumo-preco">149,99 €</dd></div>
+                        <div id="resumo-desconto-linha" hidden><dt id="resumo-desconto-nome">Desconto</dt><dd id="resumo-desconto">−0,00 €</dd></div>
+                        <div class="resumo-total"><dt>Total hoje</dt><dd id="resumo-total">149,99 €</dd></div>
+                    </dl>
+                    <p class="texto-suave pequeno" id="resumo-iva">Inclui IVA (23%): 9,35 €</p>
+                    <p class="texto-suave pequeno" id="resumo-renova">Renova a —. Cancelas quando quiseres.</p>
+
+                    <form class="codigo-form" id="ck-codigo-form">
+                        <label for="ck-codigo" class="sr-only">Código de desconto</label>
+                        <input type="text" id="ck-codigo" placeholder="Código de desconto" autocomplete="off" spellcheck="false">
+                        <button type="submit" class="botao botao-contorno botao-pequeno">Aplicar</button>
+                    </form>
+                    <p class="codigo-mensagem" id="ck-codigo-mensagem" aria-live="polite"></p>
+
+                    <ul class="checkout-garantias">
+                        <li>🔒 Pagamento seguro</li>
+                        <li>↩️ 14 dias de garantia</li>
+                        <li>✖️ Sem fidelização</li>
+                    </ul>
+                </aside>
+
+                <!-- ===== Sucesso ===== -->
+                <div class="cartao checkout-sucesso" id="checkout-sucesso" hidden tabindex="-1">
+                    <span class="checkout-sucesso-icone" aria-hidden="true">🎉</span>
+                    <h2>Bem-vindo ao Premium!</h2>
+                    <p>Já tens acesso a tudo: níveis C1 e C2, exercícios ilimitados, livro de gramática completo e certificados.</p>
+                    <div class="recibo" id="recibo"></div>
+                    <div class="grupo-botoes centrado">
+                        <a href="index.html#linguas" class="botao botao-primario">Começar a estudar</a>
+                        <a href="planos.html#conta" class="botao botao-contorno">Ver a minha conta</a>
+                        <button type="button" class="botao botao-contorno" id="recibo-imprimir">🖨️ Imprimir recibo</button>
+                    </div>
+                </div>
+
+                <!-- ===== Precisa de conta (com o servidor ligado) ===== -->
+                <div class="cartao checkout-sucesso" id="checkout-sessao" hidden>
+                    <span class="checkout-sucesso-icone" aria-hidden="true">👤</span>
+                    <h2>Entra na tua conta para assinar</h2>
+                    <p>O Premium fica associado à tua conta e o pagamento é registado na base de dados.</p>
+                    <div class="grupo-botoes centrado">
+                        <a href="entrar.html" class="botao botao-primario" id="checkout-sessao-link">Entrar</a>
+                        <a href="entrar.html?modo=registar" class="botao botao-contorno" id="checkout-sessao-registar">Criar conta</a>
+                    </div>
+                </div>
+
+                <!-- ===== Já é Premium ===== -->
+                <div class="cartao checkout-sucesso" id="checkout-ja" hidden>
+                    <span class="checkout-sucesso-icone" aria-hidden="true">⭐</span>
+                    <h2>Já tens o Premium</h2>
+                    <p>A tua conta já é Premium. Podes ver os detalhes ou cancelar a renovação na tua conta.</p>
+                    <a href="planos.html#conta" class="botao botao-primario">Ver a minha conta</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="index.html#linguas" class="botao botao-primario botao-pequeno">Escolher uma língua</a>
+                </div>
+                <div>
+                    <h4>Línguas</h4>
+                    <ul>
+                        <li><a href="ingles/index.html"><img src="img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a></li>
+                        <li><a href="frances/index.html"><img src="img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a></li>
+                        <li><a href="espanhol/index.html"><img src="img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a></li>
+                        <li><a href="alemao/index.html"><img src="img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a></li>
+                        <li><a href="italiano/index.html"><img src="img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="index.html#niveis">Os níveis do QECR</a></li>
+                        <li><a href="index.html#como-funciona">Como funciona</a></li>
+                        <li><a href="index.html#faq">Perguntas frequentes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="planos.html">Planos e preços</a></li>
+                        <li><a href="conta.html">A minha conta</a></li>
+                        <li><a href="progresso.html">O meu progresso</a></li>
+                        <li><a href="sobre.html">Sobre o projeto</a></li>
+                        <li><a href="sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

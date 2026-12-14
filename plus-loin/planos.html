@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plano gratuito e plano Premium do Plus Loin: compara o que inclui cada um e escolhe o teu.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Planos e preços | Plus Loin">
+    <meta property="og:description" content="Plano gratuito e plano Premium do Plus Loin: compara o que inclui cada um e escolhe o teu.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Planos e preços | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="js/plano.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <!-- Planos, códigos e conta -->
+    <script src="js/planos.js" defer></script>
+</head>
+<body>
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html#linguas">Línguas</a>
+                <a href="index.html#niveis">Níveis</a>
+                <a href="index.html#como-funciona">Como funciona</a>
+                <a href="index.html#faq">Perguntas</a>
+                <a href="progresso.html">O meu progresso</a>
+                <a href="sobre.html">Sobre o projeto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="index.html">Início</a> <span>/</span> Planos e preços</nav>
+                <h1>Planos e preços</h1>
+                <p>Começa grátis e passa a Premium quando quiseres ir mais longe.</p>
+            </div>
+        </section>
+
+        <!-- ========== AVISO DE DEMONSTRAÇÃO ========== -->
+        <div class="container">
+            <p class="aviso-demo" role="note">🧪 <strong>Modo de demonstração.</strong> Este é um trabalho escolar: os pagamentos são simulados e nenhum valor é cobrado. Com conta, a subscrição fica guardada na base de dados; sem conta, fica só no navegador.</p>
+        </div>
+
+        <!-- ========== OS PLANOS ========== -->
+        <section class="secao secao-planos" id="planos">
+            <div class="container centrado">
+                <span class="sobretitulo">Planos</span>
+                <h2>Começa grátis. Vai mais longe com o Premium.</h2>
+                <p class="subtitulo-secao">O plano gratuito chega para começares e praticares todos os dias. O Premium tira todos os limites e abre os níveis C1 e C2.</p>
+
+                <!-- Mensal / anual (js/planos.js) -->
+                <div class="ciclo-escolha" role="group" aria-label="Forma de pagamento">
+                    <button type="button" class="ciclo-botao" data-ciclo="mensal" aria-pressed="false">Mensal</button>
+                    <button type="button" class="ciclo-botao ativo" data-ciclo="anual" aria-pressed="true">Anual <span class="ciclo-poupanca">−37%</span></button>
+                </div>
+
+                <div class="planos-grelha">
+                    <!-- Gratuito -->
+                    <article class="cartao plano">
+                        <h3>Gratuito</h3>
+                        <p class="plano-descricao">Para conhecer o site e praticar um pouco todos os dias.</p>
+                        <p class="plano-preco"><strong>0 €</strong><span>para sempre</span></p>
+                        <ul class="plano-lista">
+                            <li>✔ As 5 línguas</li>
+                            <li>✔ Níveis B1 e B2</li>
+                            <li>✔ 3 sessões de exercícios por dia</li>
+                            <li>✔ Teste de nível e desafio diário</li>
+                            <li>✔ Gramática: unidades 1 e 2</li>
+                            <li>✔ 5 frases de pronúncia/ditado por dia</li>
+                            <li>✔ 1 simulação de exame por semana</li>
+                        </ul>
+                        <a href="index.html#linguas" class="botao botao-contorno" data-so-gratuito>Continuar grátis</a>
+                        <p class="plano-atual" data-so-gratuito>O teu plano atual</p>
+                    </article>
+
+                    <!-- Premium -->
+                    <article class="cartao plano plano-destaque">
+                        <span class="plano-fita">Mais escolhido</span>
+                        <h3>⭐ Premium</h3>
+                        <p class="plano-descricao">Tudo ilimitado, do B1 ao C2, em todas as línguas.</p>
+                        <p class="plano-preco">
+                            <strong id="preco-valor">149,99 €</strong><span id="preco-periodo">por ano</span>
+                        </p>
+                        <p class="plano-equivalente" id="preco-equivalente">Equivale a 12,50 € por mês · poupas 89,89 €</p>
+                        <ul class="plano-lista">
+                            <li>✔ <strong>Tudo o que o Gratuito tem</strong></li>
+                            <li>✔ Níveis <strong>C1 e C2</strong></li>
+                            <li>✔ Exercícios <strong>ilimitados</strong></li>
+                            <li>✔ Livro de gramática completo</li>
+                            <li>✔ Textos de compreensão C1 e C2</li>
+                            <li>✔ Pronúncia e ditado ilimitados</li>
+                            <li>✔ Simulador de exame ilimitado</li>
+                            <li>✔ Certificados de nível</li>
+                        </ul>
+                        <a href="checkout.html?plano=anual" class="botao botao-primario" id="botao-assinar" data-so-gratuito>Assinar o Premium</a>
+                        <button type="button" class="botao botao-contorno botao-pequeno" id="botao-teste" data-so-gratuito>Experimentar 7 dias grátis</button>
+                        <a href="#conta" class="botao botao-contorno" data-so-premium hidden>Gerir a minha subscrição</a>
+                        <p class="plano-nota">Cancelas quando quiseres · 14 dias de garantia</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== A MINHA CONTA ========== -->
+        <section class="secao secao-alt" id="conta">
+            <div class="container">
+                <span class="sobretitulo">A minha conta</span>
+                <h2>O teu plano</h2>
+                <div class="conta-grelha">
+                    <article class="cartao conta-estado" id="conta-estado" aria-live="polite">
+                        <!-- Preenchido por js/planos.js -->
+                    </article>
+
+                    <article class="cartao">
+                        <h3>🎟️ Tens um código?</h3>
+                        <p class="texto-suave">Códigos de desconto ou de oferta (por exemplo, da tua escola).</p>
+                        <form class="codigo-form" id="codigo-form">
+                            <label for="codigo-campo" class="sr-only">Código</label>
+                            <input type="text" id="codigo-campo" placeholder="Ex.: ESTUDANTE" autocomplete="off" spellcheck="false">
+                            <button type="submit" class="botao botao-primario botao-pequeno">Aplicar</button>
+                        </form>
+                        <p class="codigo-mensagem" id="codigo-mensagem" aria-live="polite"></p>
+                    </article>
+                </div>
+
+                <div class="cartao historico" id="historico" hidden>
+                    <h3>🧾 Histórico de pagamentos</h3>
+                    <div class="tabela-wrapper">
+                        <table>
+                            <thead><tr><th>Data</th><th>Descrição</th><th>Referência</th><th>Valor</th></tr></thead>
+                            <tbody id="historico-linhas"></tbody>
+                        </table>
+                    </div>
+                    <p class="texto-suave pequeno">Pagamentos simulados, sem valor fiscal.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== COMPARAÇÃO ========== -->
+        <section class="secao" id="comparar">
+            <div class="container">
+                <span class="sobretitulo">Comparar</span>
+                <h2>O que tem cada plano</h2>
+                <div class="tabela-wrapper">
+                    <table class="tabela-planos">
+                        <thead><tr><th scope="col">Funcionalidade</th><th scope="col">Gratuito</th><th scope="col">⭐ Premium</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Línguas disponíveis</th><td>As 5</td><td>As 5</td></tr>
+                            <tr><th scope="row">Níveis do percurso de exercícios</th><td>B1 e B2</td><td>B1, B2, C1 e C2</td></tr>
+                            <tr><th scope="row">Sessões de exercícios</th><td>3 por dia</td><td>Ilimitadas</td></tr>
+                            <tr><th scope="row">Teste de nível</th><td class="sim"><span aria-hidden="true">✔</span><span class="sr-only">Incluído</span></td><td class="sim"><span aria-hidden="true">✔</span><span class="sr-only">Incluído</span></td></tr>
+                            <tr><th scope="row">Palavra do dia e desafio diário</th><td class="sim"><span aria-hidden="true">✔</span><span class="sr-only">Incluído</span></td><td class="sim"><span aria-hidden="true">✔</span><span class="sr-only">Incluído</span></td></tr>
+                            <tr><th scope="row">Livro de gramática</th><td>Unidades 1 e 2</td><td>As 4 unidades</td></tr>
+                            <tr><th scope="row">Explicações de gramática</th><td class="sim"><span aria-hidden="true">✔</span><span class="sr-only">Incluído</span></td><td class="sim"><span aria-hidden="true">✔</span><span class="sr-only">Incluído</span></td></tr>
+                            <tr><th scope="row">Vocabulário, cartões e glossário</th><td class="sim"><span aria-hidden="true">✔</span><span class="sr-only">Incluído</span></td><td class="sim"><span aria-hidden="true">✔</span><span class="sr-only">Incluído</span></td></tr>
+                            <tr><th scope="row">Textos de compreensão</th><td>B1 e B2</td><td>B1, B2, C1 e C2</td></tr>
+                            <tr><th scope="row">Pronúncia e ditado</th><td>5 frases por dia</td><td>Ilimitados</td></tr>
+                            <tr><th scope="row">Simulador de exame</th><td>1 por semana</td><td>Ilimitado</td></tr>
+                            <tr><th scope="row">Certificados de nível</th><td class="nao"><span aria-hidden="true">—</span><span class="sr-only">Não incluído</span></td><td class="sim"><span aria-hidden="true">✔</span><span class="sr-only">Incluído</span></td></tr>
+                            <tr><th scope="row">Conquistas e estatísticas</th><td class="sim"><span aria-hidden="true">✔</span><span class="sr-only">Incluído</span></td><td class="sim"><span aria-hidden="true">✔</span><span class="sr-only">Incluído</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PERGUNTAS ========== -->
+        <section class="secao secao-alt">
+            <div class="container centrado">
+                <span class="sobretitulo">Perguntas</span>
+                <h2>Dúvidas sobre os planos</h2>
+                <div class="faq">
+                    <details>
+                        <summary>O plano gratuito acaba ao fim de algum tempo?</summary>
+                        <p>Não. O plano gratuito é para sempre. Só tem limites diários e semanais, que voltam a zero automaticamente.</p>
+                    </details>
+                    <details>
+                        <summary>Posso cancelar o Premium?</summary>
+                        <p>Sim, a qualquer momento, na secção <a href="#conta">A minha conta</a>. Continuas com o Premium até ao fim do período que já pagaste e depois voltas ao plano gratuito, sem perder o progresso.</p>
+                    </details>
+                    <details>
+                        <summary>O Premium dá acesso a todas as línguas?</summary>
+                        <p>Sim. Uma só subscrição desbloqueia o inglês, o francês, o espanhol, o alemão e o italiano.</p>
+                    </details>
+                    <details>
+                        <summary>E se não gostar?</summary>
+                        <p>Podes experimentar 7 dias grátis antes de pagar. Depois de pagares, tens 14 dias para pedir o reembolso total.</p>
+                    </details>
+                    <details>
+                        <summary>Há desconto para estudantes?</summary>
+                        <p>Sim: usa o código <strong>ESTUDANTE</strong> para teres 20% de desconto. As escolas podem oferecer códigos de Premium aos alunos.</p>
+                    </details>
+                    <details>
+                        <summary>Os pagamentos são reais?</summary>
+                        <p>Não. Este site é um trabalho escolar e o pagamento é uma simulação. Num site real, o pagamento seria feito através de um serviço seguro (como o Stripe ou a SIBS) e a subscrição ficaria guardada numa conta no servidor.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="index.html#linguas" class="botao botao-primario botao-pequeno">Escolher uma língua</a>
+                </div>
+                <div>
+                    <h4>Línguas</h4>
+                    <ul>
+                        <li><a href="ingles/index.html"><img src="img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a></li>
+                        <li><a href="frances/index.html"><img src="img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a></li>
+                        <li><a href="espanhol/index.html"><img src="img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a></li>
+                        <li><a href="alemao/index.html"><img src="img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a></li>
+                        <li><a href="italiano/index.html"><img src="img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="index.html#niveis">Os níveis do QECR</a></li>
+                        <li><a href="index.html#como-funciona">Como funciona</a></li>
+                        <li><a href="index.html#faq">Perguntas frequentes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="planos.html">Planos e preços</a></li>
+                        <li><a href="conta.html">A minha conta</a></li>
+                        <li><a href="progresso.html">O meu progresso</a></li>
+                        <li><a href="sobre.html">Sobre o projeto</a></li>
+                        <li><a href="sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

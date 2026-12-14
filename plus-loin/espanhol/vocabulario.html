@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trabalho, tecnologia, ambiente e expressões idiomáticas em espanhol.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Vocabulário por temas — Espanhol | Plus Loin">
+    <meta property="og:description" content="Trabalho, tecnologia, ambiente e expressões idiomáticas em espanhol.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Vocabulário por temas — Espanhol | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="../js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="../js/plano.js" defer></script>
+    <script src="../js/api.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <!-- Palavras de espanhol (do banco de exercícios) e cartões -->
+    <script src="../js/exercicios/espanhol.js" defer></script>
+    <script src="../js/cartoes.js" defer></script>
+    <script src="../js/glossario.js" defer></script>
+</head>
+<body data-lingua="espanhol" data-lingua-codigo="es" data-lingua-nome="Espanhol">
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="../planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="../entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Seletor de língua -->
+            <details class="seletor-lingua">
+                <summary aria-label="Mudar de língua"><img src="../img/bandeiras/es.svg" alt="" class="bandeira seletor-bandeira" width="21" height="14"> <span class="seletor-nome">Espanhol</span></summary>
+                <div class="seletor-lista">
+                    <p class="seletor-titulo">Mudar de língua</p>
+                    <a href="../ingles/vocabulario.html"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a>
+                    <a href="../frances/vocabulario.html"><img src="../img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a>
+                    <a href="../espanhol/vocabulario.html" class="atual" aria-current="true"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a>
+                    <a href="../alemao/vocabulario.html"><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a>
+                    <a href="../italiano/vocabulario.html"><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a>
+                    <a href="../index.html" class="seletor-todas">← Ver todas as línguas</a>
+                </div>
+            </details>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="teste-nivel.html">Teste de nível</a>
+                <a href="exercicios.html">Exercícios</a>
+                <a href="gramatica.html">Gramática</a>
+                <a href="vocabulario.html" class="ativo" aria-current="page">Vocabulário</a>
+                <a href="compreensao.html">Compreensão</a>
+                <a href="escrita-conversacao.html">Escrita e oral</a>
+                <a href="exames.html">Exames</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="../index.html">Línguas</a> <span>/</span> <a href="index.html"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a> <span>/</span> Vocabulário por temas</nav>
+                <h1>Vocabulário por temas</h1>
+                <p>Trabalho, tecnologia, ambiente e expressões idiomáticas em espanhol.</p>
+            </div>
+        </section>
+
+        <!-- ========== CARTÕES DE VOCABULÁRIO ========== -->
+        <!-- O funcionamento está em js/cartoes.js; as palavras vêm de js/exercicios/espanhol.js -->
+        <section class="secao secao-alt" id="cartoes">
+            <div class="container centrado">
+                <span class="sobretitulo">Treinar com cartões</span>
+                <h2>Sabes o que significa?</h2>
+                <p class="subtitulo-secao">Vê a palavra em espanhol, tenta lembrar-te do significado e vira o cartão. As palavras que ainda não sabes voltam a aparecer até as acertares.</p>
+
+                <div class="cartoes-filtros" role="group" aria-label="Escolher nível">
+                    <button type="button" class="filtro" data-nivel="B1">B1</button>
+                    <button type="button" class="filtro" data-nivel="B2">B2</button>
+                    <button type="button" class="filtro" data-nivel="C1">C1</button>
+                    <button type="button" class="filtro" data-nivel="C2">C2</button>
+                    <button type="button" class="filtro" data-nivel="todos">Todos</button>
+                </div>
+
+                <div id="cartoes-jogo">
+                    <div class="cartoes-info">
+                        <span id="cartoes-contador"></span>
+                        <span id="cartoes-certas"></span>
+                    </div>
+                    <button type="button" class="cartao-virar" id="cartao-virar">
+                        <span class="cartao-virar-interior">
+                            <span class="cartao-face cartao-frente">
+                                <span class="etiqueta" id="cartao-nivel"></span>
+                                <span class="cartao-palavra" id="cartao-palavra" lang="es"></span>
+                                <span class="cartao-dica">Clica para ver a tradução</span>
+                            </span>
+                            <span class="cartao-face cartao-verso">
+                                <span class="cartao-palavra" id="cartao-traducao"></span>
+                                <span class="cartao-dica">Em português</span>
+                            </span>
+                        </span>
+                    </button>
+                    <div class="cartoes-acoes">
+                        <span id="cartao-ouvir"></span>
+                        <button type="button" class="botao botao-contorno" id="cartao-nao-sabia" disabled>← Ainda não sei</button>
+                        <button type="button" class="botao botao-primario" id="cartao-sabia" disabled>Já sabia →</button>
+                    </div>
+                    <p class="ex-dica">Dica: espaço vira o cartão; setas ← e → para responder.</p>
+                </div>
+
+                <div class="cartoes-fim" id="cartoes-fim" hidden>
+                    <h3>Terminaste! 🎉</h3>
+                    <p class="texto-suave" id="cartoes-fim-texto"></p>
+                    <div class="grupo-botoes grupo-centrado">
+                        <button type="button" class="botao botao-primario" id="cartoes-repetir">Repetir</button>
+                        <a href="exercicios.html" class="botao botao-contorno">Ir para os exercícios</a>
+                    </div>
+                </div>
+                <noscript><p class="aviso">Os cartões precisam de JavaScript ativado no navegador.</p></noscript>
+            </div>
+        </section>
+
+        <!-- ========== TEMAS ========== -->
+        <section class="secao">
+            <div class="container">
+                <span class="sobretitulo">Temas</span>
+                <h2>Vocabulário essencial em espanhol</h2>
+                <p class="subtitulo-secao">Cada tema reúne palavras e colocações frequentes nos níveis B1 a C1, com a tradução em português.</p>
+
+                <div class="grelha grelha-3">
+                    <article class="cartao">
+                        <div class="cartao-icone">💼</div>
+                        <h3>Trabalho</h3>
+                        <p class="texto-suave">Entrevistas, reuniões e comunicação profissional.</p>
+                        <ul class="lista-pontos">
+                            <li><strong class="falavel" lang="es">una entrevista de trabajo</strong> — uma entrevista de emprego</li>
+                            <li><strong class="falavel" lang="es">cumplir un plazo</strong> — cumprir um prazo</li>
+                            <li><strong class="falavel" lang="es">el teletrabajo</strong> — o teletrabalho</li>
+                            <li><strong class="falavel" lang="es">un aumento de sueldo</strong> — um aumento salarial</li>
+                            <li><strong class="falavel" lang="es">estar a cargo de</strong> — ser responsável por</li>
+                        </ul>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao-icone">💻</div>
+                        <h3>Tecnologia</h3>
+                        <p class="texto-suave">Inovação, redes sociais e o mundo digital.</p>
+                        <ul class="lista-pontos">
+                            <li><strong class="falavel" lang="es">un avance</strong> — um avanço</li>
+                            <li><strong class="falavel" lang="es">las redes sociales</strong> — as redes sociais</li>
+                            <li><strong class="falavel" lang="es">la protección de datos</strong> — a proteção de dados</li>
+                            <li><strong class="falavel" lang="es">hacerse viral</strong> — tornar-se viral</li>
+                            <li><strong class="falavel" lang="es">descargar</strong> — descarregar</li>
+                        </ul>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao-icone">🌱</div>
+                        <h3>Ambiente</h3>
+                        <p class="texto-suave">Alterações climáticas e sustentabilidade.</p>
+                        <ul class="lista-pontos">
+                            <li><strong class="falavel" lang="es">el cambio climático</strong> — as alterações climáticas</li>
+                            <li><strong class="falavel" lang="es">las energías renovables</strong> — as energias renováveis</li>
+                            <li><strong class="falavel" lang="es">la huella de carbono</strong> — a pegada de carbono</li>
+                            <li><strong class="falavel" lang="es">concienciar</strong> — sensibilizar</li>
+                            <li><strong class="falavel" lang="es">el reciclaje</strong> — a reciclagem</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== EXPRESSÕES IDIOMÁTICAS ========== -->
+        <section class="secao secao-alt" id="expressoes">
+            <div class="container">
+                <span class="sobretitulo">Expressões idiomáticas</span>
+                <h2>Fala como um nativo</h2>
+                <p class="subtitulo-secao">As expressões idiomáticas raramente se traduzem palavra a palavra. Aprende o significado e o equivalente em português.</p>
+
+                <div class="tabela-wrapper">
+                    <table>
+                        <thead>
+                            <tr><th>Expressão</th><th>Significado</th><th>Equivalente em português</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong class="falavel" lang="es">llover a cántaros</strong></td><td>estar a chover muito</td><td>chover a potes</td></tr>
+                            <tr><td><strong class="falavel" lang="es">costar un ojo de la cara</strong></td><td>ser muito caro</td><td>custar os olhos da cara</td></tr>
+                            <tr><td><strong class="falavel" lang="es">tomar el pelo</strong></td><td>gozar com alguém</td><td>fazer pouco de alguém</td></tr>
+                            <tr><td><strong class="falavel" lang="es">estar en las nubes</strong></td><td>estar distraído</td><td>estar na lua</td></tr>
+                            <tr><td><strong class="falavel" lang="es">meter la pata</strong></td><td>cometer um erro, uma gafe</td><td>meter o pé na poça</td></tr>
+                            <tr><td><strong class="falavel" lang="es">no tener pelos en la lengua</strong></td><td>dizer o que se pensa</td><td>não ter papas na língua</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== GLOSSÁRIO COM PESQUISA ========== -->
+        <!-- A tabela é preenchida por js/glossario.js com as palavras de todos os níveis -->
+        <section class="secao" id="glossario">
+            <div class="container">
+                <span class="sobretitulo">Glossário</span>
+                <h2>Todas as palavras de espanhol</h2>
+                <p class="subtitulo-secao">Pesquisa em português ou em espanhol. São as mesmas palavras que aparecem nos exercícios e nos cartões.</p>
+
+                <div class="glossario-barra">
+                    <label for="glossario-pesquisa" class="visualmente-escondido">Pesquisar palavra</label>
+                    <input type="search" id="glossario-pesquisa" class="glossario-campo" placeholder="🔍 Pesquisar… (ex.: prazo)" autocomplete="off">
+                    <div class="glossario-filtros" role="group" aria-label="Filtrar por nível">
+                        <button type="button" class="filtro filtro-glossario ativo" data-nivel="todos" aria-pressed="true">Todos</button>
+                        <button type="button" class="filtro filtro-glossario" data-nivel="B1" aria-pressed="false">B1</button>
+                        <button type="button" class="filtro filtro-glossario" data-nivel="B2" aria-pressed="false">B2</button>
+                        <button type="button" class="filtro filtro-glossario" data-nivel="C1" aria-pressed="false">C1</button>
+                        <button type="button" class="filtro filtro-glossario" data-nivel="C2" aria-pressed="false">C2</button>
+                    </div>
+                    <span class="glossario-contador" id="glossario-contador" aria-live="polite"></span>
+                </div>
+
+                <div class="tabela-wrapper glossario-tabela">
+                    <table>
+                        <thead><tr><th>Espanhol</th><th>Português</th><th>Nível</th></tr></thead>
+                        <tbody id="glossario-linhas"></tbody>
+                    </table>
+                </div>
+                <p class="glossario-vazio" id="glossario-vazio" hidden>Não encontrámos nenhuma palavra. Experimenta outra pesquisa.</p>
+            </div>
+        </section>
+
+        <!-- ========== DICAS ========== -->
+        <section class="secao secao-alt">
+            <div class="container centrado">
+                <span class="sobretitulo">Dicas</span>
+                <h2>Como memorizar vocabulário</h2>
+                <p class="subtitulo-secao">Aprender palavras soltas não chega. Estas estratégias ajudam-te a fixá-las a longo prazo.</p>
+                <div class="grelha grelha-3">
+                    <div class="passo">
+                        <div class="passo-numero">1</div>
+                        <h3>Aprende em contexto</h3>
+                        <p class="texto-suave">Regista frases completas em vez de palavras isoladas.</p>
+                    </div>
+                    <div class="passo">
+                        <div class="passo-numero">2</div>
+                        <h3>Repetição espaçada</h3>
+                        <p class="texto-suave">Revê as palavras em intervalos cada vez maiores.</p>
+                    </div>
+                    <div class="passo">
+                        <div class="passo-numero">3</div>
+                        <h3>Usa o que aprendes</h3>
+                        <p class="texto-suave">Escreve e fala com o vocabulário novo nessa mesma semana.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="teste-nivel.html" class="botao botao-primario botao-pequeno">Fazer o teste de espanhol</a>
+                </div>
+                <div>
+                    <h4><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</h4>
+                    <ul>
+                        <li><a href="gramatica.html">Gramática</a></li>
+                        <li><a href="vocabulario.html">Vocabulário</a></li>
+                        <li><a href="compreensao.html">Compreensão</a></li>
+                        <li><a href="escrita-conversacao.html">Escrita e conversação</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="teste-nivel.html">Teste de nível</a></li>
+                        <li><a href="exercicios.html">Percurso de exercícios</a></li>
+                        <li><a href="exames.html">Preparação para exames</a></li>
+                        <li><a href="../index.html#linguas">Mudar de língua</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="../planos.html">Planos e preços</a></li>
+                        <li><a href="../conta.html">A minha conta</a></li>
+                        <li><a href="../progresso.html">O meu progresso</a></li>
+                        <li><a href="../sobre.html">Sobre o projeto</a></li>
+                        <li><a href="../sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="../sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quatro unidades de gramática de italiano: tempos verbais, congiuntivo, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Livro de gramática — Italiano | Plus Loin">
+    <meta property="og:description" content="Quatro unidades de gramática de italiano: tempos verbais, congiuntivo, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Livro de gramática — Italiano | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="../js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="../js/plano.js" defer></script>
+    <script src="../js/api.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <!-- Correção das fichas de exercícios -->
+    <script src="../js/livro.js" defer></script>
+</head>
+<body data-lingua="italiano" data-lingua-codigo="it" data-lingua-nome="Italiano">
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="../planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="../entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Seletor de língua -->
+            <details class="seletor-lingua">
+                <summary aria-label="Mudar de língua"><img src="../img/bandeiras/it.svg" alt="" class="bandeira seletor-bandeira" width="21" height="14"> <span class="seletor-nome">Italiano</span></summary>
+                <div class="seletor-lista">
+                    <p class="seletor-titulo">Mudar de língua</p>
+                    <a href="../ingles/gramatica.html"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a>
+                    <a href="../frances/gramatica.html"><img src="../img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a>
+                    <a href="../espanhol/gramatica.html"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a>
+                    <a href="../alemao/gramatica.html"><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a>
+                    <a href="../italiano/gramatica.html" class="atual" aria-current="true"><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a>
+                    <a href="../index.html" class="seletor-todas">← Ver todas as línguas</a>
+                </div>
+            </details>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="teste-nivel.html">Teste de nível</a>
+                <a href="exercicios.html">Exercícios</a>
+                <a href="gramatica.html" class="ativo" aria-current="page">Gramática</a>
+                <a href="vocabulario.html">Vocabulário</a>
+                <a href="compreensao.html">Compreensão</a>
+                <a href="escrita-conversacao.html">Escrita e oral</a>
+                <a href="exames.html">Exames</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="../index.html">Línguas</a> <span>/</span> <a href="index.html"><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a> <span>/</span> Livro de gramática</nav>
+                <h1>Livro de gramática</h1>
+                <p>Quatro unidades de gramática de italiano: tempos verbais, congiuntivo, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.</p>
+            </div>
+        </section>
+
+        <!-- ========== LIVRO DE GRAMÁTICA ========== -->
+        <!-- Cada unidade tem explicação, quadro, exemplos, erros frequentes e uma ficha de exercícios -->
+        <section class="secao livro">
+            <div class="container com-indice">
+
+                <!-- Índice do livro -->
+                <aside class="indice">
+                    <h4>Índice</h4>
+                    <a href="#tempos"><span class="indice-num">1</span> Tempos verbais complexos <span class="indice-progresso" data-progresso="italiano-tempos"></span></a>
+                    <a href="#conjuntivo"><span class="indice-num">2</span> Congiuntivo <span class="indice-progresso" data-progresso="italiano-conjuntivo"></span></a>
+                    <a href="#passiva"><span class="indice-num">3</span> Voz passiva <span class="indice-premium" data-so-gratuito title="Ficha Premium">⭐</span> <span class="indice-progresso" data-progresso="italiano-passiva"></span></a>
+                    <a href="#conectores"><span class="indice-num">4</span> Conectores <span class="indice-premium" data-so-gratuito title="Ficha Premium">⭐</span> <span class="indice-progresso" data-progresso="italiano-conectores"></span></a>
+                    <p class="indice-nota">As tuas respostas ficam guardadas neste navegador.</p>
+                </aside>
+
+                <div class="livro-paginas">
+                    <!-- =============== UNIDADE 1 =============== -->
+                    <article class="unidade" id="tempos">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 1</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b1">B1</span> <span class="etiqueta etiqueta-b2">B2</span></div>
+                            <h2>Tempos verbais complexos</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Distinguir o passato prossimo e o imperfetto</li>
+                            <li>Escolher o auxiliar essere ou avere</li>
+                            <li>Usar o trapassato prossimo e o futuro anteriore</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>O <strong>passato prossimo</strong> (avere/essere + particípio) apresenta ações concluídas; o <strong>imperfetto</strong> descreve situações, hábitos e ações em curso no passado. Com <strong>essere</strong>, o particípio concorda com o sujeito: <em>Maria è partita</em>.</p>
+                        <p>O <strong>trapassato prossimo</strong> (imperfetto de avere/essere + particípio) indica uma ação anterior a outra no passado. O <strong>futuro anteriore</strong> (futuro de avere/essere + particípio) indica uma ação concluída antes de outra no futuro e usa-se depois de <em>quando, dopo che</em> e <em>appena</em>.</p>
+
+                        <div class="regra">
+                            <h4>📋 Formação dos tempos</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Tempo</th><th>Formação</th><th>Exemplo</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>Passato prossimo</td><td>avere/essere + particípio</td><td lang="it">Ho mangiato. / Sono partito.</td></tr>
+                                    <tr><td>Imperfetto</td><td>radical + -avo, -evo, -ivo</td><td lang="it">Mangiavo.</td></tr>
+                                    <tr><td>Trapassato prossimo</td><td>avevo/ero + particípio</td><td lang="it">Avevo mangiato.</td></tr>
+                                    <tr><td>Futuro anteriore</td><td>avrò/sarò + particípio</td><td lang="it">Avrò mangiato.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Trapassato prossimo</h4>
+                                <p class="texto-suave">Ação anterior a outra ação passada.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="it">Quando sono arrivato, il treno <strong>era</strong> già <strong>partito</strong>.</span></p>
+                                <p class="traducao">Quando cheguei, o comboio já tinha partido.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Futuro anteriore</h4>
+                                <p class="texto-suave">Ação que estará concluída antes de outra no futuro.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="it">Quando <strong>avrai finito</strong>, chiamami.</span></p>
+                                <p class="traducao">Quando tiveres terminado, liga-me.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="it">✗ Ho andato al mare.</span>
+                                <span class="certo" lang="it">✓ Sono andato al mare.</span>
+                                <span class="nota">«Andare» forma o passato prossimo com essere.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="it">✗ Maria è partito.</span>
+                                <span class="certo" lang="it">✓ Maria è partita.</span>
+                                <span class="nota">Com essere, o particípio concorda com o sujeito.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="italiano-tempos">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 1</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="sono tornato">
+                                    <p class="item-frase" lang="it">Ieri ___ a casa presto.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-tempos-a0" value="sono tornato"> <span lang="it">sono tornato</span></label><label><input type="radio" name="italiano-tempos-a0" value="ho tornato"> <span lang="it">ho tornato</span></label><label><input type="radio" name="italiano-tempos-a0" value="tornavo"> <span lang="it">tornavo</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="guardavo">
+                                    <p class="item-frase" lang="it">Mentre ___ la TV, è suonato il telefono.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-tempos-a1" value="guardavo"> <span lang="it">guardavo</span></label><label><input type="radio" name="italiano-tempos-a1" value="ho guardato"> <span lang="it">ho guardato</span></label><label><input type="radio" name="italiano-tempos-a1" value="guarderò"> <span lang="it">guarderò</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="era">
+                                    <p class="item-frase" lang="it">Quando siamo arrivati, il treno ___ già partito.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-tempos-a2" value="è"> <span lang="it">è</span></label><label><input type="radio" name="italiano-tempos-a2" value="era"> <span lang="it">era</span></label><label><input type="radio" name="italiano-tempos-a2" value="sarà"> <span lang="it">sarà</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="avrò finito">
+                                    <p class="item-frase" lang="it">Appena ___ i compiti, uscirò.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-tempos-a3" value="ho finito"> <span lang="it">ho finito</span></label><label><input type="radio" name="italiano-tempos-a3" value="avrò finito"> <span lang="it">avrò finito</span></label><label><input type="radio" name="italiano-tempos-a3" value="avevo finito"> <span lang="it">avevo finito</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="andate">
+                                    <p class="item-frase" lang="it">Le ragazze sono ___ al cinema.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-tempos-a4" value="andate"> <span lang="it">andate</span></label><label><input type="radio" name="italiano-tempos-a4" value="andati"> <span lang="it">andati</span></label><label><input type="radio" name="italiano-tempos-a4" value="andato"> <span lang="it">andato</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="ho visto">
+                                    <p class="item-frase" lang="it">Ieri sera <input type="text" class="item-lacuna" size="10" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (vedere, io) un bel film.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="aveva">
+                                    <p class="item-frase" lang="it">Da piccola, mia sorella <input type="text" class="item-lacuna" size="7" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> (avere) paura del buio.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="uscita">
+                                    <p class="item-frase" lang="it">Quando sono arrivato, lei era già <input type="text" class="item-lacuna" size="8" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> (uscire).</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="avrai finito">
+                                    <p class="item-frase" lang="it">Quando <input type="text" class="item-lacuna" size="14" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> (finire, tu), chiamami.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="avevate traslocato">
+                                    <p class="item-frase" lang="it">Non sapevo che voi <input type="text" class="item-lacuna" size="20" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (traslocare).</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Ho mangiato e poi sono uscito.|Ho mangiato e poi sono uscita.">
+                                    <p class="item-frase" lang="it">Mangio e poi esco.</p>
+                                    <input type="text" class="item-campo" lang="it" placeholder="Passato prossimo: Ho mangiato e poi…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Da bambini, ogni estate andavamo al mare.|Da bambini andavamo al mare ogni estate.">
+                                    <p class="item-frase" lang="it">Ogni estate andiamo al mare.</p>
+                                    <input type="text" class="item-campo" lang="it" placeholder="Da bambini…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Quando avrò finito il lavoro, ti chiamerò.">
+                                    <p class="item-frase" lang="it">Finirò il lavoro, poi ti chiamerò.</p>
+                                    <input type="text" class="item-campo" lang="it" placeholder="Quando…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve 3 ou 4 frases em italiano sobre as tuas últimas férias: descreve o lugar (imperfetto) e conta o que fizeste (passato prossimo).</p>
+                                <textarea class="ficha-aberta" lang="it" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="it">L'estate scorsa sono andato in Sicilia con la mia famiglia. Faceva molto caldo e il mare era bellissimo. Abbiamo visitato Palermo e abbiamo mangiato tantissimi arancini. Una sera abbiamo visto un tramonto incredibile.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 2 =============== -->
+                    <article class="unidade" id="conjuntivo">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 2</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span></div>
+                            <h2>Congiuntivo</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Formar o congiuntivo presente e imperfetto</li>
+                            <li>Usar o congiuntivo depois de verbos de opinião, vontade e emoção</li>
+                            <li>Construir o período hipotético</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>O <strong>congiuntivo presente</strong> dos verbos regulares termina em -i (<em>parlare → che io parli</em>) ou em -a (<em>credere → che io creda, dormire → che io dorma</em>). Alguns verbos são irregulares: essere (sia), avere (abbia), andare (vada), fare (faccia), venire (venga).</p>
+                        <p>Em italiano, o congiuntivo usa-se depois de verbos de opinião (<em>penso che, credo che</em>), vontade (<em>voglio che</em>), emoção (<em>sono contento che</em>) e de conjunções como <em>benché, affinché, prima che</em>. No período hipotético: <strong>se + congiuntivo imperfetto + condizionale</strong> (<em>Se avessi tempo, viaggerei</em>).</p>
+
+                        <div class="regra">
+                            <h4>📋 Congiuntivo presente</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Verbo</th><th>che io</th><th>che noi</th><th>che loro</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>parlare</td><td>parli</td><td>parliamo</td><td lang="it">parlino</td></tr>
+                                    <tr><td>credere</td><td>creda</td><td>crediamo</td><td lang="it">credano</td></tr>
+                                    <tr><td>essere</td><td>sia</td><td>siamo</td><td lang="it">siano</td></tr>
+                                    <tr><td>avere</td><td>abbia</td><td>abbiamo</td><td lang="it">abbiano</td></tr>
+                                    <tr><td>fare</td><td>faccia</td><td>facciamo</td><td lang="it">facciano</td></tr>
+                                    <tr><td>andare</td><td>vada</td><td>andiamo</td><td lang="it">vadano</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Depois de verbos de opinião</h4>
+                                <p class="texto-suave">pensare che, credere che, sembrare che…</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="it">Penso che tu <strong>abbia</strong> ragione.</span></p>
+                                <p class="traducao">Acho que tens razão.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Depois de conjunções concessivas</h4>
+                                <p class="texto-suave">benché, sebbene, nonostante…</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="it">Benché <strong>piova</strong>, usciamo.</span></p>
+                                <p class="traducao">Embora chova, saímos.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="it">✗ Penso che ha ragione.</span>
+                                <span class="certo" lang="it">✓ Penso che abbia ragione.</span>
+                                <span class="nota">«Pensare che» pede o congiuntivo.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="it">✗ Se avrei tempo, viaggerei.</span>
+                                <span class="certo" lang="it">✓ Se avessi tempo, viaggerei.</span>
+                                <span class="nota">Depois de «se» nunca se usa o condizionale.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="italiano-conjuntivo">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 2</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="sia">
+                                    <p class="item-frase" lang="it">Credo che Luca ___ in ritardo.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-conjuntivo-a0" value="è"> <span lang="it">è</span></label><label><input type="radio" name="italiano-conjuntivo-a0" value="sia"> <span lang="it">sia</span></label><label><input type="radio" name="italiano-conjuntivo-a0" value="sarà"> <span lang="it">sarà</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="dica">
+                                    <p class="item-frase" lang="it">Voglio che tu ___ la verità.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-conjuntivo-a1" value="dici"> <span lang="it">dici</span></label><label><input type="radio" name="italiano-conjuntivo-a1" value="dica"> <span lang="it">dica</span></label><label><input type="radio" name="italiano-conjuntivo-a1" value="dirai"> <span lang="it">dirai</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="avessi">
+                                    <p class="item-frase" lang="it">Se ___ più soldi, comprerei una casa.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-conjuntivo-a2" value="avrei"> <span lang="it">avrei</span></label><label><input type="radio" name="italiano-conjuntivo-a2" value="avessi"> <span lang="it">avessi</span></label><label><input type="radio" name="italiano-conjuntivo-a2" value="ho"> <span lang="it">ho</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="sia">
+                                    <p class="item-frase" lang="it">Benché ___ stanco, continua a lavorare.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-conjuntivo-a3" value="è"> <span lang="it">è</span></label><label><input type="radio" name="italiano-conjuntivo-a3" value="sia"> <span lang="it">sia</span></label><label><input type="radio" name="italiano-conjuntivo-a3" value="sarà"> <span lang="it">sarà</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="facciate">
+                                    <p class="item-frase" lang="it">È importante che voi ___ attenzione.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-conjuntivo-a4" value="fate"> <span lang="it">fate</span></label><label><input type="radio" name="italiano-conjuntivo-a4" value="facciate"> <span lang="it">facciate</span></label><label><input type="radio" name="italiano-conjuntivo-a4" value="farete"> <span lang="it">farete</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="abbia">
+                                    <p class="item-frase" lang="it">Penso che Marta <input type="text" class="item-lacuna" size="7" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (avere) ragione.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="stia">
+                                    <p class="item-frase" lang="it">Spero che tu <input type="text" class="item-lacuna" size="6" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> (stare) bene.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="fossi">
+                                    <p class="item-frase" lang="it">Se <input type="text" class="item-lacuna" size="7" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> (essere, io) ricco, viaggerei per il mondo.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="legga">
+                                    <p class="item-frase" lang="it">Ti presto il libro affinché tu lo <input type="text" class="item-lacuna" size="7" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> (leggere).</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="veniate">
+                                    <p class="item-frase" lang="it">Voglio che voi <input type="text" class="item-lacuna" size="9" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (venire) alla festa.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Penso che Marco abbia ragione.">
+                                    <p class="item-frase" lang="it">Marco ha ragione.</p>
+                                    <input type="text" class="item-campo" lang="it" placeholder="Penso che…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Se avessi tempo, viaggerei.">
+                                    <p class="item-frase" lang="it">Non ho tempo, quindi non viaggio.</p>
+                                    <input type="text" class="item-campo" lang="it" placeholder="Se avessi…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="È necessario che tu venga.">
+                                    <p class="item-frase" lang="it">Devi venire.</p>
+                                    <input type="text" class="item-campo" lang="it" placeholder="È necessario che tu…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve 3 frases em italiano: uma opinião (Penso che…), um desejo (Spero che…) e uma hipótese (Se avessi…, …).</p>
+                                <textarea class="ficha-aberta" lang="it" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="it">Penso che l'italiano sia una lingua bellissima. Spero che i miei amici vengano a trovarmi in estate. Se avessi più tempo, imparerei anche a cucinare la pasta fresca.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 3 =============== -->
+                    <article class="unidade" id="passiva">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 3</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b1">B1</span> <span class="etiqueta etiqueta-b2">B2</span></div>
+                            <h2>Voz passiva</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Formar a passiva com essere e com venire</li>
+                            <li>Usar o si passivante</li>
+                            <li>Usar andare + particípio para exprimir obrigação</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>A forma passiva constrói-se com <strong>essere + particípio</strong>, que concorda com o sujeito: <em>La lettera è stata scritta da Anna</em>. Nos tempos simples pode usar-se <strong>venire</strong> em vez de essere: <em>La lettera viene scritta</em>.</p>
+                        <p>O <strong>si passivante</strong> é muito comum: si + verbo na 3.ª pessoa, que concorda com o nome (<em>Si vende casa / Si vendono case</em>). <strong>Andare + particípio</strong> exprime obrigação: <em>Il modulo va compilato</em> (deve ser preenchido).</p>
+
+                        <div class="regra">
+                            <h4>📋 Estruturas passivas</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Estrutura</th><th>Exemplo</th><th>Tradução</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>essere + particípio</td><td>La legge è stata approvata.</td><td lang="it">A lei foi aprovada.</td></tr>
+                                    <tr><td>venire + particípio</td><td>Il pane viene fatto ogni giorno.</td><td lang="it">O pão é feito todos os dias.</td></tr>
+                                    <tr><td>si passivante</td><td>Si vendono biciclette.</td><td lang="it">Vendem-se bicicletas.</td></tr>
+                                    <tr><td>andare + particípio</td><td>Il modulo va firmato.</td><td lang="it">O formulário deve ser assinado.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Forma passiva</h4>
+                                <p class="texto-suave">essere + particípio, que concorda com o sujeito.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="it">La legge <strong>è stata approvata</strong> dal Parlamento.</span></p>
+                                <p class="traducao">A lei foi aprovada pelo Parlamento.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Si passivante</h4>
+                                <p class="texto-suave">si + verbo na 3.ª pessoa.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="it">In Italia <strong>si mangia</strong> molta pasta.</span></p>
+                                <p class="traducao">Em Itália come-se muita massa.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="it">✗ La casa è stata venduto.</span>
+                                <span class="certo" lang="it">✓ La casa è stata venduta.</span>
+                                <span class="nota">O particípio concorda com o sujeito.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="it">✗ Si vende case.</span>
+                                <span class="certo" lang="it">✓ Si vendono case.</span>
+                                <span class="nota">No si passivante o verbo concorda com o nome.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="italiano-passiva" data-premium="Ficha de exercícios da unidade 3">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 3</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="è stata scritta">
+                                    <p class="item-frase" lang="it">La Divina Commedia ___ da Dante.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-passiva-a0" value="è stata scritta"> <span lang="it">è stata scritta</span></label><label><input type="radio" name="italiano-passiva-a0" value="ha scritto"> <span lang="it">ha scritto</span></label><label><input type="radio" name="italiano-passiva-a0" value="è scritto"> <span lang="it">è scritto</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="vendono">
+                                    <p class="item-frase" lang="it">In questo negozio si ___ libri usati.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-passiva-a1" value="vende"> <span lang="it">vende</span></label><label><input type="radio" name="italiano-passiva-a1" value="vendono"> <span lang="it">vendono</span></label><label><input type="radio" name="italiano-passiva-a1" value="venduto"> <span lang="it">venduto</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="viene">
+                                    <p class="item-frase" lang="it">Il pane ___ fatto ogni mattina dal fornaio.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-passiva-a2" value="viene"> <span lang="it">viene</span></label><label><input type="radio" name="italiano-passiva-a2" value="ha"> <span lang="it">ha</span></label><label><input type="radio" name="italiano-passiva-a2" value="sta"> <span lang="it">sta</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="va">
+                                    <p class="item-frase" lang="it">Questo modulo ___ compilato in stampatello.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-passiva-a3" value="va"> <span lang="it">va</span></label><label><input type="radio" name="italiano-passiva-a3" value="ha"> <span lang="it">ha</span></label><label><input type="radio" name="italiano-passiva-a3" value="sta"> <span lang="it">sta</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="spedite">
+                                    <p class="item-frase" lang="it">Le lettere sono state ___ ieri.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-passiva-a4" value="spedito"> <span lang="it">spedito</span></label><label><input type="radio" name="italiano-passiva-a4" value="spedite"> <span lang="it">spedite</span></label><label><input type="radio" name="italiano-passiva-a4" value="spediti"> <span lang="it">spediti</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="è stato arrestato">
+                                    <p class="item-frase" lang="it">Il ladro <input type="text" class="item-lacuna" size="19" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (arrestare) ieri. (passato prossimo)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="mangia">
+                                    <p class="item-frase" lang="it">In Italia si <input type="text" class="item-lacuna" size="8" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> (mangiare) molta pasta.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="sono state costruite">
+                                    <p class="item-frase" lang="it">Queste case <input type="text" class="item-lacuna" size="22" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> (costruire) nel 1950. (passato prossimo)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="sarà approvato|verrà approvato">
+                                    <p class="item-frase" lang="it">Il progetto <input type="text" class="item-lacuna" size="17" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> (approvare) domani. (futuro)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="cercano">
+                                    <p class="item-frase" lang="it">Si <input type="text" class="item-lacuna" size="9" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (cercare) camerieri.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="La Gioconda è stata dipinta da Leonardo.">
+                                    <p class="item-frase" lang="it">Leonardo ha dipinto la Gioconda.</p>
+                                    <input type="text" class="item-campo" lang="it" placeholder="La Gioconda…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="La mia bici è stata rubata.">
+                                    <p class="item-frase" lang="it">Qualcuno ha rubato la mia bici.</p>
+                                    <input type="text" class="item-campo" lang="it" placeholder="La mia bici…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Il contratto va firmato.">
+                                    <p class="item-frase" lang="it">Bisogna firmare il contratto.</p>
+                                    <input type="text" class="item-campo" lang="it" placeholder="Il contratto va…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve um pequeno anúncio em italiano (3–4 frases) usando o si passivante (Si vende…, Si cerca…, Si offrono…).</p>
+                                <textarea class="ficha-aberta" lang="it" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="it">Si affitta appartamento in centro a Bologna. Si offrono due camere e un balcone. Si accettano studenti. Si cerca inquilino a partire da settembre.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 4 =============== -->
+                    <article class="unidade" id="conectores">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 4</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span></div>
+                            <h2>Conectores</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Usar conectores de adição, contraste, causa e consequência</li>
+                            <li>Distinguir benché (+ congiuntivo) e nonostante (+ nome)</li>
+                            <li>Escrever textos argumentativos para o CELI</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>Os <strong>connettivi</strong> organizam o texto e tornam o raciocínio claro. Alguns introduzem uma oração (<em>perché, poiché, benché</em>), outros um nome (<em>a causa di, grazie a, nonostante</em>) e outros ligam frases (<em>tuttavia, quindi, inoltre</em>).</p>
+                        <p>Atenção: <strong>benché</strong> e <strong>sebbene</strong> exigem o congiuntivo. <strong>Grazie a</strong> usa-se para causas positivas e <strong>a causa di</strong> para causas negativas.</p>
+
+                        <div class="regra">
+                            <h4>📋 Connettivi por função</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Função</th><th>Connettivi</th><th>Exemplo</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>Adição</td><td>inoltre, per di più, anche</td><td lang="it">Inoltre, è economico.</td></tr>
+                                    <tr><td>Contraste</td><td>tuttavia, però, invece, mentre</td><td lang="it">È caro; tuttavia, ne vale la pena.</td></tr>
+                                    <tr><td>Concessão</td><td>benché, sebbene (+ congiuntivo), nonostante</td><td lang="it">Benché piova, esco.</td></tr>
+                                    <tr><td>Causa</td><td>perché, poiché, siccome, a causa di, grazie a</td><td lang="it">Siccome era tardi, sono tornato.</td></tr>
+                                    <tr><td>Consequência</td><td>quindi, perciò, di conseguenza</td><td lang="it">Pioveva, quindi sono rimasto a casa.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Contraste</h4>
+                                <p class="texto-suave">tuttavia, però, invece, mentre</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="it">È caro; <strong>tuttavia</strong>, ne vale la pena.</span></p>
+                                <p class="traducao">É caro; no entanto, vale a pena.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Causa e consequência</h4>
+                                <p class="texto-suave">quindi, perciò, di conseguenza, a causa di</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="it"><strong>A causa dello</strong> sciopero, i voli sono stati cancellati.</span></p>
+                                <p class="traducao">Por causa da greve, os voos foram cancelados.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="it">✗ Benché piove, esco.</span>
+                                <span class="certo" lang="it">✓ Benché piova, esco.</span>
+                                <span class="nota">«Benché» pede o congiuntivo.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="it">✗ Grazie alla pioggia, la partita è stata annullata.</span>
+                                <span class="certo" lang="it">✓ A causa della pioggia, la partita è stata annullata.</span>
+                                <span class="nota">«Grazie a» só para causas positivas.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="italiano-conectores" data-premium="Ficha de exercícios da unidade 4">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 4</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="Nonostante">
+                                    <p class="item-frase" lang="it">___ la pioggia, siamo usciti.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-conectores-a0" value="Nonostante"> <span lang="it">Nonostante</span></label><label><input type="radio" name="italiano-conectores-a0" value="Benché"> <span lang="it">Benché</span></label><label><input type="radio" name="italiano-conectores-a0" value="Perché"> <span lang="it">Perché</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="grazie">
+                                    <p class="item-frase" lang="it">Ho superato l'esame ___ al tuo aiuto.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-conectores-a1" value="grazie"> <span lang="it">grazie</span></label><label><input type="radio" name="italiano-conectores-a1" value="a causa"> <span lang="it">a causa</span></label><label><input type="radio" name="italiano-conectores-a1" value="nonostante"> <span lang="it">nonostante</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="tuttavia">
+                                    <p class="item-frase" lang="it">È molto bravo; ___, non studia mai.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-conectores-a2" value="tuttavia"> <span lang="it">tuttavia</span></label><label><input type="radio" name="italiano-conectores-a2" value="quindi"> <span lang="it">quindi</span></label><label><input type="radio" name="italiano-conectores-a2" value="perché"> <span lang="it">perché</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="Siccome">
+                                    <p class="item-frase" lang="it">___ era tardi, abbiamo preso un taxi.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-conectores-a3" value="Siccome"> <span lang="it">Siccome</span></label><label><input type="radio" name="italiano-conectores-a3" value="Quindi"> <span lang="it">Quindi</span></label><label><input type="radio" name="italiano-conectores-a3" value="Tuttavia"> <span lang="it">Tuttavia</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="mentre">
+                                    <p class="item-frase" lang="it">Io amo il mare, ___ mio fratello preferisce la montagna.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="italiano-conectores-a4" value="mentre"> <span lang="it">mentre</span></label><label><input type="radio" name="italiano-conectores-a4" value="perciò"> <span lang="it">perciò</span></label><label><input type="radio" name="italiano-conectores-a4" value="nonostante"> <span lang="it">nonostante</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="inoltre|per di più|in più">
+                                    <p class="item-frase" lang="it">L'albergo è comodo. <input type="text" class="item-lacuna" size="12" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off">, è vicino alla stazione. (adição)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="benché|sebbene|nonostante">
+                                    <p class="item-frase" lang="it"><input type="text" class="item-lacuna" size="12" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> fosse stanco, ha continuato a lavorare. (concessão)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="quindi|perciò|di conseguenza|pertanto">
+                                    <p class="item-frase" lang="it">Ha studiato molto; <input type="text" class="item-lacuna" size="16" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off">, ha preso un bel voto. (consequência)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="a causa">
+                                    <p class="item-frase" lang="it">Il volo è stato cancellato <input type="text" class="item-lacuna" size="9" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> dello sciopero. (causa)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="in conclusione|insomma|in sintesi|per concludere">
+                                    <p class="item-frase" lang="it"><input type="text" class="item-lacuna" size="16" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off">, il progetto è stato un successo. (conclusão)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Nonostante la pioggia, siamo usciti.|Nonostante piovesse, siamo usciti.">
+                                    <p class="item-frase" lang="it">Pioveva. Siamo usciti.</p>
+                                    <input type="text" class="item-campo" lang="it" placeholder="Nonostante…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Siccome era stanco, è andato a letto presto.">
+                                    <p class="item-frase" lang="it">Era stanco. È andato a letto presto.</p>
+                                    <input type="text" class="item-campo" lang="it" placeholder="Siccome…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="È caro; tuttavia, ne vale la pena.|È caro. Tuttavia, ne vale la pena.|È caro, tuttavia ne vale la pena.">
+                                    <p class="item-frase" lang="it">È caro. Ne vale la pena.</p>
+                                    <input type="text" class="item-campo" lang="it" placeholder="…tuttavia…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve um parágrafo (4–5 frases) em italiano sobre as vantagens e desvantagens do smart working. Usa pelo menos 4 connettivi diferentes.</p>
+                                <textarea class="ficha-aberta" lang="it" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="it">Lo smart working ha molti vantaggi. Innanzitutto, si risparmia tempo perché non bisogna viaggiare. Inoltre, si può organizzare meglio la giornata. Tuttavia, alcune persone si sentono sole. Quindi, secondo me, è meglio alternare il lavoro a casa e in ufficio.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="teste-nivel.html" class="botao botao-primario botao-pequeno">Fazer o teste de italiano</a>
+                </div>
+                <div>
+                    <h4><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</h4>
+                    <ul>
+                        <li><a href="gramatica.html">Gramática</a></li>
+                        <li><a href="vocabulario.html">Vocabulário</a></li>
+                        <li><a href="compreensao.html">Compreensão</a></li>
+                        <li><a href="escrita-conversacao.html">Escrita e conversação</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="teste-nivel.html">Teste de nível</a></li>
+                        <li><a href="exercicios.html">Percurso de exercícios</a></li>
+                        <li><a href="exames.html">Preparação para exames</a></li>
+                        <li><a href="../index.html#linguas">Mudar de língua</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="../planos.html">Planos e preços</a></li>
+                        <li><a href="../conta.html">A minha conta</a></li>
+                        <li><a href="../progresso.html">O meu progresso</a></li>
+                        <li><a href="../sobre.html">Sobre o projeto</a></li>
+                        <li><a href="../sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="../sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

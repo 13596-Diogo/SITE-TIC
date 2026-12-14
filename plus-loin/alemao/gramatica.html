@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quatro unidades de gramática de alemão: tempos verbais, konjunktiv i e ii, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Livro de gramática — Alemão | Plus Loin">
+    <meta property="og:description" content="Quatro unidades de gramática de alemão: tempos verbais, konjunktiv i e ii, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Livro de gramática — Alemão | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="../js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="../js/plano.js" defer></script>
+    <script src="../js/api.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <!-- Correção das fichas de exercícios -->
+    <script src="../js/livro.js" defer></script>
+</head>
+<body data-lingua="alemao" data-lingua-codigo="de" data-lingua-nome="Alemão">
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="../planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="../entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Seletor de língua -->
+            <details class="seletor-lingua">
+                <summary aria-label="Mudar de língua"><img src="../img/bandeiras/de.svg" alt="" class="bandeira seletor-bandeira" width="21" height="14"> <span class="seletor-nome">Alemão</span></summary>
+                <div class="seletor-lista">
+                    <p class="seletor-titulo">Mudar de língua</p>
+                    <a href="../ingles/gramatica.html"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a>
+                    <a href="../frances/gramatica.html"><img src="../img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a>
+                    <a href="../espanhol/gramatica.html"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a>
+                    <a href="../alemao/gramatica.html" class="atual" aria-current="true"><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a>
+                    <a href="../italiano/gramatica.html"><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a>
+                    <a href="../index.html" class="seletor-todas">← Ver todas as línguas</a>
+                </div>
+            </details>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="teste-nivel.html">Teste de nível</a>
+                <a href="exercicios.html">Exercícios</a>
+                <a href="gramatica.html" class="ativo" aria-current="page">Gramática</a>
+                <a href="vocabulario.html">Vocabulário</a>
+                <a href="compreensao.html">Compreensão</a>
+                <a href="escrita-conversacao.html">Escrita e oral</a>
+                <a href="exames.html">Exames</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="../index.html">Línguas</a> <span>/</span> <a href="index.html"><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a> <span>/</span> Livro de gramática</nav>
+                <h1>Livro de gramática</h1>
+                <p>Quatro unidades de gramática de alemão: tempos verbais, konjunktiv i e ii, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.</p>
+            </div>
+        </section>
+
+        <!-- ========== LIVRO DE GRAMÁTICA ========== -->
+        <!-- Cada unidade tem explicação, quadro, exemplos, erros frequentes e uma ficha de exercícios -->
+        <section class="secao livro">
+            <div class="container com-indice">
+
+                <!-- Índice do livro -->
+                <aside class="indice">
+                    <h4>Índice</h4>
+                    <a href="#tempos"><span class="indice-num">1</span> Tempos verbais complexos <span class="indice-progresso" data-progresso="alemao-tempos"></span></a>
+                    <a href="#conjuntivo"><span class="indice-num">2</span> Konjunktiv I e II <span class="indice-progresso" data-progresso="alemao-conjuntivo"></span></a>
+                    <a href="#passiva"><span class="indice-num">3</span> Voz passiva <span class="indice-premium" data-so-gratuito title="Ficha Premium">⭐</span> <span class="indice-progresso" data-progresso="alemao-passiva"></span></a>
+                    <a href="#conectores"><span class="indice-num">4</span> Conectores <span class="indice-premium" data-so-gratuito title="Ficha Premium">⭐</span> <span class="indice-progresso" data-progresso="alemao-conectores"></span></a>
+                    <p class="indice-nota">As tuas respostas ficam guardadas neste navegador.</p>
+                </aside>
+
+                <div class="livro-paginas">
+                    <!-- =============== UNIDADE 1 =============== -->
+                    <article class="unidade" id="tempos">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 1</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b1">B1</span> <span class="etiqueta etiqueta-b2">B2</span></div>
+                            <h2>Tempos verbais complexos</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Escolher entre haben e sein no Perfekt</li>
+                            <li>Usar o Präteritum na escrita</li>
+                            <li>Usar o Plusquamperfekt e o Futur II</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>Na oralidade, o alemão usa sobretudo o <strong>Perfekt</strong> (haben/sein + Partizip II) para falar do passado. Na escrita (livros, notícias) usa-se mais o <strong>Präteritum</strong>. Os verbos de movimento ou de mudança de estado (<em>gehen, fahren, fliegen, werden</em>) formam o Perfekt com <strong>sein</strong>.</p>
+                        <p>O <strong>Plusquamperfekt</strong> (hatte/war + Partizip II) indica uma ação anterior a outra no passado e usa-se muito depois de <em>nachdem</em>. O <strong>Futur II</strong> (werden + Partizip II + haben/sein) indica uma ação concluída antes de um momento futuro.</p>
+
+                        <div class="regra">
+                            <h4>📋 Formação dos tempos</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Tempo</th><th>Formação</th><th>Exemplo</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>Perfekt</td><td>haben/sein + Partizip II</td><td lang="de">Ich habe gegessen. / Ich bin gefahren.</td></tr>
+                                    <tr><td>Präteritum</td><td>radical + -te (verbos fracos) ou forma própria</td><td lang="de">Ich machte. / Ich ging.</td></tr>
+                                    <tr><td>Plusquamperfekt</td><td>hatte/war + Partizip II</td><td lang="de">Ich hatte gegessen.</td></tr>
+                                    <tr><td>Futur II</td><td>werden + Partizip II + haben/sein</td><td lang="de">Ich werde gegessen haben.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Plusquamperfekt</h4>
+                                <p class="texto-suave">Ação anterior a outra ação passada.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="de">Als ich ankam, <strong>war</strong> der Zug schon <strong>abgefahren</strong>.</span></p>
+                                <p class="traducao">Quando cheguei, o comboio já tinha partido.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Futur II</h4>
+                                <p class="texto-suave">Ação que estará concluída antes de um momento futuro.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="de">Bis 2030 <strong>werden</strong> wir das Projekt <strong>abgeschlossen haben</strong>.</span></p>
+                                <p class="traducao">Até 2030 teremos concluído o projeto.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="de">✗ Ich habe nach Berlin gefahren.</span>
+                                <span class="certo" lang="de">✓ Ich bin nach Berlin gefahren.</span>
+                                <span class="nota">Verbos de movimento formam o Perfekt com «sein».</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="de">✗ Nachdem er isst, ging er.</span>
+                                <span class="certo" lang="de">✓ Nachdem er gegessen hatte, ging er.</span>
+                                <span class="nota">Com a principal no passado, «nachdem» pede o Plusquamperfekt.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="alemao-tempos">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 1</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="sind">
+                                    <p class="item-frase" lang="de">Gestern ___ wir ins Theater gegangen.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-tempos-a0" value="haben"> <span lang="de">haben</span></label><label><input type="radio" name="alemao-tempos-a0" value="sind"> <span lang="de">sind</span></label><label><input type="radio" name="alemao-tempos-a0" value="hatten"> <span lang="de">hatten</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="hatte">
+                                    <p class="item-frase" lang="de">Nachdem sie gegessen ___, ging sie spazieren.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-tempos-a1" value="hat"> <span lang="de">hat</span></label><label><input type="radio" name="alemao-tempos-a1" value="hatte"> <span lang="de">hatte</span></label><label><input type="radio" name="alemao-tempos-a1" value="war"> <span lang="de">war</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="bin">
+                                    <p class="item-frase" lang="de">Letztes Jahr ___ ich nach Spanien geflogen.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-tempos-a2" value="habe"> <span lang="de">habe</span></label><label><input type="radio" name="alemao-tempos-a2" value="bin"> <span lang="de">bin</span></label><label><input type="radio" name="alemao-tempos-a2" value="hatte"> <span lang="de">hatte</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="werde">
+                                    <p class="item-frase" lang="de">Bis morgen ___ ich den Bericht geschrieben haben.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-tempos-a3" value="werde"> <span lang="de">werde</span></label><label><input type="radio" name="alemao-tempos-a3" value="wird"> <span lang="de">wird</span></label><label><input type="radio" name="alemao-tempos-a3" value="habe"> <span lang="de">habe</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="hatten">
+                                    <p class="item-frase" lang="de">Wir ___ den ganzen Tag gearbeitet und waren sehr müde.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-tempos-a4" value="hatten"> <span lang="de">hatten</span></label><label><input type="radio" name="alemao-tempos-a4" value="waren"> <span lang="de">waren</span></label><label><input type="radio" name="alemao-tempos-a4" value="wurden"> <span lang="de">wurden</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="gesehen">
+                                    <p class="item-frase" lang="de">Wir haben gestern einen Film <input type="text" class="item-lacuna" size="9" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (sehen).</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="ist">
+                                    <p class="item-frase" lang="de">Sie <input type="text" class="item-lacuna" size="5" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> letzte Woche nach Wien gefahren.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="war">
+                                    <p class="item-frase" lang="de">Als ich ankam, <input type="text" class="item-lacuna" size="5" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> der Zug schon abgefahren.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="ging">
+                                    <p class="item-frase" lang="de">Gestern <input type="text" class="item-lacuna" size="6" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> (gehen, Präteritum) ich früh ins Bett.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="geschrieben hatte">
+                                    <p class="item-frase" lang="de">Nachdem er die E-Mail <input type="text" class="item-lacuna" size="19" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (schreiben, Plusquamperfekt), rief er an.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Ich bin nach Hamburg gefahren.">
+                                    <p class="item-frase" lang="de">Ich fahre nach Hamburg.</p>
+                                    <input type="text" class="item-campo" lang="de" placeholder="Perfekt: Ich…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Er kaufte ein Auto.">
+                                    <p class="item-frase" lang="de">Er kauft ein Auto.</p>
+                                    <input type="text" class="item-campo" lang="de" placeholder="Präteritum: Er…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Nachdem sie gegessen hatte, ging sie.|Nachdem sie gegessen hatte, ist sie gegangen.">
+                                    <p class="item-frase" lang="de">Sie hat gegessen. Dann ist sie gegangen.</p>
+                                    <input type="text" class="item-campo" lang="de" placeholder="Nachdem…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve 3 ou 4 frases em alemão sobre o teu último fim de semana. Usa o Perfekt com haben e com sein.</p>
+                                <textarea class="ficha-aberta" lang="de" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="de">Am Samstag bin ich mit meinen Freunden ins Kino gegangen. Danach haben wir Pizza gegessen. Am Sonntag habe ich lange geschlafen und dann bin ich in den Park gefahren. Am Abend habe ich meine Hausaufgaben gemacht.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 2 =============== -->
+                    <article class="unidade" id="conjuntivo">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 2</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span></div>
+                            <h2>Konjunktiv I e II</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Formar o Konjunktiv II com würde, wäre e hätte</li>
+                            <li>Exprimir hipóteses, desejos e pedidos educados</li>
+                            <li>Reconhecer o Konjunktiv I no discurso indireto</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>O <strong>Konjunktiv II</strong> serve para hipóteses, desejos e pedidos educados. Para a maioria dos verbos usa-se <strong>würde + infinitivo</strong> (<em>Ich würde reisen</em>), mas com sein, haben e os verbos modais usa-se a forma própria: <em>wäre, hätte, könnte, müsste, dürfte</em>.</p>
+                        <p>No passado usa-se <strong>hätte/wäre + Partizip II</strong>: <em>Wenn ich das gewusst hätte, wäre ich gekommen.</em> O <strong>Konjunktiv I</strong> aparece sobretudo nas notícias, para relatar o que alguém disse: <em>Er sagt, er sei krank.</em></p>
+
+                        <div class="regra">
+                            <h4>📋 Konjunktiv II</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Verbo</th><th>Indicativo</th><th>Konjunktiv II</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>sein</td><td>ich bin</td><td lang="de">ich wäre</td></tr>
+                                    <tr><td>haben</td><td>ich habe</td><td lang="de">ich hätte</td></tr>
+                                    <tr><td>können</td><td>ich kann</td><td lang="de">ich könnte</td></tr>
+                                    <tr><td>müssen</td><td>ich muss</td><td lang="de">ich müsste</td></tr>
+                                    <tr><td>outros verbos</td><td>ich reise</td><td lang="de">ich würde reisen</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Konjunktiv II</h4>
+                                <p class="texto-suave">Hipóteses e desejos.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="de">Wenn ich Zeit <strong>hätte</strong>, <strong>würde</strong> ich dich besuchen.</span></p>
+                                <p class="traducao">Se tivesse tempo, visitava-te.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Konjunktiv I</h4>
+                                <p class="texto-suave">Discurso indireto.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="de">Sie sagt, sie <strong>sei</strong> krank.</span></p>
+                                <p class="traducao">Ela diz que está doente.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="de">✗ Wenn ich reich würde sein, …</span>
+                                <span class="certo" lang="de">✓ Wenn ich reich wäre, …</span>
+                                <span class="nota">Com «sein» usa-se «wäre», não «würde sein».</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="de">✗ Wenn ich Zeit habe, würde ich kommen.</span>
+                                <span class="certo" lang="de">✓ Wenn ich Zeit hätte, würde ich kommen.</span>
+                                <span class="nota">Numa hipótese irreal, os dois verbos vão para o Konjunktiv II.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="alemao-conjuntivo">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 2</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="hätte">
+                                    <p class="item-frase" lang="de">Wenn ich mehr Geld ___, würde ich ein Auto kaufen.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-conjuntivo-a0" value="habe"> <span lang="de">habe</span></label><label><input type="radio" name="alemao-conjuntivo-a0" value="hätte"> <span lang="de">hätte</span></label><label><input type="radio" name="alemao-conjuntivo-a0" value="hatte"> <span lang="de">hatte</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="hätte">
+                                    <p class="item-frase" lang="de">Ich ___ gern einen Tee, bitte.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-conjuntivo-a1" value="hätte"> <span lang="de">hätte</span></label><label><input type="radio" name="alemao-conjuntivo-a1" value="hatte"> <span lang="de">hatte</span></label><label><input type="radio" name="alemao-conjuntivo-a1" value="habe gehabt"> <span lang="de">habe gehabt</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="wäre">
+                                    <p class="item-frase" lang="de">Wenn er hier ___, wäre alles einfacher.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-conjuntivo-a2" value="ist"> <span lang="de">ist</span></label><label><input type="radio" name="alemao-conjuntivo-a2" value="wäre"> <span lang="de">wäre</span></label><label><input type="radio" name="alemao-conjuntivo-a2" value="war"> <span lang="de">war</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="wäre">
+                                    <p class="item-frase" lang="de">Hätte ich das gewusst, ___ ich nicht gekommen.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-conjuntivo-a3" value="wäre"> <span lang="de">wäre</span></label><label><input type="radio" name="alemao-conjuntivo-a3" value="hätte"> <span lang="de">hätte</span></label><label><input type="radio" name="alemao-conjuntivo-a3" value="würde"> <span lang="de">würde</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="sei">
+                                    <p class="item-frase" lang="de">Der Politiker sagte, er ___ unschuldig.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-conjuntivo-a4" value="ist"> <span lang="de">ist</span></label><label><input type="radio" name="alemao-conjuntivo-a4" value="sei"> <span lang="de">sei</span></label><label><input type="radio" name="alemao-conjuntivo-a4" value="wäre gewesen"> <span lang="de">wäre gewesen</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="wäre">
+                                    <p class="item-frase" lang="de">Wenn ich du <input type="text" class="item-lacuna" size="6" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (sein), würde ich das Angebot annehmen.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="hätten">
+                                    <p class="item-frase" lang="de">Wenn wir mehr Zeit <input type="text" class="item-lacuna" size="8" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> (haben), würden wir länger bleiben.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="könnte">
+                                    <p class="item-frase" lang="de">Wenn ich Zeit hätte, <input type="text" class="item-lacuna" size="8" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> (können) ich dir helfen.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="hätte">
+                                    <p class="item-frase" lang="de">Wenn ich das gewusst <input type="text" class="item-lacuna" size="7" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off">, wäre ich früher gekommen.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="habe">
+                                    <p class="item-frase" lang="de">Sie sagt, sie <input type="text" class="item-lacuna" size="6" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (haben) keine Zeit. (Konjunktiv I)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Wenn ich ein Auto hätte, würde ich zur Arbeit fahren.|Wenn ich ein Auto hätte, führe ich zur Arbeit.">
+                                    <p class="item-frase" lang="de">Ich habe kein Auto. Ich fahre nicht zur Arbeit.</p>
+                                    <input type="text" class="item-campo" lang="de" placeholder="Wenn ich…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Wenn ich doch reich wäre!|Wenn ich doch nur reich wäre!">
+                                    <p class="item-frase" lang="de">Ich bin leider nicht reich.</p>
+                                    <input type="text" class="item-campo" lang="de" placeholder="Wenn ich doch…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Er sagt, er sei müde.">
+                                    <p class="item-frase" lang="de">Er sagt: „Ich bin müde.“</p>
+                                    <input type="text" class="item-campo" lang="de" placeholder="Er sagt, er…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve 3 frases em alemão sobre o que farias se pudesses viver um ano num país de língua alemã. Usa würde, wäre e hätte.</p>
+                                <textarea class="ficha-aberta" lang="de" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="de">Wenn ich ein Jahr in Deutschland leben könnte, würde ich in Berlin wohnen. Ich würde jeden Tag Deutsch sprechen und viele Museen besuchen. Wenn ich mehr Geld hätte, wäre ich auch gern nach Österreich und in die Schweiz gereist.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 3 =============== -->
+                    <article class="unidade" id="passiva">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 3</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b1">B1</span> <span class="etiqueta etiqueta-b2">B2</span></div>
+                            <h2>Voz passiva</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Formar o Vorgangspassiv com werden</li>
+                            <li>Usar a passiva com verbos modais</li>
+                            <li>Distinguir o Vorgangspassiv do Zustandspassiv</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>O <strong>Vorgangspassiv</strong> (passiva de processo) forma-se com <strong>werden + Partizip II</strong>: <em>Das Haus wird gebaut.</em> No Perfekt, o particípio de werden perde o ge-: <em>Das Haus ist gebaut worden.</em> O agente é introduzido por <strong>von</strong>.</p>
+                        <p>Com verbos modais, o particípio e werden vão para o fim: <em>Die Arbeit muss erledigt werden.</em> O <strong>Zustandspassiv</strong> (sein + Partizip II) descreve o resultado: <em>Die Tür ist geschlossen.</em></p>
+
+                        <div class="regra">
+                            <h4>📋 Da ativa para a passiva</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Tempo</th><th>Voz ativa</th><th>Voz passiva</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>Präsens</td><td>Man baut das Haus.</td><td lang="de">Das Haus wird gebaut.</td></tr>
+                                    <tr><td>Präteritum</td><td>Man baute das Haus.</td><td lang="de">Das Haus wurde gebaut.</td></tr>
+                                    <tr><td>Perfekt</td><td>Man hat das Haus gebaut.</td><td lang="de">Das Haus ist gebaut worden.</td></tr>
+                                    <tr><td>Com modal</td><td>Man muss das Haus bauen.</td><td lang="de">Das Haus muss gebaut werden.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Vorgangspassiv</h4>
+                                <p class="texto-suave">werden + particípio II.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="de">Das Haus <strong>wurde</strong> 1990 <strong>gebaut</strong>.</span></p>
+                                <p class="traducao">A casa foi construída em 1990.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Passiv mit Modalverb</h4>
+                                <p class="texto-suave">Modal + particípio II + werden.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="de">Die Arbeit <strong>muss</strong> bis Freitag <strong>erledigt werden</strong>.</span></p>
+                                <p class="traducao">O trabalho tem de ser feito até sexta-feira.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="de">✗ Das Auto ist repariert geworden.</span>
+                                <span class="certo" lang="de">✓ Das Auto ist repariert worden.</span>
+                                <span class="nota">Na passiva usa-se «worden», sem ge-.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="de">✗ Das Buch wurde von Goethe geschreibt.</span>
+                                <span class="certo" lang="de">✓ Das Buch wurde von Goethe geschrieben.</span>
+                                <span class="nota">Atenção aos particípios irregulares.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="alemao-passiva" data-premium="Ficha de exercícios da unidade 3">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 3</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="wurde">
+                                    <p class="item-frase" lang="de">Die Brücke ___ 1950 gebaut.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-passiva-a0" value="wurde"> <span lang="de">wurde</span></label><label><input type="radio" name="alemao-passiva-a0" value="hat"> <span lang="de">hat</span></label><label><input type="radio" name="alemao-passiva-a0" value="ist"> <span lang="de">ist</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="wird">
+                                    <p class="item-frase" lang="de">Hier ___ Deutsch gesprochen.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-passiva-a1" value="wird"> <span lang="de">wird</span></label><label><input type="radio" name="alemao-passiva-a1" value="ist"> <span lang="de">ist</span></label><label><input type="radio" name="alemao-passiva-a1" value="hat"> <span lang="de">hat</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="worden">
+                                    <p class="item-frase" lang="de">Der Brief ist schon geschrieben ___.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-passiva-a2" value="worden"> <span lang="de">worden</span></label><label><input type="radio" name="alemao-passiva-a2" value="geworden"> <span lang="de">geworden</span></label><label><input type="radio" name="alemao-passiva-a2" value="werden"> <span lang="de">werden</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="werden">
+                                    <p class="item-frase" lang="de">Die Aufgabe muss heute erledigt ___.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-passiva-a3" value="werden"> <span lang="de">werden</span></label><label><input type="radio" name="alemao-passiva-a3" value="worden"> <span lang="de">worden</span></label><label><input type="radio" name="alemao-passiva-a3" value="wird"> <span lang="de">wird</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="von">
+                                    <p class="item-frase" lang="de">Das Buch wurde ___ einem bekannten Autor geschrieben.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-passiva-a4" value="von"> <span lang="de">von</span></label><label><input type="radio" name="alemao-passiva-a4" value="mit"> <span lang="de">mit</span></label><label><input type="radio" name="alemao-passiva-a4" value="bei"> <span lang="de">bei</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="wird">
+                                    <p class="item-frase" lang="de">Das Auto <input type="text" class="item-lacuna" size="6" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> gerade repariert. (Präsens)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="wurde">
+                                    <p class="item-frase" lang="de">Die Stadt <input type="text" class="item-lacuna" size="7" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> im Krieg zerstört. (Präteritum)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="worden">
+                                    <p class="item-frase" lang="de">Der Dieb ist gestern verhaftet <input type="text" class="item-lacuna" size="8" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off">. (Perfekt)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="ausgefüllt">
+                                    <p class="item-frase" lang="de">Das Formular muss heute <input type="text" class="item-lacuna" size="12" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> werden. (ausfüllen)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="ist">
+                                    <p class="item-frase" lang="de">Die Tür <input type="text" class="item-lacuna" size="5" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> geschlossen. (Zustandspassiv, Präsens)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Die Straße wird repariert.">
+                                    <p class="item-frase" lang="de">Man repariert die Straße.</p>
+                                    <input type="text" class="item-campo" lang="de" placeholder="Die Straße…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Das Haus ist verkauft worden.">
+                                    <p class="item-frase" lang="de">Man hat das Haus verkauft.</p>
+                                    <input type="text" class="item-campo" lang="de" placeholder="Das Haus…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Die Rechnung muss bezahlt werden.">
+                                    <p class="item-frase" lang="de">Man muss die Rechnung bezahlen.</p>
+                                    <input type="text" class="item-campo" lang="de" placeholder="Die Rechnung…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve 3 ou 4 frases em alemão a explicar como se faz um café. Usa a passiva (wird/werden + Partizip II).</p>
+                                <textarea class="ficha-aberta" lang="de" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="de">Zuerst wird das Wasser gekocht. Dann werden die Kaffeebohnen gemahlen. Danach wird das heiße Wasser über den Kaffee gegossen. Zum Schluss wird der Kaffee mit Milch serviert.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 4 =============== -->
+                    <article class="unidade" id="conectores">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 4</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span></div>
+                            <h2>Conectores</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Saber onde fica o verbo depois de cada conector</li>
+                            <li>Exprimir causa, consequência e contraste</li>
+                            <li>Usar conectores duplos (sowohl… als auch, weder… noch)</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>Em alemão, os conectores mudam a posição do verbo. As <strong>conjunções subordinativas</strong> (<em>weil, dass, obwohl, wenn, damit</em>) mandam o verbo conjugado para o fim da oração. Os <strong>advérbios de ligação</strong> (<em>deshalb, trotzdem, außerdem</em>) ocupam a 1.ª posição e o verbo vem logo a seguir.</p>
+                        <p>As <strong>conjunções coordenativas</strong> (<em>und, aber, oder, denn, sondern</em>) não alteram a ordem: <em>Ich bleibe zu Hause, denn ich bin krank.</em></p>
+
+                        <div class="regra">
+                            <h4>📋 Conectores e posição do verbo</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Tipo</th><th>Conectores</th><th>Verbo</th><th>Exemplo</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>Subordinativas</td><td>weil, dass, obwohl, wenn, damit</td><td>no fim</td><td lang="de">…, weil ich krank bin.</td></tr>
+                                    <tr><td>Advérbios</td><td>deshalb, trotzdem, außerdem</td><td>logo a seguir</td><td lang="de">Deshalb bleibe ich zu Hause.</td></tr>
+                                    <tr><td>Coordenativas</td><td>und, aber, oder, denn, sondern</td><td>ordem normal</td><td lang="de">…, denn ich bin krank.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Contraste</h4>
+                                <p class="texto-suave">trotzdem, jedoch, dagegen, obwohl</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="de">Es regnete, <strong>trotzdem</strong> gingen wir spazieren.</span></p>
+                                <p class="traducao">Chovia; mesmo assim, fomos passear.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Causa e consequência</h4>
+                                <p class="texto-suave">deshalb, deswegen, folglich, wegen</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="de"><strong>Wegen</strong> des Streiks fielen alle Flüge aus.</span></p>
+                                <p class="traducao">Por causa da greve, todos os voos foram cancelados.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="de">✗ …, weil ich bin krank.</span>
+                                <span class="certo" lang="de">✓ …, weil ich krank bin.</span>
+                                <span class="nota">Depois de «weil» o verbo vai para o fim.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="de">✗ Deshalb ich bleibe zu Hause.</span>
+                                <span class="certo" lang="de">✓ Deshalb bleibe ich zu Hause.</span>
+                                <span class="nota">Depois de «deshalb» vem logo o verbo.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="alemao-conectores" data-premium="Ficha de exercícios da unidade 4">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 4</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="arbeiten möchte">
+                                    <p class="item-frase" lang="de">Ich lerne Deutsch, weil ich in Berlin ___.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-conectores-a0" value="arbeiten möchte"> <span lang="de">arbeiten möchte</span></label><label><input type="radio" name="alemao-conectores-a0" value="möchte arbeiten"> <span lang="de">möchte arbeiten</span></label><label><input type="radio" name="alemao-conectores-a0" value="arbeite möchte"> <span lang="de">arbeite möchte</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="Trotzdem">
+                                    <p class="item-frase" lang="de">Es regnet. ___ gehen wir spazieren.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-conectores-a1" value="Trotzdem"> <span lang="de">Trotzdem</span></label><label><input type="radio" name="alemao-conectores-a1" value="Obwohl"> <span lang="de">Obwohl</span></label><label><input type="radio" name="alemao-conectores-a1" value="Weil"> <span lang="de">Weil</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="Obwohl">
+                                    <p class="item-frase" lang="de">___ es kalt ist, trage ich keine Jacke.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-conectores-a2" value="Obwohl"> <span lang="de">Obwohl</span></label><label><input type="radio" name="alemao-conectores-a2" value="Trotzdem"> <span lang="de">Trotzdem</span></label><label><input type="radio" name="alemao-conectores-a2" value="Deshalb"> <span lang="de">Deshalb</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="sondern">
+                                    <p class="item-frase" lang="de">Er ist nicht dumm, ___ faul.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-conectores-a3" value="sondern"> <span lang="de">sondern</span></label><label><input type="radio" name="alemao-conectores-a3" value="aber"> <span lang="de">aber</span></label><label><input type="radio" name="alemao-conectores-a3" value="oder"> <span lang="de">oder</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="weder">
+                                    <p class="item-frase" lang="de">Ich habe ___ Zeit noch Geld.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="alemao-conectores-a4" value="weder"> <span lang="de">weder</span></label><label><input type="radio" name="alemao-conectores-a4" value="sowohl"> <span lang="de">sowohl</span></label><label><input type="radio" name="alemao-conectores-a4" value="nicht"> <span lang="de">nicht</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="weil|da">
+                                    <p class="item-frase" lang="de">Ich bleibe zu Hause, <input type="text" class="item-lacuna" size="6" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> ich krank bin.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="deshalb|deswegen|daher|darum">
+                                    <p class="item-frase" lang="de">Er war müde. <input type="text" class="item-lacuna" size="10" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> ging er früh schlafen. (consequência)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="obwohl|obgleich">
+                                    <p class="item-frase" lang="de"><input type="text" class="item-lacuna" size="10" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> das Wetter schlecht war, machten wir einen Ausflug.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="sowohl">
+                                    <p class="item-frase" lang="de">Ich spreche <input type="text" class="item-lacuna" size="8" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> Englisch als auch Französisch.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="damit">
+                                    <p class="item-frase" lang="de">Ich spare Geld, <input type="text" class="item-lacuna" size="7" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> ich ein Auto kaufen kann.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Weil ich krank bin, gehe ich nicht zur Arbeit.">
+                                    <p class="item-frase" lang="de">Ich bin krank. Ich gehe nicht zur Arbeit.</p>
+                                    <input type="text" class="item-campo" lang="de" placeholder="Weil…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Obwohl es regnet, gehen wir spazieren.">
+                                    <p class="item-frase" lang="de">Es regnet. Wir gehen spazieren.</p>
+                                    <input type="text" class="item-campo" lang="de" placeholder="Obwohl…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Er hat viel gelernt. Deshalb hat er die Prüfung bestanden.|Er hat viel gelernt, deshalb hat er die Prüfung bestanden.">
+                                    <p class="item-frase" lang="de">Er hat viel gelernt. Er hat die Prüfung bestanden.</p>
+                                    <input type="text" class="item-campo" lang="de" placeholder="… Deshalb…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve um parágrafo (4–5 frases) em alemão sobre as vantagens e desvantagens de viver numa cidade grande. Usa weil, obwohl, deshalb e außerdem.</p>
+                                <textarea class="ficha-aberta" lang="de" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="de">Ich wohne gern in einer großen Stadt, weil es viele Kinos und Museen gibt. Außerdem sind die öffentlichen Verkehrsmittel sehr gut. Obwohl das Leben teuer ist, finde ich es spannend. Es gibt aber viel Lärm, deshalb fahre ich am Wochenende oft aufs Land.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="teste-nivel.html" class="botao botao-primario botao-pequeno">Fazer o teste de alemão</a>
+                </div>
+                <div>
+                    <h4><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</h4>
+                    <ul>
+                        <li><a href="gramatica.html">Gramática</a></li>
+                        <li><a href="vocabulario.html">Vocabulário</a></li>
+                        <li><a href="compreensao.html">Compreensão</a></li>
+                        <li><a href="escrita-conversacao.html">Escrita e conversação</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="teste-nivel.html">Teste de nível</a></li>
+                        <li><a href="exercicios.html">Percurso de exercícios</a></li>
+                        <li><a href="exames.html">Preparação para exames</a></li>
+                        <li><a href="../index.html#linguas">Mudar de língua</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="../planos.html">Planos e preços</a></li>
+                        <li><a href="../conta.html">A minha conta</a></li>
+                        <li><a href="../progresso.html">O meu progresso</a></li>
+                        <li><a href="../sobre.html">Sobre o projeto</a></li>
+                        <li><a href="../sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="../sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quatro unidades de gramática de inglês: tempos verbais, condicionais e conjuntivo, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Livro de gramática — Inglês | Plus Loin">
+    <meta property="og:description" content="Quatro unidades de gramática de inglês: tempos verbais, condicionais e conjuntivo, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Livro de gramática — Inglês | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="../js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="../js/plano.js" defer></script>
+    <script src="../js/api.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <!-- Correção das fichas de exercícios -->
+    <script src="../js/livro.js" defer></script>
+</head>
+<body data-lingua="ingles" data-lingua-codigo="en" data-lingua-nome="Inglês">
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="../planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="../entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Seletor de língua -->
+            <details class="seletor-lingua">
+                <summary aria-label="Mudar de língua"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira seletor-bandeira" width="21" height="14"> <span class="seletor-nome">Inglês</span></summary>
+                <div class="seletor-lista">
+                    <p class="seletor-titulo">Mudar de língua</p>
+                    <a href="../ingles/gramatica.html" class="atual" aria-current="true"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a>
+                    <a href="../frances/gramatica.html"><img src="../img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a>
+                    <a href="../espanhol/gramatica.html"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a>
+                    <a href="../alemao/gramatica.html"><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a>
+                    <a href="../italiano/gramatica.html"><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a>
+                    <a href="../index.html" class="seletor-todas">← Ver todas as línguas</a>
+                </div>
+            </details>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="teste-nivel.html">Teste de nível</a>
+                <a href="exercicios.html">Exercícios</a>
+                <a href="gramatica.html" class="ativo" aria-current="page">Gramática</a>
+                <a href="vocabulario.html">Vocabulário</a>
+                <a href="compreensao.html">Compreensão</a>
+                <a href="escrita-conversacao.html">Escrita e oral</a>
+                <a href="exames.html">Exames</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="../index.html">Línguas</a> <span>/</span> <a href="index.html"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a> <span>/</span> Livro de gramática</nav>
+                <h1>Livro de gramática</h1>
+                <p>Quatro unidades de gramática de inglês: tempos verbais, condicionais e conjuntivo, voz passiva e conectores. Cada unidade tem explicação, exemplos e uma ficha de exercícios com correção.</p>
+            </div>
+        </section>
+
+        <!-- ========== LIVRO DE GRAMÁTICA ========== -->
+        <!-- Cada unidade tem explicação, quadro, exemplos, erros frequentes e uma ficha de exercícios -->
+        <section class="secao livro">
+            <div class="container com-indice">
+
+                <!-- Índice do livro -->
+                <aside class="indice">
+                    <h4>Índice</h4>
+                    <a href="#tempos"><span class="indice-num">1</span> Tempos verbais complexos <span class="indice-progresso" data-progresso="ingles-tempos"></span></a>
+                    <a href="#conjuntivo"><span class="indice-num">2</span> Condicionais e conjuntivo <span class="indice-progresso" data-progresso="ingles-conjuntivo"></span></a>
+                    <a href="#passiva"><span class="indice-num">3</span> Voz passiva <span class="indice-premium" data-so-gratuito title="Ficha Premium">⭐</span> <span class="indice-progresso" data-progresso="ingles-passiva"></span></a>
+                    <a href="#conectores"><span class="indice-num">4</span> Conectores <span class="indice-premium" data-so-gratuito title="Ficha Premium">⭐</span> <span class="indice-progresso" data-progresso="ingles-conectores"></span></a>
+                    <p class="indice-nota">As tuas respostas ficam guardadas neste navegador.</p>
+                </aside>
+
+                <div class="livro-paginas">
+                    <!-- =============== UNIDADE 1 =============== -->
+                    <article class="unidade" id="tempos">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 1</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b1">B1</span> <span class="etiqueta etiqueta-b2">B2</span></div>
+                            <h2>Tempos verbais complexos</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Distinguir o past simple, o past perfect e o past perfect continuous</li>
+                            <li>Usar o future perfect e o future continuous</li>
+                            <li>Escolher o tempo certo com since, for e by the time</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>Em inglês, os tempos compostos mostram a relação entre duas ações. O <strong>past perfect</strong> (had + particípio) indica que uma ação aconteceu antes de outra no passado. O <strong>past perfect continuous</strong> (had been + -ing) sublinha a duração dessa ação anterior.</p>
+                        <p>Para o futuro, o <strong>future perfect</strong> (will have + particípio) indica que algo estará concluído antes de um momento futuro, e o <strong>future continuous</strong> (will be + -ing) descreve uma ação que estará a decorrer nesse momento.</p>
+
+                        <div class="regra">
+                            <h4>📋 Formação dos tempos</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Tempo</th><th>Formação</th><th>Exemplo</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>Past perfect</td><td>had + particípio</td><td lang="en">She had left.</td></tr>
+                                    <tr><td>Past perfect continuous</td><td>had been + verbo-ing</td><td lang="en">She had been waiting.</td></tr>
+                                    <tr><td>Future perfect</td><td>will have + particípio</td><td lang="en">We will have finished.</td></tr>
+                                    <tr><td>Future continuous</td><td>will be + verbo-ing</td><td lang="en">I will be travelling.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Past perfect continuous</h4>
+                                <p class="texto-suave">Ação contínua que decorreu até um momento do passado.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="en">She <strong>had been working</strong> there for ten years before she left.</span></p>
+                                <p class="traducao">Ela trabalhava lá há dez anos quando saiu.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Future perfect</h4>
+                                <p class="texto-suave">Ação que estará concluída antes de um momento futuro.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="en">By 2030, we <strong>will have finished</strong> the project.</span></p>
+                                <p class="traducao">Até 2030, teremos terminado o projeto.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="en">✗ When I arrived, the film already started.</span>
+                                <span class="certo" lang="en">✓ When I arrived, the film had already started.</span>
+                                <span class="nota">A ação anterior pede o past perfect.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="en">✗ I am living here since 2019.</span>
+                                <span class="certo" lang="en">✓ I have been living here since 2019.</span>
+                                <span class="nota">Com since e for usa-se o present perfect, nunca o presente.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="ingles-tempos">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 1</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="had left">
+                                    <p class="item-frase" lang="en">By the time we got to the station, the train ___.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-tempos-a0" value="left"> <span lang="en">left</span></label><label><input type="radio" name="ingles-tempos-a0" value="had left"> <span lang="en">had left</span></label><label><input type="radio" name="ingles-tempos-a0" value="has left"> <span lang="en">has left</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="had been working">
+                                    <p class="item-frase" lang="en">She was tired because she ___ all day.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-tempos-a1" value="had been working"> <span lang="en">had been working</span></label><label><input type="radio" name="ingles-tempos-a1" value="has worked"> <span lang="en">has worked</span></label><label><input type="radio" name="ingles-tempos-a1" value="works"> <span lang="en">works</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="will be flying">
+                                    <p class="item-frase" lang="en">This time tomorrow, I ___ to Paris.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-tempos-a2" value="will fly"> <span lang="en">will fly</span></label><label><input type="radio" name="ingles-tempos-a2" value="will be flying"> <span lang="en">will be flying</span></label><label><input type="radio" name="ingles-tempos-a2" value="fly"> <span lang="en">fly</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="will have finished">
+                                    <p class="item-frase" lang="en">By next June, he ___ his degree.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-tempos-a3" value="will finish"> <span lang="en">will finish</span></label><label><input type="radio" name="ingles-tempos-a3" value="will have finished"> <span lang="en">will have finished</span></label><label><input type="radio" name="ingles-tempos-a3" value="finishes"> <span lang="en">finishes</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="had been walking">
+                                    <p class="item-frase" lang="en">They ___ for two hours when the rain finally stopped.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-tempos-a4" value="had been walking"> <span lang="en">had been walking</span></label><label><input type="radio" name="ingles-tempos-a4" value="have walked"> <span lang="en">have walked</span></label><label><input type="radio" name="ingles-tempos-a4" value="walk"> <span lang="en">walk</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="had gone|&#x27;d gone">
+                                    <p class="item-frase" lang="en">When I arrived, everyone <input type="text" class="item-lacuna" size="10" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (go) home.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="will have found">
+                                    <p class="item-frase" lang="en">By 2030, scientists <input type="text" class="item-lacuna" size="17" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> (find) a cure.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="had been waiting|&#x27;d been waiting">
+                                    <p class="item-frase" lang="en">I <input type="text" class="item-lacuna" size="18" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> (wait) for an hour before the bus came.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="will be having|&#x27;ll be having">
+                                    <p class="item-frase" lang="en">Don't call at eight — we <input type="text" class="item-lacuna" size="16" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> (have) dinner.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="had never seen|&#x27;d never seen">
+                                    <p class="item-frase" lang="en">She <input type="text" class="item-lacuna" size="16" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (never / see) snow before that winter.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="After I had finished my homework, I went out.|After I&#x27;d finished my homework, I went out.">
+                                    <p class="item-frase" lang="en">I finished my homework. Then I went out.</p>
+                                    <input type="text" class="item-campo" lang="en" placeholder="After I…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="By Friday, we will have finished the project.|By Friday, we will have completed the project.|By Friday, we&#x27;ll have finished the project.|By Friday, we&#x27;ll have completed the project.">
+                                    <p class="item-frase" lang="en">The project will be complete before Friday.</p>
+                                    <input type="text" class="item-campo" lang="en" placeholder="By Friday, we…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="He has been working here since 2015.|He has worked here since 2015.">
+                                    <p class="item-frase" lang="en">He started working here in 2015 and he still works here.</p>
+                                    <input type="text" class="item-campo" lang="en" placeholder="He has…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Descreve, em 3 ou 4 frases em inglês, o que já tinhas feito antes de chegares à escola hoje. Usa pelo menos dois verbos no past perfect.</p>
+                                <textarea class="ficha-aberta" lang="en" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="en">Before I arrived at school today, I had already had breakfast and I had checked my messages. I had been listening to a podcast on the bus, so I was in a good mood. By the time the class started, I had finished my homework.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 2 =============== -->
+                    <article class="unidade" id="conjuntivo">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 2</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span></div>
+                            <h2>Condicionais e conjuntivo</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Usar os quatro tipos de frases condicionais</li>
+                            <li>Exprimir desejos e arrependimentos com wish</li>
+                            <li>Reconhecer o subjunctive em registo formal</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>As condicionais exprimem condições reais ou imaginárias. O <strong>1.º condicional</strong> (if + present, will) fala de situações prováveis; o <strong>2.º</strong> (if + past, would) de situações improváveis ou imaginárias no presente; o <strong>3.º</strong> (if + past perfect, would have + particípio) de situações irreais no passado.</p>
+                        <p>O <strong>subjunctive</strong> aparece em registo formal depois de verbos como suggest, insist e recommend, ou de expressões como it is essential that. O verbo fica na forma base para todas as pessoas: he be, she go, they arrive.</p>
+
+                        <div class="regra">
+                            <h4>📋 Os quatro condicionais</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Tipo</th><th>Uso</th><th>Oração com if</th><th>Oração principal</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>0</td><td>Verdades gerais</td><td>if + present</td><td lang="en">present</td></tr>
+                                    <tr><td>1.º</td><td>Situação provável</td><td>if + present</td><td lang="en">will + verbo</td></tr>
+                                    <tr><td>2.º</td><td>Situação imaginária (presente)</td><td>if + past simple</td><td lang="en">would + verbo</td></tr>
+                                    <tr><td>3.º</td><td>Situação irreal (passado)</td><td>if + past perfect</td><td lang="en">would have + particípio</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Third conditional</h4>
+                                <p class="texto-suave">Hipótese irreal no passado.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="en">If I <strong>had known</strong>, I <strong>would have helped</strong> you.</span></p>
+                                <p class="traducao">Se eu soubesse, ter-te-ia ajudado.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Subjunctive</h4>
+                                <p class="texto-suave">Depois de verbos como <em>suggest</em>, <em>insist</em> ou <em>it's essential that</em>.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="en">I suggest that he <strong>be</strong> on time.</span></p>
+                                <p class="traducao">Sugiro que ele chegue a horas.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="en">✗ If I would have time, I would help you.</span>
+                                <span class="certo" lang="en">✓ If I had time, I would help you.</span>
+                                <span class="nota">Nunca se usa would na oração com if.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="en">✗ If I was you, I would go.</span>
+                                <span class="certo" lang="en">✓ If I were you, I would go.</span>
+                                <span class="nota">Em registo cuidado usa-se were para todas as pessoas.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="ingles-conjuntivo">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 2</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="were">
+                                    <p class="item-frase" lang="en">If I ___ you, I'd accept the offer.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-conjuntivo-a0" value="was"> <span lang="en">was</span></label><label><input type="radio" name="ingles-conjuntivo-a0" value="were"> <span lang="en">were</span></label><label><input type="radio" name="ingles-conjuntivo-a0" value="am"> <span lang="en">am</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="will cancel">
+                                    <p class="item-frase" lang="en">If it rains tomorrow, we ___ the picnic.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-conjuntivo-a1" value="cancel"> <span lang="en">cancel</span></label><label><input type="radio" name="ingles-conjuntivo-a1" value="will cancel"> <span lang="en">will cancel</span></label><label><input type="radio" name="ingles-conjuntivo-a1" value="would cancel"> <span lang="en">would cancel</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="would have caught">
+                                    <p class="item-frase" lang="en">If she had left earlier, she ___ the bus.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-conjuntivo-a2" value="would catch"> <span lang="en">would catch</span></label><label><input type="radio" name="ingles-conjuntivo-a2" value="would have caught"> <span lang="en">would have caught</span></label><label><input type="radio" name="ingles-conjuntivo-a2" value="caught"> <span lang="en">caught</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="could">
+                                    <p class="item-frase" lang="en">I wish I ___ speak Japanese.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-conjuntivo-a3" value="can"> <span lang="en">can</span></label><label><input type="radio" name="ingles-conjuntivo-a3" value="could"> <span lang="en">could</span></label><label><input type="radio" name="ingles-conjuntivo-a3" value="will"> <span lang="en">will</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="drink">
+                                    <p class="item-frase" lang="en">The doctor recommended that he ___ more water.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-conjuntivo-a4" value="drinks"> <span lang="en">drinks</span></label><label><input type="radio" name="ingles-conjuntivo-a4" value="drink"> <span lang="en">drink</span></label><label><input type="radio" name="ingles-conjuntivo-a4" value="drank"> <span lang="en">drank</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="knew">
+                                    <p class="item-frase" lang="en">If I <input type="text" class="item-lacuna" size="6" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (know) her number, I would call her.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="heat">
+                                    <p class="item-frase" lang="en">If you <input type="text" class="item-lacuna" size="6" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> (heat) water to 100 °C, it boils.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="wouldn&#x27;t have got|would not have got|wouldn&#x27;t have gotten|would not have gotten">
+                                    <p class="item-frase" lang="en">We <input type="text" class="item-lacuna" size="23" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> (not / get) lost if we had taken a map.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="hadn&#x27;t said|had not said">
+                                    <p class="item-frase" lang="en">I wish I <input type="text" class="item-lacuna" size="14" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> (not / say) that yesterday.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="be">
+                                    <p class="item-frase" lang="en">It is essential that every student <input type="text" class="item-lacuna" size="4" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (be) on time.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="If I had a car, I could drive to work.|If I had a car, I would drive to work.|If I had a car, I&#x27;d drive to work.">
+                                    <p class="item-frase" lang="en">I don't have a car, so I can't drive to work.</p>
+                                    <input type="text" class="item-campo" lang="en" placeholder="If I…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="If she had studied, she wouldn&#x27;t have failed.|If she had studied, she would not have failed.|If she had studied, she would have passed.|If she&#x27;d studied, she wouldn&#x27;t have failed.|If she&#x27;d studied, she would have passed.">
+                                    <p class="item-frase" lang="en">She didn't study, so she failed.</p>
+                                    <input type="text" class="item-campo" lang="en" placeholder="If she…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="I wish I lived near the sea.|I wish I lived by the sea.">
+                                    <p class="item-frase" lang="en">I'm sorry I don't live near the sea.</p>
+                                    <input type="text" class="item-campo" lang="en" placeholder="I wish…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve 3 frases em inglês sobre o que farias se ganhasses a lotaria (2.º condicional) e 1 frase sobre algo que lamentas (3.º condicional ou I wish).</p>
+                                <textarea class="ficha-aberta" lang="en" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="en">If I won the lottery, I would travel around the world. I would also buy a house for my parents. If I had more free time, I would learn to play the guitar. I wish I had studied harder for my last exam.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 3 =============== -->
+                    <article class="unidade" id="passiva">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 3</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b1">B1</span> <span class="etiqueta etiqueta-b2">B2</span></div>
+                            <h2>Voz passiva</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Formar a voz passiva em todos os tempos</li>
+                            <li>Usar by para indicar quem fez a ação</li>
+                            <li>Usar a passiva impessoal (it is said that / he is said to)</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>A voz passiva forma-se com o verbo <strong>be</strong> no tempo da frase ativa + o <strong>particípio passado</strong> do verbo principal. O complemento direto da frase ativa passa a sujeito.</p>
+                        <p>Usa-se quando não sabemos quem fez a ação, quando isso não interessa, ou para dar um tom mais formal. O agente, quando é importante, é introduzido por <strong>by</strong>. Nas notícias é comum a passiva impessoal: <em>It is said that…</em> ou <em>He is said to…</em></p>
+
+                        <div class="regra">
+                            <h4>📋 Da ativa para a passiva</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Tempo</th><th>Voz ativa</th><th>Voz passiva</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>Present simple</td><td>They build houses.</td><td lang="en">Houses are built.</td></tr>
+                                    <tr><td>Past simple</td><td>They built a bridge.</td><td lang="en">A bridge was built.</td></tr>
+                                    <tr><td>Present continuous</td><td>They are repairing the road.</td><td lang="en">The road is being repaired.</td></tr>
+                                    <tr><td>Present perfect</td><td>They have sold the car.</td><td lang="en">The car has been sold.</td></tr>
+                                    <tr><td>Future</td><td>They will open the shop.</td><td lang="en">The shop will be opened.</td></tr>
+                                    <tr><td>Modal</td><td>They must finish it.</td><td lang="en">It must be finished.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Passiva nos tempos compostos</h4>
+                                <p class="texto-suave">Present perfect, past perfect e modais.</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="en">The bridge <strong>has been repaired</strong>.</span></p>
+                                <p class="traducao">A ponte foi reparada.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Passiva impessoal</h4>
+                                <p class="texto-suave">Para relatar opiniões ou boatos (nível C1).</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="en">He <strong>is believed to have left</strong> the country.</span></p>
+                                <p class="traducao">Acredita-se que ele tenha deixado o país.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="en">✗ The letter was wrote yesterday.</span>
+                                <span class="certo" lang="en">✓ The letter was written yesterday.</span>
+                                <span class="nota">Usa-se sempre o particípio passado (written), não o past simple.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="en">✗ The house is building now.</span>
+                                <span class="certo" lang="en">✓ The house is being built now.</span>
+                                <span class="nota">Na passiva contínua é preciso being.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="ingles-passiva" data-premium="Ficha de exercícios da unidade 3">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 3</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="was built">
+                                    <p class="item-frase" lang="en">This bridge ___ in 1890.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-passiva-a0" value="built"> <span lang="en">built</span></label><label><input type="radio" name="ingles-passiva-a0" value="was built"> <span lang="en">was built</span></label><label><input type="radio" name="ingles-passiva-a0" value="has built"> <span lang="en">has built</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="is spoken">
+                                    <p class="item-frase" lang="en">English ___ all over the world.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-passiva-a1" value="is spoken"> <span lang="en">is spoken</span></label><label><input type="radio" name="ingles-passiva-a1" value="speaks"> <span lang="en">speaks</span></label><label><input type="radio" name="ingles-passiva-a1" value="is speaking"> <span lang="en">is speaking</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="will be announced">
+                                    <p class="item-frase" lang="en">The results ___ next week.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-passiva-a2" value="will announce"> <span lang="en">will announce</span></label><label><input type="radio" name="ingles-passiva-a2" value="will be announced"> <span lang="en">will be announced</span></label><label><input type="radio" name="ingles-passiva-a2" value="are announcing"> <span lang="en">are announcing</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="is being repaired">
+                                    <p class="item-frase" lang="en">My car ___ at the moment.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-passiva-a3" value="is repaired"> <span lang="en">is repaired</span></label><label><input type="radio" name="ingles-passiva-a3" value="is being repaired"> <span lang="en">is being repaired</span></label><label><input type="radio" name="ingles-passiva-a3" value="repairs"> <span lang="en">repairs</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="to have made">
+                                    <p class="item-frase" lang="en">He is said ___ a fortune.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-passiva-a4" value="to have made"> <span lang="en">to have made</span></label><label><input type="radio" name="ingles-passiva-a4" value="having made"> <span lang="en">having made</span></label><label><input type="radio" name="ingles-passiva-a4" value="to making"> <span lang="en">to making</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="are cleaned">
+                                    <p class="item-frase" lang="en">The windows <input type="text" class="item-lacuna" size="13" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off"> (clean) every Monday.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="was arrested">
+                                    <p class="item-frase" lang="en">The thief <input type="text" class="item-lacuna" size="14" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> (arrest) last night.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="have been opened">
+                                    <p class="item-frase" lang="en">Three new hospitals <input type="text" class="item-lacuna" size="18" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off"> (open) so far this year.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="be finished">
+                                    <p class="item-frase" lang="en">The report must <input type="text" class="item-lacuna" size="13" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> (finish) by Friday.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="was directed">
+                                    <p class="item-frase" lang="en">The film <input type="text" class="item-lacuna" size="14" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off"> (direct) by a young woman in 2020.</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="My wallet was stolen.|My wallet has been stolen.">
+                                    <p class="item-frase" lang="en">Someone stole my wallet.</p>
+                                    <input type="text" class="item-campo" lang="en" placeholder="My wallet…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="A new school is being built.">
+                                    <p class="item-frase" lang="en">They are building a new school.</p>
+                                    <input type="text" class="item-campo" lang="en" placeholder="A new school…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="He is said to be a genius.">
+                                    <p class="item-frase" lang="en">People say that he is a genius.</p>
+                                    <input type="text" class="item-campo" lang="en" placeholder="He is said…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve um pequeno texto (3–4 frases) em inglês a explicar como é produzido um produto que conheças (café, chocolate, papel…). Usa a voz passiva.</p>
+                                <textarea class="ficha-aberta" lang="en" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="en">Coffee is grown in tropical countries. The beans are picked by hand and then they are dried in the sun. After that, they are roasted and packed. Finally, the coffee is sent to shops all over the world.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                    <!-- =============== UNIDADE 4 =============== -->
+                    <article class="unidade" id="conectores">
+                        <header class="unidade-cabecalho">
+                            <span class="unidade-numero">Unidade 4</span>
+                            <div class="unidade-niveis"><span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span></div>
+                            <h2>Conectores</h2>
+                        </header>
+
+                        <div class="objetivos">
+                            <h3>🎯 Nesta unidade vais aprender a…</h3>
+                            <ul class="lista-pontos">
+                            <li>Ligar ideias com conectores de adição, contraste, causa e consequência</li>
+                            <li>Distinguir although, despite e however</li>
+                            <li>Usar conectores formais na escrita</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="livro-titulo">📖 Explicação</h3>
+                        <p>Os conectores organizam o texto e mostram a relação lógica entre as ideias. Alguns ligam duas orações na mesma frase (<em>although, because, whereas</em>); outros ligam frases diferentes e aparecem no início, seguidos de vírgula (<em>However, Therefore, Moreover</em>).</p>
+                        <p>Atenção às preposições: <strong>despite</strong>, <strong>in spite of</strong> e <strong>because of</strong> são seguidas de um nome ou de -ing, nunca de uma oração completa.</p>
+
+                        <div class="regra">
+                            <h4>📋 Conectores por função</h4>
+                            <div class="tabela-wrapper">
+                                <table>
+                                    <thead><tr><th>Função</th><th>Conectores</th><th>Exemplo</th></tr></thead>
+                                    <tbody>
+                                    <tr><td>Adição</td><td>moreover, furthermore, in addition</td><td lang="en">Moreover, it is cheap.</td></tr>
+                                    <tr><td>Contraste</td><td>however, although, whereas, despite</td><td lang="en">Although it was late, we stayed.</td></tr>
+                                    <tr><td>Causa</td><td>because, since, as, because of, due to</td><td lang="en">Due to the rain, the match was cancelled.</td></tr>
+                                    <tr><td>Consequência</td><td>therefore, consequently, as a result</td><td lang="en">He was ill; therefore, he stayed at home.</td></tr>
+                                    <tr><td>Conclusão</td><td>in conclusion, to sum up, overall</td><td lang="en">To sum up, it was a success.</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="livro-titulo">💡 Exemplos</h3>
+                        <div class="grelha grelha-2">
+                            <div class="exemplo-livro">
+                                <h4>Contraste</h4>
+                                <p class="texto-suave">however, nevertheless, whereas, although</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="en">The plan was expensive; <strong>nevertheless</strong>, it was approved.</span></p>
+                                <p class="traducao">O plano era caro; no entanto, foi aprovado.</p>
+                            </div>
+                            <div class="exemplo-livro">
+                                <h4>Causa e consequência</h4>
+                                <p class="texto-suave">therefore, consequently, owing to, as a result</p>
+                                <p class="exemplo-frase"><span class="falavel" lang="en"><strong>Owing to</strong> the strike, all flights were cancelled.</span></p>
+                                <p class="traducao">Devido à greve, todos os voos foram cancelados.</p>
+                            </div>
+                        </div>
+
+                        <div class="atencao">
+                            <h3>⚠️ Atenção aos erros frequentes</h3>
+                            <ul>
+                            <li>
+                                <span class="errado" lang="en">✗ Despite it was raining, we went out.</span>
+                                <span class="certo" lang="en">✓ Despite the rain, we went out.</span>
+                                <span class="nota">Despite + nome; although + oração.</span>
+                            </li>
+                            <li>
+                                <span class="errado" lang="en">✗ However the price was high, we bought it.</span>
+                                <span class="certo" lang="en">✓ The price was high. However, we bought it.</span>
+                                <span class="nota">However liga frases e leva vírgula.</span>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <!-- Ficha de exercícios (corrigida por js/livro.js) -->
+                        <div class="ficha" data-ficha="ingles-conectores" data-premium="Ficha de exercícios da unidade 4">
+                            <div class="ficha-topo">
+                                <h3>✏️ Ficha de exercícios — Unidade 4</h3>
+                                <span class="ficha-nota" aria-live="polite"></span>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">A</span> Escolha múltipla</h4>
+                                <p class="ficha-instrucao">Escolhe a opção correta.</p>
+                                <ol>
+                                <li class="item" data-tipo="escolha" data-certa="Despite">
+                                    <p class="item-frase" lang="en">___ the traffic, we arrived on time.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-conectores-a0" value="Although"> <span lang="en">Although</span></label><label><input type="radio" name="ingles-conectores-a0" value="Despite"> <span lang="en">Despite</span></label><label><input type="radio" name="ingles-conectores-a0" value="However"> <span lang="en">However</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="however">
+                                    <p class="item-frase" lang="en">She is very talented; ___, she lacks experience.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-conectores-a1" value="however"> <span lang="en">however</span></label><label><input type="radio" name="ingles-conectores-a1" value="because"> <span lang="en">because</span></label><label><input type="radio" name="ingles-conectores-a1" value="so"> <span lang="en">so</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="because of">
+                                    <p class="item-frase" lang="en">The flight was cancelled ___ the storm.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-conectores-a2" value="because"> <span lang="en">because</span></label><label><input type="radio" name="ingles-conectores-a2" value="because of"> <span lang="en">because of</span></label><label><input type="radio" name="ingles-conectores-a2" value="although"> <span lang="en">although</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="whereas">
+                                    <p class="item-frase" lang="en">My brother loves football, ___ I prefer tennis.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-conectores-a3" value="whereas"> <span lang="en">whereas</span></label><label><input type="radio" name="ingles-conectores-a3" value="despite"> <span lang="en">despite</span></label><label><input type="radio" name="ingles-conectores-a3" value="therefore"> <span lang="en">therefore</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="escolha" data-certa="As a result">
+                                    <p class="item-frase" lang="en">He didn't study. ___, he failed the exam.</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="ingles-conectores-a4" value="As a result"> <span lang="en">As a result</span></label><label><input type="radio" name="ingles-conectores-a4" value="Although"> <span lang="en">Although</span></label><label><input type="radio" name="ingles-conectores-a4" value="In addition"> <span lang="en">In addition</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">B</span> Completa as frases</h4>
+                                <p class="ficha-instrucao">Escreve a forma correta da palavra entre parênteses (ou o conector pedido).</p>
+                                <ol>
+                                <li class="item" data-tipo="completar" data-aceitar="moreover|furthermore|in addition|besides|what&#x27;s more">
+                                    <p class="item-frase" lang="en">The hotel was expensive. <input type="text" class="item-lacuna" size="13" aria-label="Resposta 1" autocomplete="off" spellcheck="false" autocapitalize="off">, the service was terrible. (adição)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="although|even though|though">
+                                    <p class="item-frase" lang="en"><input type="text" class="item-lacuna" size="13" aria-label="Resposta 2" autocomplete="off" spellcheck="false" autocapitalize="off"> it was cold, we went swimming. (contraste)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="therefore|consequently|as a result|as a consequence">
+                                    <p class="item-frase" lang="en">The roads were icy. <input type="text" class="item-lacuna" size="18" aria-label="Resposta 3" autocomplete="off" spellcheck="false" autocapitalize="off">, there were many accidents. (consequência)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="because of|due to|owing to">
+                                    <p class="item-frase" lang="en">We stayed at home <input type="text" class="item-lacuna" size="12" aria-label="Resposta 4" autocomplete="off" spellcheck="false" autocapitalize="off"> the rain. (causa)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="completar" data-aceitar="in conclusion|to sum up|overall|all in all|in short">
+                                    <p class="item-frase" lang="en"><input type="text" class="item-lacuna" size="15" aria-label="Resposta 5" autocomplete="off" spellcheck="false" autocapitalize="off">, the project was a great success. (conclusão)</p>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">C</span> Reescreve as frases</h4>
+                                <p class="ficha-instrucao">Reescreve cada frase começando pelas palavras indicadas, sem mudar o sentido.</p>
+                                <ol>
+                                <li class="item" data-tipo="transformar" data-aceitar="Despite the rain, we went for a walk.|Despite it raining, we went for a walk.">
+                                    <p class="item-frase" lang="en">It was raining. We went for a walk.</p>
+                                    <input type="text" class="item-campo" lang="en" placeholder="Despite…" aria-label="Reescreve a frase 1" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Because he was ill, he stayed at home.|Because he was ill, he stayed home.">
+                                    <p class="item-frase" lang="en">He was ill, so he stayed at home.</p>
+                                    <input type="text" class="item-campo" lang="en" placeholder="Because…" aria-label="Reescreve a frase 2" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-tipo="transformar" data-aceitar="Although the plan was expensive, it was approved.">
+                                    <p class="item-frase" lang="en">The plan was expensive. It was approved.</p>
+                                    <input type="text" class="item-campo" lang="en" placeholder="Although…" aria-label="Reescreve a frase 3" autocomplete="off" spellcheck="false">
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                </ol>
+                            </div>
+
+                            <div class="ficha-grupo">
+                                <h4><span class="ficha-letra">D</span> Produção escrita</h4>
+                                <p class="ficha-instrucao">Escreve um parágrafo (4–5 frases) em inglês sobre as vantagens e desvantagens de estudar no estrangeiro. Usa pelo menos 4 conectores diferentes.</p>
+                                <textarea class="ficha-aberta" lang="en" rows="5" aria-label="A tua resposta" placeholder="Escreve aqui a tua resposta…"></textarea>
+                                <details class="resposta">
+                                    <summary>Ver uma proposta de resposta</summary>
+                                    <p lang="en">Studying abroad has many advantages. First of all, you can improve your language skills quickly. Moreover, you meet people from different cultures. However, it can be very expensive. Therefore, many students need a scholarship. In conclusion, I believe the benefits outweigh the costs.</p>
+                                </details>
+                                <p class="ficha-nota-aberta">Esta pergunta não tem correção automática: compara o teu texto com a proposta ou mostra-o ao teu professor.</p>
+                            </div>
+
+                            <div class="ficha-acoes">
+                                <button type="button" class="botao botao-primario" data-acao="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno" data-acao="solucoes">👁 Ver soluções</button>
+                                <button type="button" class="botao botao-contorno" data-acao="limpar">↺ Apagar respostas</button>
+                                <button type="button" class="botao botao-contorno" data-acao="imprimir">🖨 Imprimir</button>
+                            </div>
+                            <p class="ficha-resultado" aria-live="polite" hidden></p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="teste-nivel.html" class="botao botao-primario botao-pequeno">Fazer o teste de inglês</a>
+                </div>
+                <div>
+                    <h4><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</h4>
+                    <ul>
+                        <li><a href="gramatica.html">Gramática</a></li>
+                        <li><a href="vocabulario.html">Vocabulário</a></li>
+                        <li><a href="compreensao.html">Compreensão</a></li>
+                        <li><a href="escrita-conversacao.html">Escrita e conversação</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="teste-nivel.html">Teste de nível</a></li>
+                        <li><a href="exercicios.html">Percurso de exercícios</a></li>
+                        <li><a href="exames.html">Preparação para exames</a></li>
+                        <li><a href="../index.html#linguas">Mudar de língua</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="../planos.html">Planos e preços</a></li>
+                        <li><a href="../conta.html">A minha conta</a></li>
+                        <li><a href="../progresso.html">O meu progresso</a></li>
+                        <li><a href="../sobre.html">Sobre o projeto</a></li>
+                        <li><a href="../sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="../sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

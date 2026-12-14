@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="O Plus Loin é um trabalho final de Diogo Miranda (Escola Cidadela): objetivo, tecnologias, créditos e privacidade.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Sobre o projeto | Plus Loin">
+    <meta property="og:description" content="O Plus Loin é um trabalho final de Diogo Miranda (Escola Cidadela): objetivo, tecnologias, créditos e privacidade.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Sobre o projeto | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="js/plano.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html#linguas">Línguas</a>
+                <a href="index.html#niveis">Níveis</a>
+                <a href="index.html#como-funciona">Como funciona</a>
+                <a href="index.html#faq">Perguntas</a>
+                <a href="progresso.html">O meu progresso</a>
+                <a href="sobre.html" class="ativo" aria-current="page">Sobre o projeto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="index.html">Início</a> <span>/</span> Sobre o projeto</nav>
+                <h1>Sobre o projeto</h1>
+                <p>Quem fez o Plus Loin, como foi feito, os recursos utilizados e o que acontece aos teus dados.</p>
+            </div>
+        </section>
+
+        <!-- ========== O PROJETO ========== -->
+        <section class="secao">
+            <div class="container duas-colunas alinhar-topo">
+                <div>
+                    <span class="sobretitulo">O projeto</span>
+                    <h2>Ir <em>plus loin</em> — mais longe</h2>
+                    <p class="texto-suave">«Plus loin» significa «mais longe» em francês. O nome resume o objetivo do projeto: ajudar quem já domina o básico de uma língua a chegar à verdadeira fluência.</p>
+                    <p class="texto-suave">Aplicações como o Duolingo focam-se sobretudo nos níveis A1 e A2. O Plus Loin foi pensado para continuar a partir daí e levar os utilizadores do nível B1 até ao C1/C2, de acordo com o Quadro Europeu Comum de Referência para as Línguas.</p>
+
+                    <h3>A quem se destina</h3>
+                    <ul class="lista-pontos">
+                        <li>Pessoas que já têm o nível A2 e querem continuar a progredir</li>
+                        <li>Estudantes que se preparam para exames de língua (Cambridge, DELF, DELE, Goethe, CELI…)</li>
+                        <li>Pessoas que precisam de uma língua para trabalhar ou estudar no estrangeiro</li>
+                    </ul>
+                </div>
+
+                <!-- Autor -->
+                <article class="cartao autor">
+                    <div class="avatar">DM</div>
+                    <h3>Diogo Miranda</h3>
+                    <p class="membro-funcao">Autor do projeto</p>
+                    <dl class="autor-dados">
+                        <div><dt>Escola</dt><dd>Cidadela</dd></div>
+                        <div><dt>Tipo de trabalho</dt><dd>Trabalho final</dd></div>
+                        <div><dt>Ano</dt><dd>2026</dd></div>
+                    </dl>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== COMO FOI FEITO ========== -->
+        <section class="secao secao-alt" id="como-foi-feito">
+            <div class="container">
+                <span class="sobretitulo">Como foi feito</span>
+                <h2>Tecnologias e organização</h2>
+                <p class="subtitulo-secao">O site foi feito com as tecnologias base da web, sem bibliotecas externas. As contas e os pagamentos usam um servidor PHP e uma base de dados MySQL (XAMPP).</p>
+
+                <div class="grelha grelha-3">
+                    <article class="cartao">
+                        <div class="cartao-icone">🧱</div>
+                        <h3>HTML5</h3>
+                        <p class="texto-suave">42 páginas com estrutura semântica (<code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code>, <code>footer</code>), organizadas numa pasta por língua.</p>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao-icone">🎨</div>
+                        <h3>CSS3</h3>
+                        <p class="texto-suave">Uma única folha de estilos, dividida em secções comentadas, com variáveis de cor, grelhas responsivas, modo escuro e estilos de impressão.</p>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao-icone">⚙️</div>
+                        <h3>JavaScript</h3>
+                        <p class="texto-suave">Ficheiros separados por função: exercícios, teste de nível, simulador de exame, fichas de gramática, cartões, glossário e pronúncia.</p>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao-icone">🐘</div>
+                        <h3>PHP</h3>
+                        <p class="texto-suave">Uma API (<code>api/index.php</code>) para criar conta, iniciar sessão, pagar e gerir o plano, com palavras-passe protegidas e consultas preparadas.</p>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao-icone">🗄️</div>
+                        <h3>MySQL</h3>
+                        <p class="texto-suave">Base de dados relacional com 11 tabelas ligadas por chaves estrangeiras, 9 vistas, 4 procedimentos, 1 função e 9 triggers, gerida no phpMyAdmin do XAMPP.</p>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao-icone">🛡️</div>
+                        <h3>Segurança e RGPD</h3>
+                        <p class="texto-suave">Palavras-passe com <em>hash</em> numa tabela à parte, exportar e apagar os próprios dados, e um painel de administração só com o necessário.</p>
+                    </article>
+                </div>
+
+                <h3 class="titulo-lista">O que o site oferece</h3>
+                <div class="tabela-wrapper">
+                    <table>
+                        <thead><tr><th>Secção</th><th>O que tem</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>Teste de nível</strong></td><td>20 perguntas de 6 tipos, diferentes em cada tentativa, com o nível recomendado no fim</td></tr>
+                            <tr><td><strong>Exercícios</strong></td><td>4 269 exercícios em rondas de 40, teste final por nível, pontos, pistas e caderno de erros</td></tr>
+                            <tr><td><strong>Gramática</strong></td><td>20 unidades em formato de livro, com explicação, quadros e fichas corrigidas automaticamente</td></tr>
+                            <tr><td><strong>Vocabulário</strong></td><td>800 palavras e expressões, cartões de memorização e glossário com pesquisa</td></tr>
+                            <tr><td><strong>Compreensão</strong></td><td>Textos autênticos com exercícios e ligações para podcasts e vídeos</td></tr>
+                            <tr><td><strong>Escrita e oral</strong></td><td>Propostas de redação, rascunhos guardados, autoavaliação e diálogos com pronúncia</td></tr>
+                            <tr><td><strong>Exames</strong></td><td>Simulador em 4 partes com cronómetro e informação sobre os exames oficiais</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CRÉDITOS E FONTES ========== -->
+        <section class="secao" id="creditos">
+            <div class="container">
+                <span class="sobretitulo">Créditos e fontes</span>
+                <h2>Recursos utilizados</h2>
+                <p class="subtitulo-secao">Os textos, exercícios e explicações foram escritos para este projeto. Estes são os recursos externos usados ou recomendados no site.</p>
+
+                <div class="grelha grelha-2">
+                    <div class="cartao">
+                        <h3>Design e técnica</h3>
+                        <ul class="lista-pontos">
+                            <li>Tipos de letra <strong>Fraunces</strong> e <strong>Inter</strong> — <a href="https://fonts.google.com" target="_blank" rel="noopener" class="link-externo">Google Fonts</a></li>
+                            <li>Pronúncia — síntese de voz do próprio navegador (Web Speech API)</li>
+                            <li>Bandeiras e ícone do site — desenhados em SVG para este projeto</li>
+                            <li>Ícones — emojis do sistema</li>
+                        </ul>
+                    </div>
+                    <div class="cartao">
+                        <h3>Referências</h3>
+                        <ul class="lista-pontos">
+                            <li>Níveis de língua — <a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener" class="link-externo">Quadro Europeu Comum de Referência (Conselho da Europa)</a></li>
+                            <li>Exames — sites oficiais de <a href="https://www.cambridgeenglish.org" target="_blank" rel="noopener">Cambridge</a>, <a href="https://www.france-education-international.fr" target="_blank" rel="noopener">France Éducation international</a>, <a href="https://examenes.cervantes.es" target="_blank" rel="noopener">Instituto Cervantes</a>, <a href="https://www.goethe.de" target="_blank" rel="noopener">Goethe-Institut</a> e <a href="https://www.cvcl.it" target="_blank" rel="noopener">CVCL Perugia</a></li>
+                            <li>Recursos recomendados — BBC Learning English, British Council, TED, RFI, TV5Monde, Radio France, Radio Ambulante, Instituto Cervantes, RTVE, Deutsche Welle, ARD, Rai e Podcast Italiano (ligações na página Compreensão de cada língua)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PRIVACIDADE ========== -->
+        <section class="secao secao-alt" id="privacidade">
+            <div class="container duas-colunas alinhar-topo">
+                <div>
+                    <span class="sobretitulo">Privacidade</span>
+                    <h2>Os teus dados ficam contigo</h2>
+                    <p class="texto-suave">O Plus Loin não usa cookies de publicidade nem partilha dados com ninguém. O teu progresso fica guardado apenas no teu navegador (através do <em>localStorage</em>):</p>
+                    <ul class="lista-pontos">
+                        <li>nível do teste, pontos, rondas e caderno de erros</li>
+                        <li>respostas das fichas de gramática e rascunhos de redação</li>
+                        <li>tentativas do simulador de exame</li>
+                        <li>preferência de modo claro ou escuro</li>
+                    </ul>
+                    <p class="texto-suave">Se usares outro computador ou outro navegador, começas do zero.</p>
+
+                    <h3>Se criares uma conta</h3>
+                    <p class="texto-suave">Com o site aberto através do XAMPP, podes criar uma conta. Nesse caso guardamos na base de dados (MySQL), de acordo com o RGPD, só o necessário para o serviço funcionar:</p>
+                    <ul class="lista-pontos">
+                        <li>nome, email e data de registo e do último início de sessão</li>
+                        <li>a palavra-passe protegida com <em>hash</em> (ninguém a consegue ler, nem o administrador)</li>
+                        <li>o plano, os pagamentos (simulados) e as faturas, com o NIF só se o escreveres</li>
+                        <li>o teu progresso nos estudos, para continuares noutro computador</li>
+                        <li>os inícios de sessão (data, navegador e IP), por segurança, apagados ao fim de 90 dias</li>
+                        <li>um histórico da atividade da conta (criação, pagamentos, mudanças de plano)</li>
+                    </ul>
+                    <p class="texto-suave">Usamos só um cookie técnico para manter a sessão iniciada. Ao terminares sessão, o progresso é apagado do navegador (fica guardado na conta), por isso podes usar computadores partilhados. Em <a href="conta.html">A minha conta</a> podes ver a tua atividade, descarregar todos os teus dados ou apagar a conta de vez.</p>
+                </div>
+                <div class="cartao apagar-dados">
+                    <div class="cartao-icone">🗑️</div>
+                    <h3>Apagar os meus dados</h3>
+                    <p class="texto-suave">Apaga todo o progresso guardado neste navegador, em todas as línguas. Esta ação não pode ser desfeita.</p>
+                    <p class="dados-guardados" id="dados-guardados"></p>
+                    <button type="button" class="botao botao-contorno" id="apagar-dados">Apagar todos os dados</button>
+                    <p class="dados-mensagem" id="dados-mensagem" role="status" hidden></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="index.html#linguas" class="botao botao-primario botao-pequeno">Escolher uma língua</a>
+                </div>
+                <div>
+                    <h4>Línguas</h4>
+                    <ul>
+                        <li><a href="ingles/index.html"><img src="img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a></li>
+                        <li><a href="frances/index.html"><img src="img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a></li>
+                        <li><a href="espanhol/index.html"><img src="img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a></li>
+                        <li><a href="alemao/index.html"><img src="img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a></li>
+                        <li><a href="italiano/index.html"><img src="img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="index.html#niveis">Os níveis do QECR</a></li>
+                        <li><a href="index.html#como-funciona">Como funciona</a></li>
+                        <li><a href="index.html#faq">Perguntas frequentes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="planos.html">Planos e preços</a></li>
+                        <li><a href="conta.html">A minha conta</a></li>
+                        <li><a href="progresso.html">O meu progresso</a></li>
+                        <li><a href="sobre.html">Sobre o projeto</a></li>
+                        <li><a href="sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

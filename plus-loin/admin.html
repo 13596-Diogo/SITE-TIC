@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Painel de administração do Plus Loin.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Base de dados | Plus Loin">
+    <meta property="og:description" content="Painel de administração do Plus Loin.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Base de dados | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="js/plano.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <meta name="robots" content="noindex, nofollow">
+    <!-- Painel de administração -->
+    <script src="js/admin.js" defer></script>
+</head>
+<body>
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html#linguas">Línguas</a>
+                <a href="index.html#niveis">Níveis</a>
+                <a href="index.html#como-funciona">Como funciona</a>
+                <a href="index.html#faq">Perguntas</a>
+                <a href="progresso.html">O meu progresso</a>
+                <a href="sobre.html">Sobre o projeto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="index.html">Início</a> <span>/</span> Base de dados</nav>
+                <h1>Base de dados</h1>
+                <p>Utilizadores, planos e pagamentos guardados na base de dados MySQL.</p>
+            </div>
+        </section>
+
+        <section class="secao secao-conta">
+            <div class="container">
+                <div class="cartao aviso-servidor" id="sem-servidor" hidden>
+                    <span class="checkout-sucesso-icone" aria-hidden="true">🔌</span>
+                    <h2>A base de dados não está ligada</h2>
+                    <p class="aviso-motivo" id="sem-servidor-motivo">As contas são guardadas numa base de dados MySQL, por isso é preciso abrir o site através do XAMPP:</p>
+                    <ol class="lista-passos">
+                        <li>Copia a pasta <code>plus-loin</code> para <code>C:\xampp\htdocs</code>.</li>
+                        <li>Abre o <strong>XAMPP Control Panel</strong> e carrega em <strong>Start</strong> no <strong>Apache</strong> e no <strong>MySQL</strong>.</li>
+                        <li>Na primeira vez, abre <a href="http://localhost/plus-loin/instalar.php">localhost/plus-loin/instalar.php</a> e cria a base de dados.</li>
+                        <li>Depois abre o site em <a href="http://localhost/plus-loin/">localhost/plus-loin</a>.</li>
+                    </ol>
+                    <p class="texto-suave pequeno">Sem o XAMPP, o resto do site funciona na mesma, mas o plano fica guardado só neste navegador.</p>
+                </div>
+
+                <div class="cartao aviso-servidor" id="admin-negado" hidden>
+                    <span class="checkout-sucesso-icone" aria-hidden="true">🔒</span>
+                    <h2>Só para administradores</h2>
+                    <p id="admin-negado-texto">Inicia sessão com uma conta de administrador.</p>
+                    <p class="texto-suave pequeno">Para tornar uma conta administradora: abre <a href="instalar.php">instalar.php</a> (passo 3) ou, no phpMyAdmin, muda a coluna <code>papel</code> para <code>admin</code>.</p>
+                    <a href="entrar.html?voltar=admin.html" class="botao botao-primario">Entrar</a>
+                </div>
+
+                <div id="painel" class="painel" hidden>
+                    <!-- Barra do painel -->
+                    <div class="painel-barra">
+                        <nav class="painel-separadores" role="tablist" aria-label="Secções da base de dados">
+                            <button type="button" role="tab" class="painel-sep ativo" data-painel="resumo" aria-selected="true">📊 Resumo</button>
+                            <button type="button" role="tab" class="painel-sep" data-painel="utilizadores" aria-selected="false">👥 Utilizadores <span class="painel-contador" id="cnt-u"></span></button>
+                            <button type="button" role="tab" class="painel-sep" data-painel="pagamentos" aria-selected="false">💳 Pagamentos <span class="painel-contador" id="cnt-p"></span></button>
+                            <button type="button" role="tab" class="painel-sep" data-painel="progresso" aria-selected="false">📈 Progresso</button>
+                            <button type="button" role="tab" class="painel-sep" data-painel="atividade" aria-selected="false">📜 Atividade</button>
+                            <button type="button" role="tab" class="painel-sep" data-painel="estrutura" aria-selected="false">🗂️ Estrutura</button>
+                        </nav>
+                        <div class="painel-acoes">
+                            <button type="button" class="botao botao-contorno botao-pequeno" id="adm-emails" aria-pressed="false">👁 Mostrar emails</button>
+                            <button type="button" class="botao botao-contorno botao-pequeno" id="adm-atualizar">↻ Atualizar</button>
+                        </div>
+                    </div>
+                    <p class="painel-rgpd">🛡️ <strong>RGPD:</strong> só aparecem os dados necessários para gerir o serviço. As palavras-passe estão numa tabela à parte (<code>credenciais</code>), protegidas com <em>hash</em>, e nunca são mostradas. Não há dados bancários. Os emails ficam ocultos até carregares em «Mostrar emails».</p>
+
+                    <!-- ===== RESUMO ===== -->
+                    <section class="painel-aba" id="painel-resumo" role="tabpanel">
+                        <div class="kpis">
+                            <div class="kpi"><span class="kpi-rotulo">Utilizadores</span><strong id="kpi-u">0</strong><small id="kpi-u-sub"></small></div>
+                            <div class="kpi"><span class="kpi-rotulo">Premium ativos</span><strong id="kpi-p">0</strong><small id="kpi-p-sub"></small></div>
+                            <div class="kpi"><span class="kpi-rotulo">Receita total</span><strong id="kpi-r">0 €</strong><small id="kpi-r-sub"></small></div>
+                            <div class="kpi"><span class="kpi-rotulo">Receita mensal recorrente</span><strong id="kpi-m">0 €</strong><small>subscrições com renovação ligada</small></div>
+                        </div>
+                        <ul class="mini-numeros">
+                            <li>💸 <strong id="mini-reembolsos">0</strong> reembolsos</li>
+                            <li>🧾 <strong id="mini-faturas">0</strong> faturas emitidas</li>
+                            <li>📈 <strong id="mini-xp">0</strong> XP de todos os alunos</li>
+                            <li>⚠️ <strong id="mini-falhas">0</strong> palavras-passe erradas nas últimas 24 h</li>
+                        </ul>
+
+                        <div class="painel-grelha">
+                            <div class="painel-cartao painel-largo">
+                                <h3>Receita por mês</h3>
+                                <div class="admin-grafico" id="adm-grafico" role="img" aria-label="Gráfico de barras da receita por mês"></div>
+                                <p class="legenda"><span class="legenda-cor cor-nova"></span> Novas subscrições <span class="legenda-cor cor-renov"></span> Renovações</p>
+                            </div>
+                            <div class="painel-cartao">
+                                <h3>Planos ativos</h3>
+                                <div class="barras-h" id="adm-planos"></div>
+                            </div>
+                            <div class="painel-cartao">
+                                <h3>Formas de pagamento</h3>
+                                <div class="barras-h" id="adm-metodos"></div>
+                            </div>
+                            <div class="painel-cartao painel-largo">
+                                <h3>Últimos pagamentos</h3>
+                                <ul class="ultimos" id="adm-ultimos"></ul>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- ===== UTILIZADORES ===== -->
+                    <section class="painel-aba" id="painel-utilizadores" role="tabpanel" hidden>
+                        <div class="painel-filtros">
+                            <input type="search" id="u-procurar" placeholder="🔎 Procurar por nome…" aria-label="Procurar utilizadores">
+                            <select id="u-filtro" aria-label="Filtrar por plano">
+                                <option value="">Todos</option>
+                                <option value="premium">Só Premium</option>
+                                <option value="gratuito">Só Gratuito</option>
+                                <option value="admin">Só administradores</option>
+                            </select>
+                            <span class="painel-total" id="u-total"></span>
+                            <button type="button" class="botao botao-contorno botao-pequeno" id="u-csv">⬇ Exportar CSV</button>
+                        </div>
+                        <div class="tabela-wrapper">
+                            <table class="admin-tabela tabela-ordenavel">
+                                <thead><tr>
+                                    <th data-ordem="id">Nº</th><th data-ordem="nome">Nome</th><th>Email</th><th data-ordem="plano">Plano</th>
+                                    <th data-ordem="planoAte">Válido até</th><th data-ordem="criadoEm">Registo</th><th data-ordem="ultimoLogin">Último login</th><th data-ordem="xp" class="num">XP</th><th data-ordem="totalPago" class="num">Total pago</th>
+                                </tr></thead>
+                                <tbody id="u-linhas"></tbody>
+                            </table>
+                        </div>
+                        <p class="texto-suave pequeno">Clica num utilizador para veres a ficha completa. Clica no título de uma coluna para ordenar.</p>
+                    </section>
+
+                    <!-- ===== PAGAMENTOS ===== -->
+                    <section class="painel-aba" id="painel-pagamentos" role="tabpanel" hidden>
+                        <div class="painel-filtros">
+                            <input type="search" id="p-procurar" placeholder="🔎 Referência ou cliente…" aria-label="Procurar pagamentos">
+                            <select id="p-metodo" aria-label="Filtrar por forma de pagamento"><option value="">Todas as formas</option></select>
+                            <select id="p-tipo" aria-label="Filtrar por tipo">
+                                <option value="">Novas e renovações</option>
+                                <option value="nova">Só novas subscrições</option>
+                                <option value="renovacao">Só renovações</option>
+                            </select>
+                            <select id="p-estado" aria-label="Filtrar por estado">
+                                <option value="">Pagos e reembolsados</option>
+                                <option value="pago">Só pagos</option>
+                                <option value="reembolsado">Só reembolsados</option>
+                            </select>
+                            <span class="painel-total" id="p-total"></span>
+                            <button type="button" class="botao botao-contorno botao-pequeno" id="p-csv">⬇ Exportar CSV</button>
+                        </div>
+                        <div class="tabela-wrapper">
+                            <table class="admin-tabela">
+                                <thead><tr><th>Data</th><th>Referência</th><th>Fatura</th><th>Cliente</th><th>Plano</th><th>Tipo</th><th>Método</th><th class="num">Valor</th><th>Estado</th><th><span class="sr-only">Ações</span></th></tr></thead>
+                                <tbody id="p-linhas"></tbody>
+                            </table>
+                        </div>
+                        <p class="codigo-mensagem" id="p-msg" aria-live="polite"></p>
+                        <p class="texto-suave pequeno">O reembolso é feito pelo procedimento <code>reembolsar_pagamento</code>: muda o estado do pagamento, anula a fatura e termina o plano.</p>
+                    </section>
+
+                    <!-- ===== PROGRESSO ===== -->
+                    <section class="painel-aba" id="painel-progresso" role="tabpanel" hidden>
+                        <p class="texto-suave">O progresso de cada aluno é guardado na base de dados sempre que estuda com a sessão iniciada (tabela <code>progresso</code>).</p>
+                        <div class="painel-grelha">
+                            <div class="painel-cartao">
+                                <h3>XP por língua</h3>
+                                <div class="barras-h" id="pr-linguas"></div>
+                            </div>
+                            <div class="painel-cartao">
+                                <h3>🏆 Melhores alunos</h3>
+                                <ol class="ranking" id="pr-ranking"></ol>
+                            </div>
+                        </div>
+                        <div class="tabela-wrapper">
+                            <table class="admin-tabela">
+                                <thead><tr><th>Aluno</th><th>Língua</th><th>Nível atual</th><th>Níveis concluídos</th><th class="num">XP</th><th class="num">Respostas</th><th class="num">Acerto</th><th class="num">Dias seguidos</th><th>Atualizado</th></tr></thead>
+                                <tbody id="pr-linhas"></tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <!-- ===== ATIVIDADE ===== -->
+                    <section class="painel-aba" id="painel-atividade" role="tabpanel" hidden>
+                        <p class="texto-suave">Este histórico é preenchido <strong>sozinho pela base de dados</strong>: cada vez que uma tabela muda, um <em>trigger</em> escreve aqui o que aconteceu (tabela <code>registo_atividade</code>).</p>
+                        <div class="painel-filtros">
+                            <input type="search" id="a-procurar" placeholder="🔎 Procurar…" aria-label="Procurar na atividade">
+                            <select id="a-tipo" aria-label="Filtrar por tipo"><option value="">Todos os tipos</option></select>
+                            <span class="painel-total" id="a-total"></span>
+                            <button type="button" class="botao botao-contorno botao-pequeno" id="a-csv">⬇ Exportar CSV</button>
+                        </div>
+                        <ul class="lista-atividade lista-atividade-admin" id="a-linhas"></ul>
+                    </section>
+
+                    <!-- ===== ESTRUTURA ===== -->
+                    <section class="painel-aba" id="painel-estrutura" role="tabpanel" hidden>
+                        <p class="texto-suave">A base de dados <code id="e-nome">plusloin</code> está no servidor MySQL do XAMPP (<strong id="e-versao">—</strong>). O código que a cria está em <code>sql/plusloin.sql</code>. Para a veres por dentro, abre o <a href="/phpmyadmin/" target="_blank" rel="noopener">phpMyAdmin</a>.</p>
+                        <div class="painel-cartao diagrama-caixa">
+                            <h3>Diagrama da base de dados (modelo entidade-relação)</h3>
+                            <p class="texto-suave pequeno">Cada caixa é uma tabela e cada linha é uma chave estrangeira. Clica numa tabela para veres as colunas mais abaixo.</p>
+                            <div class="diagrama" id="e-diagrama"></div>
+                        </div>
+                        <div class="painel-grelha">
+                            <div class="painel-cartao">
+                                <h3>⚙️ Procedimentos e funções</h3>
+                                <ul class="vistas" id="e-rotinas"></ul>
+                            </div>
+                            <div class="painel-cartao">
+                                <h3>⚡ Triggers</h3>
+                                <ul class="vistas" id="e-triggers"></ul>
+                            </div>
+                        </div>
+                        <h3 class="def-subtitulo">Tabelas e colunas</h3>
+                        <div class="esquema-legenda"><span>🔑 chave primária</span><span>🔗 ligação a outra tabela</span><span>* obrigatório</span></div>
+                        <div class="esquema" id="e-tabelas"></div>
+                        <div class="painel-cartao">
+                            <h3>Vistas (consultas prontas a ler)</h3>
+                            <p class="texto-suave">As vistas aparecem na base de dados ao lado das tabelas e mostram a informação já organizada, com datas na hora de Portugal e valores em euros.</p>
+                            <ul class="vistas" id="e-vistas"></ul>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Ficha de um utilizador -->
+                <dialog class="ficha-utilizador" id="ficha" aria-labelledby="ficha-nome">
+                    <div class="ficha-cabeca">
+                        <span class="avatar avatar-pequeno" id="ficha-avatar"></span>
+                        <div><h2 id="ficha-nome"></h2><p class="texto-suave" id="ficha-email"></p></div>
+                        <button type="button" class="ficha-fechar" id="ficha-fechar" aria-label="Fechar">✕</button>
+                    </div>
+                    <div class="ficha-corpo" id="ficha-corpo"></div>
+                </dialog>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="index.html#linguas" class="botao botao-primario botao-pequeno">Escolher uma língua</a>
+                </div>
+                <div>
+                    <h4>Línguas</h4>
+                    <ul>
+                        <li><a href="ingles/index.html"><img src="img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a></li>
+                        <li><a href="frances/index.html"><img src="img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a></li>
+                        <li><a href="espanhol/index.html"><img src="img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a></li>
+                        <li><a href="alemao/index.html"><img src="img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a></li>
+                        <li><a href="italiano/index.html"><img src="img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="index.html#niveis">Os níveis do QECR</a></li>
+                        <li><a href="index.html#como-funciona">Como funciona</a></li>
+                        <li><a href="index.html#faq">Perguntas frequentes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="planos.html">Planos e preços</a></li>
+                        <li><a href="conta.html">A minha conta</a></li>
+                        <li><a href="progresso.html">O meu progresso</a></li>
+                        <li><a href="sobre.html">Sobre o projeto</a></li>
+                        <li><a href="sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="O teu progresso em todas as línguas, as conquistas desbloqueadas e os certificados de nível.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="O meu progresso | Plus Loin">
+    <meta property="og:description" content="O teu progresso em todas as línguas, as conquistas desbloqueadas e os certificados de nível.">
+    <meta property="og:locale" content="pt_PT">
+    <title>O meu progresso | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="js/plano.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <!-- Conquistas e certificados -->
+    <script src="js/progresso.js" defer></script>
+</head>
+<body>
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html#linguas">Línguas</a>
+                <a href="index.html#niveis">Níveis</a>
+                <a href="index.html#como-funciona">Como funciona</a>
+                <a href="index.html#faq">Perguntas</a>
+                <a href="progresso.html" class="ativo" aria-current="page">O meu progresso</a>
+                <a href="sobre.html">Sobre o projeto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="index.html">Início</a> <span>/</span> O meu progresso</nav>
+                <h1>O meu progresso</h1>
+                <p>O teu progresso em todas as línguas, as medalhas que já ganhaste e os certificados dos níveis que concluíste.</p>
+            </div>
+        </section>
+
+        <!-- ========== O MEU PROGRESSO (js/progresso.js) ========== -->
+        <section class="secao" id="meu-progresso">
+            <div class="container">
+                <p class="tn-anterior" id="sem-progresso" hidden>Ainda não tens progresso guardado neste navegador. <a href="index.html#linguas">Escolhe uma língua</a> e faz o teste de nível para começares!</p>
+
+                <!-- Resumo -->
+                <div class="stats">
+                    <div class="stat"><span class="stat-icone" aria-hidden="true">⭐</span><div><strong id="total-xp">0</strong><span>XP no total</span></div></div>
+                    <div class="stat"><span class="stat-icone" aria-hidden="true">🏅</span><div><strong id="total-niveis">0</strong><span>níveis concluídos</span></div></div>
+                    <div class="stat"><span class="stat-icone" aria-hidden="true">✏️</span><div><strong id="total-exercicios">0</strong><span>exercícios respondidos</span></div></div>
+                    <div class="stat"><span class="stat-icone" aria-hidden="true">🎯</span><div><strong id="total-precisao">—</strong><span>de respostas certas</span></div></div>
+                </div>
+
+                <!-- Por língua -->
+                <h2 class="titulo-lista">As tuas línguas</h2>
+                <div class="grelha grelha-5 linguas-progresso">
+                    <article class="cartao lingua-progresso" data-lingua-cartao="ingles" data-nome="Inglês" data-bandeira="gb">
+                        <div class="lingua-progresso-topo">
+                            <img src="img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14">
+                            <h3>Inglês</h3>
+                            <a href="ingles/index.html" class="cartao-link">Abrir</a>
+                        </div>
+                        <div class="lingua-progresso-niveis" data-campo="niveis"></div>
+                        <dl class="lingua-progresso-dados">
+                            <div><dt>Nível atual</dt><dd data-campo="nivel">—</dd></div>
+                            <div><dt>XP</dt><dd data-campo="xp">0</dd></div>
+                            <div><dt>Fichas de gramática</dt><dd data-campo="fichas">0/4</dd></div>
+                            <div><dt>Último exame</dt><dd data-campo="exame">—</dd></div>
+                        </dl>
+                    </article>
+                    <article class="cartao lingua-progresso" data-lingua-cartao="frances" data-nome="Francês" data-bandeira="fr">
+                        <div class="lingua-progresso-topo">
+                            <img src="img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14">
+                            <h3>Francês</h3>
+                            <a href="frances/index.html" class="cartao-link">Abrir</a>
+                        </div>
+                        <div class="lingua-progresso-niveis" data-campo="niveis"></div>
+                        <dl class="lingua-progresso-dados">
+                            <div><dt>Nível atual</dt><dd data-campo="nivel">—</dd></div>
+                            <div><dt>XP</dt><dd data-campo="xp">0</dd></div>
+                            <div><dt>Fichas de gramática</dt><dd data-campo="fichas">0/4</dd></div>
+                            <div><dt>Último exame</dt><dd data-campo="exame">—</dd></div>
+                        </dl>
+                    </article>
+                    <article class="cartao lingua-progresso" data-lingua-cartao="espanhol" data-nome="Espanhol" data-bandeira="es">
+                        <div class="lingua-progresso-topo">
+                            <img src="img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14">
+                            <h3>Espanhol</h3>
+                            <a href="espanhol/index.html" class="cartao-link">Abrir</a>
+                        </div>
+                        <div class="lingua-progresso-niveis" data-campo="niveis"></div>
+                        <dl class="lingua-progresso-dados">
+                            <div><dt>Nível atual</dt><dd data-campo="nivel">—</dd></div>
+                            <div><dt>XP</dt><dd data-campo="xp">0</dd></div>
+                            <div><dt>Fichas de gramática</dt><dd data-campo="fichas">0/4</dd></div>
+                            <div><dt>Último exame</dt><dd data-campo="exame">—</dd></div>
+                        </dl>
+                    </article>
+                    <article class="cartao lingua-progresso" data-lingua-cartao="alemao" data-nome="Alemão" data-bandeira="de">
+                        <div class="lingua-progresso-topo">
+                            <img src="img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14">
+                            <h3>Alemão</h3>
+                            <a href="alemao/index.html" class="cartao-link">Abrir</a>
+                        </div>
+                        <div class="lingua-progresso-niveis" data-campo="niveis"></div>
+                        <dl class="lingua-progresso-dados">
+                            <div><dt>Nível atual</dt><dd data-campo="nivel">—</dd></div>
+                            <div><dt>XP</dt><dd data-campo="xp">0</dd></div>
+                            <div><dt>Fichas de gramática</dt><dd data-campo="fichas">0/4</dd></div>
+                            <div><dt>Último exame</dt><dd data-campo="exame">—</dd></div>
+                        </dl>
+                    </article>
+                    <article class="cartao lingua-progresso" data-lingua-cartao="italiano" data-nome="Italiano" data-bandeira="it">
+                        <div class="lingua-progresso-topo">
+                            <img src="img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14">
+                            <h3>Italiano</h3>
+                            <a href="italiano/index.html" class="cartao-link">Abrir</a>
+                        </div>
+                        <div class="lingua-progresso-niveis" data-campo="niveis"></div>
+                        <dl class="lingua-progresso-dados">
+                            <div><dt>Nível atual</dt><dd data-campo="nivel">—</dd></div>
+                            <div><dt>XP</dt><dd data-campo="xp">0</dd></div>
+                            <div><dt>Fichas de gramática</dt><dd data-campo="fichas">0/4</dd></div>
+                            <div><dt>Último exame</dt><dd data-campo="exame">—</dd></div>
+                        </dl>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONQUISTAS ========== -->
+        <section class="secao secao-alt" id="conquistas-secao">
+            <div class="container">
+                <div class="percurso-intro">
+                    <div>
+                        <span class="sobretitulo">Conquistas</span>
+                        <h2>As tuas medalhas</h2>
+                        <p class="texto-suave">Desbloqueia medalhas ao praticar em qualquer língua. A barra mostra quanto te falta para cada uma.</p>
+                    </div>
+                    <strong class="conquistas-contador" id="conquistas-contador"></strong>
+                </div>
+                <div class="conquistas" id="conquistas"></div>
+            </div>
+        </section>
+
+        <!-- ========== CERTIFICADOS ========== -->
+        <section class="secao" id="certificados">
+            <div class="container">
+                <span class="sobretitulo">Certificados</span>
+                <h2>Imprime o teu certificado</h2>
+                <p class="subtitulo-secao">Cada vez que passas no teste final de um nível na zona de exercícios, ganhas um certificado. Escreve o teu nome e escolhe o certificado.</p>
+
+                <!-- Os certificados são do plano Premium (js/plano.js bloqueia esta zona no plano gratuito) -->
+                <div class="cert-bloco" data-premium="Certificados de nível">
+                <div class="campo cert-campo">
+                    <label for="cert-nome">O teu nome (aparece no certificado)</label>
+                    <input type="text" id="cert-nome" autocomplete="name" placeholder="Nome e apelido">
+                    <p class="aviso-sem-voz" id="cert-aviso" hidden>Escreve primeiro o teu nome.</p>
+                </div>
+
+                <div class="certificados-lista" id="certificados-lista"></div>
+                <p class="texto-suave" id="sem-certificados">Ainda não tens certificados. Passa no teste final de um nível na <strong>zona de exercícios</strong> de qualquer língua.</p>
+                </div>
+
+                <!-- O certificado (preenchido pelo JavaScript) -->
+                <div class="certificado-zona" id="certificado" hidden>
+                    <div class="certificado" role="document" aria-label="Certificado">
+                        <div class="certificado-cabeca">
+                            <span class="logo-marca">PL</span>
+                            <span class="certificado-marca">Plus Loin</span>
+                        </div>
+                        <p class="certificado-titulo">Certificado de nível</p>
+                        <p class="certificado-texto">Certifica-se que</p>
+                        <p class="certificado-nome" id="cert-aluno"></p>
+                        <p class="certificado-texto">concluiu com sucesso o nível</p>
+                        <p class="certificado-nivel"><img src="img/bandeiras/gb.svg" alt="" id="cert-bandeira" class="bandeira"> <span id="cert-nivel"></span> · <span id="cert-nivel-nome"></span></p>
+                        <p class="certificado-texto">de <strong id="cert-lingua"></strong> no percurso de exercícios do Plus Loin, segundo os níveis do Quadro Europeu Comum de Referência para as Línguas.</p>
+                        <div class="certificado-rodape">
+                            <div><span id="cert-data"></span><small>Data</small></div>
+                            <div><span class="certificado-assinatura">Plus Loin</span><small>Do B1 ao C2</small></div>
+                        </div>
+                        <p class="certificado-nota">Certificado de prática, sem valor oficial.</p>
+                    </div>
+                    <div class="grupo-botoes grupo-centrado">
+                        <button type="button" class="botao botao-primario" id="cert-imprimir">🖨 Imprimir ou guardar em PDF</button>
+                        <button type="button" class="botao botao-contorno" id="cert-fechar">Fechar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="index.html#linguas" class="botao botao-primario botao-pequeno">Escolher uma língua</a>
+                </div>
+                <div>
+                    <h4>Línguas</h4>
+                    <ul>
+                        <li><a href="ingles/index.html"><img src="img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a></li>
+                        <li><a href="frances/index.html"><img src="img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a></li>
+                        <li><a href="espanhol/index.html"><img src="img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a></li>
+                        <li><a href="alemao/index.html"><img src="img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a></li>
+                        <li><a href="italiano/index.html"><img src="img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="index.html#niveis">Os níveis do QECR</a></li>
+                        <li><a href="index.html#como-funciona">Como funciona</a></li>
+                        <li><a href="index.html#faq">Perguntas frequentes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="planos.html">Planos e preços</a></li>
+                        <li><a href="conta.html">A minha conta</a></li>
+                        <li><a href="progresso.html">O meu progresso</a></li>
+                        <li><a href="sobre.html">Sobre o projeto</a></li>
+                        <li><a href="sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

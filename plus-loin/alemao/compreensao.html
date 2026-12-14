@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Podcasts, vídeos e textos autênticos em alemão, com exercícios.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Compreensão oral e escrita — Alemão | Plus Loin">
+    <meta property="og:description" content="Podcasts, vídeos e textos autênticos em alemão, com exercícios.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Compreensão oral e escrita — Alemão | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="../js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="../js/plano.js" defer></script>
+    <script src="../js/api.js" defer></script>
+    <script src="../js/main.js" defer></script>
+</head>
+<body data-lingua="alemao" data-lingua-codigo="de" data-lingua-nome="Alemão">
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="../planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="../entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Seletor de língua -->
+            <details class="seletor-lingua">
+                <summary aria-label="Mudar de língua"><img src="../img/bandeiras/de.svg" alt="" class="bandeira seletor-bandeira" width="21" height="14"> <span class="seletor-nome">Alemão</span></summary>
+                <div class="seletor-lista">
+                    <p class="seletor-titulo">Mudar de língua</p>
+                    <a href="../ingles/compreensao.html"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a>
+                    <a href="../frances/compreensao.html"><img src="../img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a>
+                    <a href="../espanhol/compreensao.html"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a>
+                    <a href="../alemao/compreensao.html" class="atual" aria-current="true"><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a>
+                    <a href="../italiano/compreensao.html"><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a>
+                    <a href="../index.html" class="seletor-todas">← Ver todas as línguas</a>
+                </div>
+            </details>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="teste-nivel.html">Teste de nível</a>
+                <a href="exercicios.html">Exercícios</a>
+                <a href="gramatica.html">Gramática</a>
+                <a href="vocabulario.html">Vocabulário</a>
+                <a href="compreensao.html" class="ativo" aria-current="page">Compreensão</a>
+                <a href="escrita-conversacao.html">Escrita e oral</a>
+                <a href="exames.html">Exames</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="../index.html">Línguas</a> <span>/</span> <a href="index.html"><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a> <span>/</span> Compreensão oral e escrita</nav>
+                <h1>Compreensão oral e escrita</h1>
+                <p>Podcasts, vídeos e textos autênticos em alemão, com exercícios.</p>
+            </div>
+        </section>
+
+        <!-- ========== COMPREENSÃO ORAL ========== -->
+        <section class="secao">
+            <div class="container">
+                <span class="sobretitulo">Compreensão oral</span>
+                <h2>Podcasts e vídeos recomendados</h2>
+                <p class="subtitulo-secao">Fontes gratuitas e fiáveis em alemão, criadas para falantes nativos ou para estudantes. Os links abrem num novo separador.</p>
+
+                <div class="grelha grelha-3">
+                    <article class="cartao">
+                        <p class="recurso-tipo">🎬 Vídeo</p>
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b1">B1</span> <span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span>
+                        </div>
+                        <h3 lang="de">Learn German</h3>
+                        <p class="recurso-fonte">Deutsche Welle</p>
+                        <p class="texto-suave">Cursos, notícias em alemão simplificado e exercícios interativos gratuitos.</p>
+                        <a href="https://learngerman.dw.com" class="cartao-link link-externo" target="_blank" rel="noopener">Praticar na DW</a>
+                    </article>
+                    <article class="cartao">
+                        <p class="recurso-tipo">📰 Notícias</p>
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span> <span class="etiqueta etiqueta-c2">C2</span>
+                        </div>
+                        <h3 lang="de">Tagesschau</h3>
+                        <p class="recurso-fonte">ARD</p>
+                        <p class="texto-suave">O noticiário mais visto da Alemanha, com vídeos curtos e artigos.</p>
+                        <a href="https://www.tagesschau.de" class="cartao-link link-externo" target="_blank" rel="noopener">Ver a Tagesschau</a>
+                    </article>
+                    <article class="cartao">
+                        <p class="recurso-tipo">📺 Televisão</p>
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-c1">C1</span> <span class="etiqueta etiqueta-c2">C2</span>
+                        </div>
+                        <h3 lang="de">ARD Mediathek</h3>
+                        <p class="recurso-fonte">ARD</p>
+                        <p class="texto-suave">Séries, documentários e programas da televisão pública alemã.</p>
+                        <a href="https://www.ardmediathek.de" class="cartao-link link-externo" target="_blank" rel="noopener">Ver na ARD</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== COMPREENSÃO ESCRITA (um texto por nível) ========== -->
+        <section class="secao secao-alt" id="leitura">
+            <div class="container">
+                <span class="sobretitulo">Compreensão escrita</span>
+                <h2>Lê e responde</h2>
+                <p class="subtitulo-secao">Um texto autêntico em alemão para cada nível, com perguntas. Escolhe o teu nível.</p>
+
+                <div class="separadores" role="tablist" aria-label="Escolher o nível do texto">
+                    <button type="button" class="separador ativo" role="tab" aria-selected="true" aria-controls="texto-b1" id="sep-b1"><span class="etiqueta etiqueta-b1">B1</span> <span>Mein erster Monat in Hamburg</span></button>
+                    <button type="button" class="separador" role="tab" aria-selected="false" aria-controls="texto-b2" id="sep-b2"><span class="etiqueta etiqueta-b2">B2</span> <span>Mit dem Fahrrad zur Arbeit</span></button>
+                    <button type="button" class="separador" role="tab" aria-selected="false" aria-controls="texto-c1" id="sep-c1"><span class="etiqueta etiqueta-c1">C1</span> <span>Plädoyer für langsames Reisen</span> <span class="sep-premium" data-so-gratuito title="Premium">⭐</span></button>
+                    <button type="button" class="separador" role="tab" aria-selected="false" aria-controls="texto-c2" id="sep-c2"><span class="etiqueta etiqueta-c2">C2</span> <span>Lob der Langeweile</span> <span class="sep-premium" data-so-gratuito title="Premium">⭐</span></button>
+                </div>
+
+                <div class="painel-texto duas-colunas alinhar-topo" id="texto-b1" role="tabpanel" aria-labelledby="sep-b1">
+                    <article class="cartao texto-leitura" lang="de" id="texto-leitura-b1">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b1">B1</span>
+                            <span class="etiqueta etiqueta-clara">Blogue</span>
+                        </div>
+                        <h3>Mein erster Monat in Hamburg</h3>
+                        <button type="button" class="botao botao-contorno botao-pequeno botao-ouvir-texto" data-ouvir-alvo="texto-leitura-b1" lang="pt-PT" hidden>🔊 Ouvir o texto</button>
+                            <p>Letzten Monat bin ich wegen einer neuen Arbeitsstelle nach Hamburg gezogen. Am Anfang war alles schwierig: Ich kannte niemanden, es regnete oft und ich habe mich jedes Mal verlaufen, wenn ich mit der U-Bahn gefahren bin. Ich wohnte in einer kleinen Wohnung mit zwei Mitbewohnern, aber sie arbeiteten nachts, deshalb sahen wir uns selten.</p>
+                            <p>Es wurde besser, als ich in einen Laufverein eingetreten bin. Jeden Samstagmorgen laufen wir an der Elbe und danach frühstücken wir zusammen. Jetzt habe ich gute Freunde und kenne die Stadt viel besser. Ich vermisse meine Familie immer noch, aber ich bin froh, dass ich gekommen bin.</p>
+                    </article>
+                        <div class="cartao quiz">
+                            <h3>Escolhe a opção correta</h3>
+                            <ol class="quiz-lista" lang="de">
+                                <li class="item" data-certa="Wegen einer neuen Arbeitsstelle">
+                                    <p class="item-frase">Warum ist der Autor nach Hamburg gezogen?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-B1-0" value="Wegen einer neuen Arbeitsstelle"> <span>Wegen einer neuen Arbeitsstelle</span></label><label><input type="radio" name="leitura-B1-0" value="Um zu studieren"> <span>Um zu studieren</span></label><label><input type="radio" name="leitura-B1-0" value="Um bei seiner Familie zu sein"> <span>Um bei seiner Familie zu sein</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Sie arbeiteten nachts">
+                                    <p class="item-frase">Warum sah er seine Mitbewohner selten?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-B1-1" value="Sie waren im Urlaub"> <span>Sie waren im Urlaub</span></label><label><input type="radio" name="leitura-B1-1" value="Sie arbeiteten nachts"> <span>Sie arbeiteten nachts</span></label><label><input type="radio" name="leitura-B1-1" value="Sie mochten ihn nicht"> <span>Sie mochten ihn nicht</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="In einen Laufverein einzutreten">
+                                    <p class="item-frase">Was hat ihm am meisten geholfen?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-B1-2" value="Mit der U-Bahn zu fahren"> <span>Mit der U-Bahn zu fahren</span></label><label><input type="radio" name="leitura-B1-2" value="In einen Laufverein einzutreten"> <span>In einen Laufverein einzutreten</span></label><label><input type="radio" name="leitura-B1-2" value="In eine größere Wohnung zu ziehen"> <span>In eine größere Wohnung zu ziehen</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Froh über seine Entscheidung">
+                                    <p class="item-frase">Wie fühlt er sich jetzt?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-B1-3" value="Froh über seine Entscheidung"> <span>Froh über seine Entscheidung</span></label><label><input type="radio" name="leitura-B1-3" value="Bereit, nach Hause zu fahren"> <span>Bereit, nach Hause zu fahren</span></label><label><input type="radio" name="leitura-B1-3" value="Gelangweilt von der Stadt"> <span>Gelangweilt von der Stadt</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                            </ol>
+                            <div class="grupo-botoes">
+                                <button type="button" class="botao botao-primario botao-pequeno" data-quiz="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno botao-pequeno" data-quiz="repetir">↺ Repetir</button>
+                            </div>
+                            <p class="ficha-resultado" data-quiz-resultado hidden></p>
+                        </div>
+                </div>
+
+                <div class="painel-texto duas-colunas alinhar-topo" id="texto-b2" role="tabpanel" aria-labelledby="sep-b2" hidden>
+                    <article class="cartao texto-leitura" lang="de" id="texto-leitura-b2">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b2">B2</span>
+                            <span class="etiqueta etiqueta-clara">Artigo</span>
+                        </div>
+                        <h3>Mit dem Fahrrad zur Arbeit</h3>
+                        <button type="button" class="botao botao-contorno botao-pequeno botao-ouvir-texto" data-ouvir-alvo="texto-leitura-b2" lang="pt-PT" hidden>🔊 Ouvir o texto</button>
+                            <p>In vielen deutschen Städten wird das Fahrrad immer beliebter. Neue Radwege und Leihfahrräder sollen dazu beitragen, dass weniger Menschen mit dem Auto zur Arbeit fahren.</p>
+                            <p>Befürworter betonen, dass Radfahren gesund ist und die Luftqualität verbessert. Kritiker hingegen weisen darauf hin, dass die Radwege oft zu schmal sind und es im Winter an Sicherheit fehlt.</p>
+                    </article>
+                        <div class="cartao">
+                            <h3>Perguntas de resposta aberta</h3>
+                            <p class="ficha-instrucao">Responde por escrito em alemão e depois compara com as respostas.</p>
+                            <ul class="lista-pontos" lang="de">
+                                <li>1. Was wird in vielen deutschen Städten immer beliebter?</li>
+                                <li>2. Wozu sollen neue Radwege beitragen?</li>
+                                <li>3. Finde im Text ein Wort, das „Unterstützer“ bedeutet.</li>
+                                <li>4. Was kritisieren die Kritiker?</li>
+                            </ul>
+                            <details class="resposta">
+                                <summary>Ver respostas</summary>
+                                <p lang="de">1. Das Fahrrad.<br>2. Dass weniger Menschen mit dem Auto zur Arbeit fahren.<br>3. Befürworter.<br>4. Die Radwege sind oft zu schmal und im Winter fehlt es an Sicherheit.</p>
+                            </details>
+                        </div>
+                </div>
+
+                <div class="painel-texto duas-colunas alinhar-topo" id="texto-c1" role="tabpanel" aria-labelledby="sep-c1" hidden data-premium="Texto de nível C1 e exercícios">
+                    <article class="cartao texto-leitura" lang="de" id="texto-leitura-c1">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-c1">C1</span>
+                            <span class="etiqueta etiqueta-clara">Artigo de opinião</span>
+                        </div>
+                        <h3>Plädoyer für langsames Reisen</h3>
+                        <button type="button" class="botao botao-contorno botao-pequeno botao-ouvir-texto" data-ouvir-alvo="texto-leitura-c1" lang="pt-PT" hidden>🔊 Ouvir o texto</button>
+                            <p>Jahrzehntelang bedeutete der ideale Urlaub, in möglichst kurzer Zeit möglichst viele Orte zu sehen. Billigflüge machten es leicht, an einem Wochenende drei verschiedene Hauptstädte zu besuchen und Sehenswürdigkeiten abzuhaken wie Punkte auf einer Einkaufsliste. Doch immer mehr Reisende stellen dieses Modell infrage, weil es sie eher erschöpft als inspiriert.</p>
+                            <p>Langsames Reisen setzt auf das Gegenteil: länger an einem Ort bleiben, mit dem Zug oder dem Bus fahren und eine Region durch ihre Menschen statt durch ihre Postkarten kennenlernen. Befürworter sind überzeugt, dass diese Art zu reisen nicht nur bereichernder, sondern auch umweltfreundlicher ist. Kritiker wenden jedoch ein, dass sich nur wenige Arbeitnehmer lange Urlaube leisten können, was langsames Reisen zu einer Art Privileg macht.</p>
+                    </article>
+                        <div class="cartao quiz">
+                            <h3>Escolhe a opção correta</h3>
+                            <ol class="quiz-lista" lang="de">
+                                <li class="item" data-certa="Viele Orte schnell zu sehen">
+                                    <p class="item-frase">Was bedeutete laut Text früher der ideale Urlaub?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C1-0" value="Viele Orte schnell zu sehen"> <span>Viele Orte schnell zu sehen</span></label><label><input type="radio" name="leitura-C1-0" value="Zu Hause zu bleiben"> <span>Zu Hause zu bleiben</span></label><label><input type="radio" name="leitura-C1-0" value="Nur mit dem Zug zu reisen"> <span>Nur mit dem Zug zu reisen</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Erschöpft">
+                                    <p class="item-frase">Wie fühlen sich manche Reisende mit diesem Modell?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C1-1" value="Inspiriert"> <span>Inspiriert</span></label><label><input type="radio" name="leitura-C1-1" value="Erschöpft"> <span>Erschöpft</span></label><label><input type="radio" name="leitura-C1-1" value="Gleichgültig"> <span>Gleichgültig</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Mehrere Billigflüge nehmen">
+                                    <p class="item-frase">Was gehört NICHT zum langsamen Reisen?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C1-2" value="Länger an einem Ort bleiben"> <span>Länger an einem Ort bleiben</span></label><label><input type="radio" name="leitura-C1-2" value="Mit dem Zug oder Bus fahren"> <span>Mit dem Zug oder Bus fahren</span></label><label><input type="radio" name="leitura-C1-2" value="Mehrere Billigflüge nehmen"> <span>Mehrere Billigflüge nehmen</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Nicht alle können sich lange Urlaube leisten">
+                                    <p class="item-frase">Was ist der wichtigste Einwand der Kritiker?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C1-3" value="Es schadet der Umwelt"> <span>Es schadet der Umwelt</span></label><label><input type="radio" name="leitura-C1-3" value="Nicht alle können sich lange Urlaube leisten"> <span>Nicht alle können sich lange Urlaube leisten</span></label><label><input type="radio" name="leitura-C1-3" value="Es ist langweilig"> <span>Es ist langweilig</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                            </ol>
+                            <div class="grupo-botoes">
+                                <button type="button" class="botao botao-primario botao-pequeno" data-quiz="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno botao-pequeno" data-quiz="repetir">↺ Repetir</button>
+                            </div>
+                            <p class="ficha-resultado" data-quiz-resultado hidden></p>
+                        </div>
+                </div>
+
+                <div class="painel-texto duas-colunas alinhar-topo" id="texto-c2" role="tabpanel" aria-labelledby="sep-c2" hidden data-premium="Texto de nível C2 e exercícios">
+                    <article class="cartao texto-leitura" lang="de" id="texto-leitura-c2">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-c2">C2</span>
+                            <span class="etiqueta etiqueta-clara">Ensaio</span>
+                        </div>
+                        <h3>Lob der Langeweile</h3>
+                        <button type="button" class="botao botao-contorno botao-pequeno botao-ouvir-texto" data-ouvir-alvo="texto-leitura-c2" lang="pt-PT" hidden>🔊 Ouvir o texto</button>
+                            <p>Wir sind bemerkenswert intolerant gegenüber Langeweile geworden. Sobald eine Warteschlange stockt oder ein Gespräch ins Stocken gerät, greifen wir zum Handy und füllen jede untätige Sekunde mit einem Strom von Benachrichtigungen. Kein Wunder also, dass Langeweile als etwas gilt, das es zu beseitigen gilt – als Zeichen verschwendeter Zeit und nicht als lohnende Erfahrung.</p>
+                            <p>Dennoch vertreten einige Psychologen die Ansicht, dass Langeweile alles andere als nutzlos ist. Statt eine Leere zu sein, wirkt sie wie ein Signal, dass uns unsere momentane Tätigkeit nicht mehr erfüllt, und lenkt uns auf neue Ziele. Manche Studien legen sogar nahe, dass Menschen, die sich langweilen dürfen, danach originellere Ideen haben. Sollte das zutreffen, kostet uns unsere ständige Flucht vor der Langeweile womöglich mehr, als wir ahnen.</p>
+                    </article>
+                        <div class="cartao quiz">
+                            <h3>Escolhe a opção correta</h3>
+                            <ol class="quiz-lista" lang="de">
+                                <li class="item" data-certa="Wir greifen zum Handy">
+                                    <p class="item-frase">Was tun wir laut dem Autor in untätigen Momenten?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C2-0" value="Wir sprechen mit Fremden"> <span>Wir sprechen mit Fremden</span></label><label><input type="radio" name="leitura-C2-0" value="Wir greifen zum Handy"> <span>Wir greifen zum Handy</span></label><label><input type="radio" name="leitura-C2-0" value="Wir lesen ein Buch"> <span>Wir lesen ein Buch</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Als etwas, das man beseitigen muss">
+                                    <p class="item-frase">Wie wird Langeweile meistens gesehen?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C2-1" value="Als etwas, das man beseitigen muss"> <span>Als etwas, das man beseitigen muss</span></label><label><input type="radio" name="leitura-C2-1" value="Als nützliche Erfahrung"> <span>Als nützliche Erfahrung</span></label><label><input type="radio" name="leitura-C2-1" value="Als Zeichen von Intelligenz"> <span>Als Zeichen von Intelligenz</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="zeigt Langeweile, dass wir etwas Neues brauchen">
+                                    <p class="item-frase">Laut einigen Psychologen…</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C2-2" value="hat Langeweile keinen Sinn"> <span>hat Langeweile keinen Sinn</span></label><label><input type="radio" name="leitura-C2-2" value="zeigt Langeweile, dass wir etwas Neues brauchen"> <span>zeigt Langeweile, dass wir etwas Neues brauchen</span></label><label><input type="radio" name="leitura-C2-2" value="macht Langeweile weniger kreativ"> <span>macht Langeweile weniger kreativ</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Die Flucht vor der Langeweile hat vielleicht einen versteckten Preis">
+                                    <p class="item-frase">Was ist der Schlussgedanke des Autors?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C2-3" value="Die Flucht vor der Langeweile hat vielleicht einen versteckten Preis"> <span>Die Flucht vor der Langeweile hat vielleicht einen versteckten Preis</span></label><label><input type="radio" name="leitura-C2-3" value="Handys sollten verboten werden"> <span>Handys sollten verboten werden</span></label><label><input type="radio" name="leitura-C2-3" value="Langeweile ist gefährlich"> <span>Langeweile ist gefährlich</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                            </ol>
+                            <div class="grupo-botoes">
+                                <button type="button" class="botao botao-primario botao-pequeno" data-quiz="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno botao-pequeno" data-quiz="repetir">↺ Repetir</button>
+                            </div>
+                            <p class="ficha-resultado" data-quiz-resultado hidden></p>
+                        </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========== ESTRATÉGIAS ========== -->
+        <section class="secao">
+            <div class="container centrado">
+                <span class="sobretitulo">Estratégias</span>
+                <h2>Como compreender melhor</h2>
+                <p class="subtitulo-secao">Não precisas de perceber todas as palavras para compreender um texto ou uma conversa.</p>
+                <div class="grelha grelha-3">
+                    <div class="passo">
+                        <div class="passo-numero">1</div>
+                        <h3>Antecipa o tema</h3>
+                        <p class="texto-suave">Lê o título e pensa no vocabulário que poderá aparecer.</p>
+                    </div>
+                    <div class="passo">
+                        <div class="passo-numero">2</div>
+                        <h3>Procura a ideia geral</h3>
+                        <p class="texto-suave">Na primeira leitura ou audição, foca-te apenas no essencial.</p>
+                    </div>
+                    <div class="passo">
+                        <div class="passo-numero">3</div>
+                        <h3>Deduz pelo contexto</h3>
+                        <p class="texto-suave">Usa as palavras à volta para adivinhar o significado das desconhecidas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="teste-nivel.html" class="botao botao-primario botao-pequeno">Fazer o teste de alemão</a>
+                </div>
+                <div>
+                    <h4><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</h4>
+                    <ul>
+                        <li><a href="gramatica.html">Gramática</a></li>
+                        <li><a href="vocabulario.html">Vocabulário</a></li>
+                        <li><a href="compreensao.html">Compreensão</a></li>
+                        <li><a href="escrita-conversacao.html">Escrita e conversação</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="teste-nivel.html">Teste de nível</a></li>
+                        <li><a href="exercicios.html">Percurso de exercícios</a></li>
+                        <li><a href="exames.html">Preparação para exames</a></li>
+                        <li><a href="../index.html#linguas">Mudar de língua</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="../planos.html">Planos e preços</a></li>
+                        <li><a href="../conta.html">A minha conta</a></li>
+                        <li><a href="../progresso.html">O meu progresso</a></li>
+                        <li><a href="../sobre.html">Sobre o projeto</a></li>
+                        <li><a href="../sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="../sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

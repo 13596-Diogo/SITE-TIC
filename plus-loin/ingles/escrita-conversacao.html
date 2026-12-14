@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Propostas de redação, diálogos e frases úteis para praticares o teu inglês.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Escrita e conversação — Inglês | Plus Loin">
+    <meta property="og:description" content="Propostas de redação, diálogos e frases úteis para praticares o teu inglês.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Escrita e conversação — Inglês | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="../js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="../js/plano.js" defer></script>
+    <script src="../js/api.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <!-- Frases do banco de exercícios, pronúncia e ditado -->
+    <script src="../js/exercicios/ingles.js" defer></script>
+    <script src="../js/oral.js" defer></script>
+</head>
+<body data-lingua="ingles" data-lingua-codigo="en" data-lingua-nome="Inglês">
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="../planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="../entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Seletor de língua -->
+            <details class="seletor-lingua">
+                <summary aria-label="Mudar de língua"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira seletor-bandeira" width="21" height="14"> <span class="seletor-nome">Inglês</span></summary>
+                <div class="seletor-lista">
+                    <p class="seletor-titulo">Mudar de língua</p>
+                    <a href="../ingles/escrita-conversacao.html" class="atual" aria-current="true"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a>
+                    <a href="../frances/escrita-conversacao.html"><img src="../img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a>
+                    <a href="../espanhol/escrita-conversacao.html"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a>
+                    <a href="../alemao/escrita-conversacao.html"><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a>
+                    <a href="../italiano/escrita-conversacao.html"><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a>
+                    <a href="../index.html" class="seletor-todas">← Ver todas as línguas</a>
+                </div>
+            </details>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="teste-nivel.html">Teste de nível</a>
+                <a href="exercicios.html">Exercícios</a>
+                <a href="gramatica.html">Gramática</a>
+                <a href="vocabulario.html">Vocabulário</a>
+                <a href="compreensao.html">Compreensão</a>
+                <a href="escrita-conversacao.html" class="ativo" aria-current="page">Escrita e oral</a>
+                <a href="exames.html">Exames</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="../index.html">Línguas</a> <span>/</span> <a href="index.html"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a> <span>/</span> Escrita e conversação</nav>
+                <h1>Escrita e conversação</h1>
+                <p>Propostas de redação, diálogos e frases úteis para praticares o teu inglês.</p>
+            </div>
+        </section>
+
+        <!-- ========== PROPOSTAS DE REDAÇÃO ========== -->
+        <section class="secao">
+            <div class="container">
+                <span class="sobretitulo">Produção escrita</span>
+                <h2>Propostas de redação</h2>
+                <p class="subtitulo-secao">Temas organizados por nível e tipo de texto, como os que encontras nos exames oficiais. As instruções estão em inglês, tal como no exame.</p>
+
+                <div class="grelha grelha-2">
+                    <article class="cartao">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b1">B1</span>
+                            <span class="etiqueta etiqueta-clara">E-mail informal</span>
+                            <span class="etiqueta etiqueta-clara">100–120 palavras</span>
+                        </div>
+                        <h3 lang="en">An invitation</h3>
+                        <p class="texto-suave" lang="en">Write an email to a friend from abroad inviting them to spend a week in your town. Suggest some activities and explain how to get there.</p>
+                    </article>
+                    <article class="cartao">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b2">B2</span>
+                            <span class="etiqueta etiqueta-clara">Ensaio de opinião</span>
+                            <span class="etiqueta etiqueta-clara">180–220 palavras</span>
+                        </div>
+                        <h3 lang="en">Social media and young people</h3>
+                        <p class="texto-suave" lang="en">“Social media does more harm than good to young people.” Do you agree? Give reasons and examples.</p>
+                    </article>
+                    <article class="cartao">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-c1">C1</span>
+                            <span class="etiqueta etiqueta-clara">Carta formal</span>
+                            <span class="etiqueta etiqueta-clara">220–260 palavras</span>
+                        </div>
+                        <h3 lang="en">Scholarship application</h3>
+                        <p class="texto-suave" lang="en">Write a letter applying for a scholarship at a university abroad. Explain why you are a suitable candidate.</p>
+                    </article>
+                    <article class="cartao">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-c2">C2</span>
+                            <span class="etiqueta etiqueta-clara">Artigo</span>
+                            <span class="etiqueta etiqueta-clara">280–320 palavras</span>
+                        </div>
+                        <h3 lang="en">AI and the future of work</h3>
+                        <p class="texto-suave" lang="en">Write an article for a magazine discussing how artificial intelligence will change the job market over the next decade.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ÁREA DE ESCRITA ========== -->
+        <section class="secao secao-alt">
+            <div class="container duas-colunas">
+                <div>
+                    <span class="sobretitulo">Pratica aqui</span>
+                    <h2>Escreve o teu texto</h2>
+                    <p class="texto-suave">Escolhe uma das propostas e escreve diretamente nesta caixa. O contador mostra quantas palavras já escreveste e se estás dentro do limite pedido.</p>
+                    <p class="texto-suave">Quando terminares, revê o texto com as dicas no fim da página.</p>
+                </div>
+                <div class="cartao formulario">
+                    <div class="campo">
+                        <label for="limite">Proposta</label>
+                        <select id="limite">
+                            <option value="100-120">B1 · An invitation (100–120 palavras)</option>
+                            <option value="180-220">B2 · Social media and young people (180–220 palavras)</option>
+                            <option value="220-260">C1 · Scholarship application (220–260 palavras)</option>
+                            <option value="280-320">C2 · AI and the future of work (280–320 palavras)</option>
+                        </select>
+                    </div>
+                    <div class="campo">
+                        <label for="texto-redacao">O teu texto</label>
+                        <textarea id="texto-redacao" lang="en" spellcheck="true" placeholder="Começa a escrever aqui…"></textarea>
+                    </div>
+                    <div class="escrita-rodape">
+                        <p class="contador" id="contador">0 palavras</p>
+                        <p class="rascunho-estado" id="rascunho-estado" aria-live="polite"></p>
+                    </div>
+                    <div class="grupo-botoes">
+                        <button type="button" class="botao botao-contorno botao-pequeno" id="rascunho-copiar">📋 Copiar texto</button>
+                        <button type="button" class="botao botao-contorno botao-pequeno" id="rascunho-limpar">🗑️ Limpar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== AUTOAVALIAÇÃO ========== -->
+        <section class="secao">
+            <div class="container duas-colunas alinhar-topo">
+                <div>
+                    <span class="sobretitulo">Antes de entregar</span>
+                    <h2>Lista de autoavaliação</h2>
+                    <p class="texto-suave">Revê o teu texto ponto por ponto. Os examinadores do Cambridge English avaliam exatamente estes aspetos: cumprimento da tarefa, organização, vocabulário e correção gramatical.</p>
+                    <p class="autoavaliacao-pontos" id="autoavaliacao-pontos" aria-live="polite"></p>
+                </div>
+                <div class="cartao">
+                    <ul class="autoavaliacao" id="autoavaliacao">
+                        <li><label><input type="checkbox" data-item="tarefa"> Respondi a todos os pontos da proposta</label></li>
+                        <li><label><input type="checkbox" data-item="estrutura"> Organizei o texto em introdução, desenvolvimento e conclusão</label></li>
+                        <li><label><input type="checkbox" data-item="registo"> Usei o registo certo (formal ou informal)</label></li>
+                        <li><label><input type="checkbox" data-item="conectores"> Usei pelo menos 3 conectores diferentes</label></li>
+                        <li><label><input type="checkbox" data-item="tempos"> Verifiquei os tempos verbais</label></li>
+                        <li><label><input type="checkbox" data-item="concordancia"> Verifiquei as concordâncias (género e número)</label></li>
+                        <li><label><input type="checkbox" data-item="palavras"> Respeitei o número de palavras</label></li>
+                        <li><label><input type="checkbox" data-item="ortografia"> Revi a ortografia e os acentos</label></li>
+                    </ul>
+                    <button type="button" class="link-botao" id="autoavaliacao-limpar">Desmarcar tudo</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== DIÁLOGOS ========== -->
+        <section class="secao secao-alt">
+            <div class="container">
+                <span class="sobretitulo">Produção oral</span>
+                <h2>Diálogos para praticar</h2>
+                <p class="subtitulo-secao">Lê os diálogos em voz alta, sozinho ou com um colega, e depois cria a tua própria versão.</p>
+
+                <div class="grelha grelha-2">
+                    <article class="cartao">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b2">B2</span>
+                            <span class="etiqueta etiqueta-clara">Entrevista de emprego</span>
+                        </div>
+                        <div class="dialogo" lang="en">
+                            <div class="fala fala-a"><strong>Recruiter</strong><span class="falavel">Could you tell me a bit about your previous experience?</span></div>
+                            <div class="fala fala-b"><strong>Candidate</strong><span class="falavel">Sure. I've been working in marketing for three years, mainly on digital campaigns.</span></div>
+                            <div class="fala fala-a"><strong>Recruiter</strong><span class="falavel">What would you say is your greatest strength?</span></div>
+                            <div class="fala fala-b"><strong>Candidate</strong><span class="falavel">I'd say I'm very adaptable. I'm used to working under pressure and meeting tight deadlines.</span></div>
+                        </div>
+                    </article>
+                    <article class="cartao">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-c1">C1</span>
+                            <span class="etiqueta etiqueta-clara">Debate</span>
+                        </div>
+                        <div class="dialogo" lang="en">
+                            <div class="fala fala-a"><strong>Anna</strong><span class="falavel">I'm convinced that public transport should be free in every city.</span></div>
+                            <div class="fala fala-b"><strong>Tom</strong><span class="falavel">I see your point, but who would end up paying for it?</span></div>
+                            <div class="fala fala-a"><strong>Anna</strong><span class="falavel">Arguably, the savings in pollution and traffic would outweigh the costs.</span></div>
+                            <div class="fala fala-b"><strong>Tom</strong><span class="falavel">That may be true in the long run, but it's a hard sell to taxpayers.</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== FRASES ÚTEIS ========== -->
+        <section class="secao">
+            <div class="container duas-colunas alinhar-topo">
+                <div>
+                    <span class="sobretitulo">Frases úteis</span>
+                    <h2>Para dar opinião e ganhar tempo</h2>
+                    <p class="texto-suave">Estas frases ajudam-te a organizar o discurso numa conversa ou na prova oral de um exame.</p>
+                    <div class="cartao">
+                        <div class="cartao-icone">🗣️</div>
+                        <h3>Dicas para falar com confiança</h3>
+                        <ul class="lista-pontos">
+                            <li>Grava-te a falar e ouve-te depois</li>
+                            <li>Não tenhas medo de errar — o importante é comunicar</li>
+                            <li>Procura parceiros de conversação (tandem)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="tabela-wrapper">
+                    <table>
+                        <thead><tr><th>Inglês</th><th>Português</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong class="falavel" lang="en">In my opinion…</strong></td><td>Na minha opinião…</td></tr>
+                            <tr><td><strong class="falavel" lang="en">I see your point, but…</strong></td><td>Percebo o teu ponto de vista, mas…</td></tr>
+                            <tr><td><strong class="falavel" lang="en">Could you say that again, please?</strong></td><td>Podes repetir, por favor?</td></tr>
+                            <tr><td><strong class="falavel" lang="en">Let me think…</strong></td><td>Deixa-me pensar…</td></tr>
+                            <tr><td><strong class="falavel" lang="en">On the one hand… on the other hand…</strong></td><td>Por um lado… por outro…</td></tr>
+                            <tr><td><strong class="falavel" lang="en">That's a good question.</strong></td><td>Essa é uma boa pergunta.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PRONÚNCIA COM MICROFONE ========== -->
+        <!-- Controlado por js/oral.js (reconhecimento de voz do navegador) -->
+        <section class="secao secao-alt" id="pronuncia">
+            <div class="container centrado">
+                <span class="sobretitulo">Pronúncia</span>
+                <h2>🎙️ Lê em voz alta</h2>
+                <p class="subtitulo-secao">Lê a frase em voz alta. O site ouve o que disseste e mostra, palavra a palavra, o que pronunciaste bem.</p>
+                    <div class="cartoes-filtros" role="group" aria-label="Escolher nível">
+                        <button type="button" class="filtro ativo" data-nivel="B1" aria-pressed="true">B1</button>
+                        <button type="button" class="filtro" data-nivel="B2" aria-pressed="false">B2</button>
+                        <button type="button" class="filtro" data-nivel="C1" aria-pressed="false">C1</button>
+                        <button type="button" class="filtro" data-nivel="C2" aria-pressed="false">C2</button>
+                    </div>
+
+                <div class="cartao oral-cartao">
+                    <p class="oral-frase" id="pron-frase" lang="en"></p>
+                    <div class="oral-botoes">
+                        <button type="button" class="ouvir oral-ouvir" id="pron-ouvir" aria-label="Ouvir a frase">🔊</button>
+                        <button type="button" class="oral-gravar" id="pron-gravar" aria-label="Começar a gravar"><span aria-hidden="true">🎙️</span> <span id="pron-gravar-texto">Falar</span></button>
+                    </div>
+                    <p class="oral-estado" id="pron-estado" aria-live="polite"></p>
+
+                    <div class="oral-resultado" id="pron-resultado" hidden>
+                        <p class="oral-pct"><strong id="pron-pct"></strong> <span id="pron-mensagem"></span></p>
+                        <p class="oral-comparacao" id="pron-comparacao"></p>
+                        <p class="texto-suave" id="pron-ouvi" lang="en"></p>
+                        <p class="oral-legenda"><span class="palavra palavra-certo">bem dita</span> <span class="palavra palavra-falta">não reconhecida</span></p>
+                    </div>
+                    <button type="button" class="botao botao-contorno botao-pequeno" id="pron-outra">Outra frase →</button>
+
+                    <p class="aviso-sem-voz" id="pron-sem-suporte" hidden>O teu navegador não tem reconhecimento de voz. Usa o Google Chrome ou o Microsoft Edge.</p>
+                    <p class="aviso-sem-voz" id="pron-aviso-ficheiro" hidden>Atenção: abriste o site diretamente do ficheiro. Para o microfone funcionar, abre-o com o Live Server do VS Code ou online.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== DITADO ========== -->
+        <section class="secao" id="ditado">
+            <div class="container centrado">
+                <span class="sobretitulo">Ditado</span>
+                <h2>✍️ Ouve e escreve</h2>
+                <p class="subtitulo-secao">Ouve a frase e escreve exatamente o que ouviste. A correção mostra as palavras certas, as que têm erros de acentuação e as que faltam.</p>
+                    <div class="cartoes-filtros" role="group" aria-label="Escolher nível">
+                        <button type="button" class="filtro ativo" data-nivel="B1" aria-pressed="true">B1</button>
+                        <button type="button" class="filtro" data-nivel="B2" aria-pressed="false">B2</button>
+                        <button type="button" class="filtro" data-nivel="C1" aria-pressed="false">C1</button>
+                        <button type="button" class="filtro" data-nivel="C2" aria-pressed="false">C2</button>
+                    </div>
+
+                <div class="cartao oral-cartao">
+                    <p class="oral-numero" id="ditado-numero"></p>
+                    <div class="oral-botoes">
+                        <button type="button" class="ex-ouvir-botao" id="ditado-ouvir" aria-label="Ouvir a frase">🔊</button>
+                        <button type="button" class="link-botao" id="ditado-lento">🐢 Mais devagar</button>
+                    </div>
+                    <form id="ditado-form" autocomplete="off">
+                        <label for="ditado-campo" class="visualmente-escondido">Escreve o que ouviste</label>
+                        <textarea id="ditado-campo" class="ficha-aberta ditado-campo" rows="2" lang="en" spellcheck="false" placeholder="Escreve aqui o que ouviste…"></textarea>
+                        <button type="submit" class="botao botao-primario" id="ditado-corrigir">Corrigir</button>
+                    </form>
+
+                    <div class="oral-resultado" id="ditado-resultado" hidden>
+                        <p class="oral-pct"><strong id="ditado-pct"></strong> <span id="ditado-mensagem"></span></p>
+                        <p class="oral-comparacao" id="ditado-comparacao"></p>
+                        <p class="oral-legenda"><span class="palavra palavra-certo">certa</span> <span class="palavra palavra-quase">falta acento</span> <span class="palavra palavra-falta">errada ou em falta</span></p>
+                        <p class="texto-suave" id="ditado-media"></p>
+                    </div>
+                    <button type="button" class="botao botao-primario" id="ditado-seguinte" hidden>Próxima frase →</button>
+                    <p class="aviso-sem-voz" id="ditado-sem-voz" hidden>O teu navegador não tem síntese de voz, por isso o ditado não está disponível. Usa o Chrome ou o Edge.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== DICAS DE ESCRITA ========== -->
+        <section class="secao secao-alt">
+            <div class="container centrado">
+                <span class="sobretitulo">Antes de entregar</span>
+                <h2>Dicas para escrever melhor</h2>
+                <p class="subtitulo-secao">Uma revisão de cinco minutos pode fazer subir bastante a nota de um texto.</p>
+                <div class="grelha grelha-3">
+                    <div class="passo">
+                        <div class="passo-numero">1</div>
+                        <h3>Faz um plano</h3>
+                        <p class="texto-suave">Organiza as ideias em introdução, desenvolvimento e conclusão.</p>
+                    </div>
+                    <div class="passo">
+                        <div class="passo-numero">2</div>
+                        <h3>Varia os conectores</h3>
+                        <p class="texto-suave"><a href="gramatica.html#conectores">Usa conectores diferentes</a> e evita repetir palavras.</p>
+                    </div>
+                    <div class="passo">
+                        <div class="passo-numero">3</div>
+                        <h3>Revê a gramática</h3>
+                        <p class="texto-suave">Confirma tempos verbais, concordâncias e ortografia.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="teste-nivel.html" class="botao botao-primario botao-pequeno">Fazer o teste de inglês</a>
+                </div>
+                <div>
+                    <h4><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</h4>
+                    <ul>
+                        <li><a href="gramatica.html">Gramática</a></li>
+                        <li><a href="vocabulario.html">Vocabulário</a></li>
+                        <li><a href="compreensao.html">Compreensão</a></li>
+                        <li><a href="escrita-conversacao.html">Escrita e conversação</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="teste-nivel.html">Teste de nível</a></li>
+                        <li><a href="exercicios.html">Percurso de exercícios</a></li>
+                        <li><a href="exames.html">Preparação para exames</a></li>
+                        <li><a href="../index.html#linguas">Mudar de língua</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="../planos.html">Planos e preços</a></li>
+                        <li><a href="../conta.html">A minha conta</a></li>
+                        <li><a href="../progresso.html">O meu progresso</a></li>
+                        <li><a href="../sobre.html">Sobre o projeto</a></li>
+                        <li><a href="../sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="../sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

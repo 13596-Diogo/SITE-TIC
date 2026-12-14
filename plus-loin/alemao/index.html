@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprende alemão do nível B1 ao C2.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Alemão do B1 ao C2 | Plus Loin">
+    <meta property="og:description" content="Aprende alemão do nível B1 ao C2.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Alemão do B1 ao C2 | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="../js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="../js/plano.js" defer></script>
+    <script src="../js/api.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <!-- Banco de exercícios (progresso, palavra do dia e desafio diário) -->
+    <script src="../js/exercicios/alemao.js" defer></script>
+    <script src="../js/motor.js" defer></script>
+    <script src="../js/diario.js" defer></script>
+</head>
+<body data-lingua="alemao" data-lingua-codigo="de" data-lingua-nome="Alemão">
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="../planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="../entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Seletor de língua -->
+            <details class="seletor-lingua">
+                <summary aria-label="Mudar de língua"><img src="../img/bandeiras/de.svg" alt="" class="bandeira seletor-bandeira" width="21" height="14"> <span class="seletor-nome">Alemão</span></summary>
+                <div class="seletor-lista">
+                    <p class="seletor-titulo">Mudar de língua</p>
+                    <a href="../ingles/index.html"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a>
+                    <a href="../frances/index.html"><img src="../img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a>
+                    <a href="../espanhol/index.html"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a>
+                    <a href="../alemao/index.html" class="atual" aria-current="true"><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a>
+                    <a href="../italiano/index.html"><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a>
+                    <a href="../index.html" class="seletor-todas">← Ver todas as línguas</a>
+                </div>
+            </details>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html" class="ativo" aria-current="page">Início</a>
+                <a href="teste-nivel.html">Teste de nível</a>
+                <a href="exercicios.html">Exercícios</a>
+                <a href="gramatica.html">Gramática</a>
+                <a href="vocabulario.html">Vocabulário</a>
+                <a href="compreensao.html">Compreensão</a>
+                <a href="escrita-conversacao.html">Escrita e oral</a>
+                <a href="exames.html">Exames</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== HERO DA LÍNGUA ========== -->
+        <section class="hero">
+            <div class="container hero-grelha">
+                <div>
+                    <img src="../img/bandeiras/de.svg" alt="" class="hero-bandeira" width="21" height="14">
+                    <span class="sobretitulo">Alemão · <span lang="de">Deutsch</span></span>
+                    <h1>Leva o teu <em>alemão</em> mais longe.</h1>
+                    <p>Do alemão do dia a dia ao alemão académico e profissional: Konjunktiv, ordem das palavras, vocabulário e preparação para o Goethe-Zertifikat e o TestDaF.</p>
+                    <div class="grupo-botoes">
+                        <a href="teste-nivel.html" class="botao botao-primario">Fazer o teste de nível</a>
+                        <a href="gramatica.html" class="botao botao-secundario">Começar pela gramática</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual" aria-hidden="true">
+                    <h3>O teu percurso</h3>
+                    <div class="escada">
+                        <div class="degrau degrau-basico">A1</div>
+                        <div class="degrau degrau-basico">A2</div>
+                        <div class="degrau">B1</div>
+                        <div class="degrau">B2</div>
+                        <div class="degrau">C1</div>
+                        <div class="degrau">C2</div>
+                    </div>
+                    <div class="escada-legenda">
+                        <span>As aplicações ficam aqui</span>
+                        <span><strong>O Plus Loin</strong> leva-te até aqui →</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ÁREAS ========== -->
+        <section class="secao">
+            <div class="container">
+                <span class="sobretitulo">O teu percurso em alemão</span>
+                <h2>Tudo o que precisas para progredir</h2>
+                <p class="subtitulo-secao">Seis áreas complementares, todas com conteúdos em alemão, para trabalhares as quatro competências: compreender, falar, ler e escrever.</p>
+
+                <div class="grelha grelha-3">
+                    <article class="cartao">
+                        <div class="cartao-icone">🎯</div>
+                        <h3>Teste de nível</h3>
+                        <p class="texto-suave">8 perguntas de alemão para descobrires se estás no B1, B2, C1 ou C2.</p>
+                        <a href="teste-nivel.html" class="cartao-link">Fazer o teste</a>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao-icone">📐</div>
+                        <h3>Gramática avançada</h3>
+                        <p class="texto-suave">Tempos compostos, konjunktiv i e ii, voz passiva e conectores.</p>
+                        <a href="gramatica.html" class="cartao-link">Estudar gramática</a>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao-icone">💬</div>
+                        <h3>Vocabulário</h3>
+                        <p class="texto-suave">Trabalho, tecnologia, ambiente e expressões idiomáticas.</p>
+                        <a href="vocabulario.html" class="cartao-link">Ver vocabulário</a>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao-icone">🎧</div>
+                        <h3>Compreensão</h3>
+                        <p class="texto-suave">Podcasts, vídeos e um texto autêntico com exercícios.</p>
+                        <a href="compreensao.html" class="cartao-link">Explorar recursos</a>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao-icone">✍️</div>
+                        <h3>Escrita e oral</h3>
+                        <p class="texto-suave">Propostas de redação, contador de palavras e diálogos.</p>
+                        <a href="escrita-conversacao.html" class="cartao-link">Começar a praticar</a>
+                    </article>
+                    <article class="cartao">
+                        <div class="cartao-icone">🎓</div>
+                        <h3>Exames</h3>
+                        <p class="texto-suave">Tudo sobre o Goethe-Zertifikat e o TestDaF.</p>
+                        <a href="exames.html" class="cartao-link">Preparar exame</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== HOJE: PALAVRA DO DIA E DESAFIO DIÁRIO (js/diario.js) ========== -->
+        <!-- ========== FAIXA PREMIUM (só no plano gratuito) ========== -->
+        <div class="container" data-so-gratuito>
+            <aside class="faixa-premium">
+                <span class="faixa-premium-icone" aria-hidden="true">⭐</span>
+                <p><strong>Estás no plano gratuito.</strong> Passa a Premium para desbloqueares os níveis C1 e C2 de alemão e praticares sem limites.</p>
+                <a href="../planos.html" class="botao botao-primario botao-pequeno">Ver planos</a>
+            </aside>
+        </div>
+
+        <section class="secao secao-curta" id="hoje">
+            <div class="container grelha grelha-2">
+                <article class="cartao palavra-dia">
+                    <p class="recurso-tipo">📅 Palavra do dia · <span id="pdd-data"></span></p>
+                    <div class="palavra-dia-topo">
+                        <span class="palavra-dia-palavra" id="pdd-palavra" lang="de"></span>
+                        <span id="pdd-ouvir"></span>
+                        <span class="etiqueta" id="pdd-nivel"></span>
+                    </div>
+                    <p class="palavra-dia-traducao" id="pdd-traducao" hidden></p>
+                    <button type="button" class="botao botao-contorno botao-pequeno" id="pdd-mostrar">Ver o significado</button>
+                </article>
+
+                <article class="cartao desafio">
+                    <div class="desafio-topo">
+                        <p class="recurso-tipo">⚡ Desafio do dia</p>
+                        <span class="desafio-sequencia" id="desafio-sequencia"></span>
+                    </div>
+                    <div id="desafio-inicio">
+                        <h3>5 exercícios em 2 minutos</h3>
+                        <p class="texto-suave">Um desafio novo todos os dias, ao teu nível (<strong id="desafio-nivel">B1</strong>). Ganhas +20 XP.</p>
+                        <button type="button" class="botao botao-primario botao-pequeno" id="desafio-comecar">Começar o desafio</button>
+                    </div>
+                    <div id="desafio-jogo" hidden>
+                        <p class="texto-suave" id="desafio-contador"></p>
+                        <div class="barra"><div class="barra-preenchida" id="desafio-barra"></div></div>
+                        <div class="desafio-cartao" id="desafio-cartao" aria-live="polite"></div>
+                        <p class="ex-feedback" id="desafio-feedback" hidden></p>
+                        <button type="button" class="botao botao-primario botao-pequeno" id="desafio-seguinte" hidden>Seguinte →</button>
+                    </div>
+                    <div id="desafio-fim" hidden>
+                        <h3>✅ Desafio feito!</h3>
+                        <p class="texto-suave" id="desafio-resultado"></p>
+                        <a href="exercicios.html" class="botao botao-contorno botao-pequeno">Continuar a praticar</a>
+                    </div>
+                    <noscript><p class="aviso">O desafio diário precisa de JavaScript.</p></noscript>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== O TEU PROGRESSO (só aparece se já tiveres feito exercícios) ========== -->
+        <section class="secao secao-curta" id="seccao-progresso" hidden>
+            <div class="container">
+                <div class="percurso-intro">
+                    <div>
+                        <span class="sobretitulo">O teu progresso</span>
+                        <h2>Continua onde ficaste</h2>
+                        <p class="texto-suave" id="progresso-teste"></p>
+                    </div>
+                    <div class="grupo-botoes">
+                        <a href="exercicios.html" class="botao botao-primario botao-pequeno">Continuar os exercícios</a>
+                        <a href="../progresso.html" class="botao botao-contorno botao-pequeno">Ver conquistas</a>
+                    </div>
+                </div>
+                <div class="painel-progresso" id="painel-progresso"></div>
+            </div>
+        </section>
+
+        <!-- ========== PERCURSO DE EXERCÍCIOS ========== -->
+        <section class="secao secao-alt">
+            <div class="container duas-colunas">
+                <div>
+                    <span class="sobretitulo">Percurso de exercícios</span>
+                    <h2>Sobe de nível, exercício a exercício</h2>
+                    <p class="texto-suave">Cada nível tem rondas de 40 exercícios de alemão de 6 tipos — gramática, vocabulário, escrita, ordem das palavras e compreensão oral — com correção imediata, pistas e pontos. No fim de cada ronda há um teste: se passares, desbloqueias o nível seguinte; se não, recebes uma nova ronda de 40 exercícios.</p>
+                    <a href="exercicios.html" class="botao botao-primario">Começar os exercícios</a>
+                </div>
+                <div class="cartao">
+                    <ol class="percurso-passos">
+                        <li><strong>40 exercícios</strong> de 6 tipos, com correção e pistas</li>
+                        <li><strong>Teste final</strong> de 15 perguntas (passa com 11)</li>
+                        <li><strong>Passaste?</strong> Desbloqueias o nível seguinte</li>
+                        <li><strong>Chumbaste?</strong> Nova ronda de 40 exercícios</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PORQUÊ ========== -->
+        <section class="secao">
+            <div class="container grelha grelha-2">
+                <div class="cartao">
+                    <div class="cartao-icone">🌍</div>
+                    <h3>Porquê aprender alemão?</h3>
+                    <ul class="lista-pontos">
+                        <li>É a língua materna mais falada na União Europeia.</li>
+                        <li>A Alemanha, a Áustria e a Suíça oferecem boas oportunidades de estudo e de trabalho.</li>
+                        <li>Muitas universidades públicas alemãs não cobram propinas aos estudantes europeus.</li>
+                    </ul>
+                </div>
+                <div class="cartao">
+                    <div class="cartao-icone">⚠️</div>
+                    <h3>Cuidado com os falsos amigos</h3>
+                    <p class="texto-suave">Palavras parecidas com o português, mas com outro significado:</p>
+                    <ul class="lista-pontos">
+                        <li><strong class="falavel" lang="de">das Gift</strong> = o veneno (e não «a prenda»)</li>
+                        <li><strong class="falavel" lang="de">bekommen</strong> = receber (e não «tornar-se»)</li>
+                        <li><strong class="falavel" lang="de">also</strong> = portanto (e não «também»)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== COMO FUNCIONA ========== -->
+        <section class="secao secao-alt">
+            <div class="container centrado">
+                <span class="sobretitulo">Como funciona</span>
+                <h2>Três passos para ires mais longe</h2>
+                <p class="subtitulo-secao">Um percurso simples, pensado para te manter motivado do primeiro dia até ao exame.</p>
+                <div class="grelha grelha-3">
+                    <div class="passo">
+                        <div class="passo-numero">1</div>
+                        <h3>Descobre o teu nível</h3>
+                        <p class="texto-suave">Faz o teste de alemão e fica a saber por onde começar.</p>
+                    </div>
+                    <div class="passo">
+                        <div class="passo-numero">2</div>
+                        <h3>Pratica e sobe de nível</h3>
+                        <p class="texto-suave">Faz as rondas de exercícios e passa nos testes finais.</p>
+                    </div>
+                    <div class="passo">
+                        <div class="passo-numero">3</div>
+                        <h3>Faz o exame</h3>
+                        <p class="texto-suave">Prepara-te para o Goethe-Zertifikat e certifica o teu nível.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CHAMADA À AÇÃO ========== -->
+        <section class="secao">
+            <div class="container">
+                <div class="cta">
+                    <h2>Pronto para começar?</h2>
+                    <p>Faz o teste de nível de alemão. Demora menos de dez minutos e mostra-te exatamente por onde começar.</p>
+                    <a href="teste-nivel.html" class="botao">Começar o teste</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="teste-nivel.html" class="botao botao-primario botao-pequeno">Fazer o teste de alemão</a>
+                </div>
+                <div>
+                    <h4><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</h4>
+                    <ul>
+                        <li><a href="gramatica.html">Gramática</a></li>
+                        <li><a href="vocabulario.html">Vocabulário</a></li>
+                        <li><a href="compreensao.html">Compreensão</a></li>
+                        <li><a href="escrita-conversacao.html">Escrita e conversação</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="teste-nivel.html">Teste de nível</a></li>
+                        <li><a href="exercicios.html">Percurso de exercícios</a></li>
+                        <li><a href="exames.html">Preparação para exames</a></li>
+                        <li><a href="../index.html#linguas">Mudar de língua</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="../planos.html">Planos e preços</a></li>
+                        <li><a href="../conta.html">A minha conta</a></li>
+                        <li><a href="../progresso.html">O meu progresso</a></li>
+                        <li><a href="../sobre.html">Sobre o projeto</a></li>
+                        <li><a href="../sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="../sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Podcasts, vídeos e textos autênticos em espanhol, com exercícios.">
+    <meta name="theme-color" content="#1f3a5f">
+    <meta name="author" content="Diogo Miranda">
+
+    <!-- Pré-visualização quando o link é partilhado -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Plus Loin">
+    <meta property="og:title" content="Compreensão oral e escrita — Espanhol | Plus Loin">
+    <meta property="og:description" content="Podcasts, vídeos e textos autênticos em espanhol, com exercícios.">
+    <meta property="og:locale" content="pt_PT">
+    <title>Compreensão oral e escrita — Espanhol | Plus Loin</title>
+
+    <!-- Ícone do separador -->
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+
+    <!-- Tipos de letra -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Modo escuro: corre logo, antes de a página aparecer -->
+    <script src="../js/tema.js"></script>
+
+    <!-- JavaScript (defer = só corre depois de o HTML carregar) -->
+    <script src="../js/plano.js" defer></script>
+    <script src="../js/api.js" defer></script>
+    <script src="../js/main.js" defer></script>
+</head>
+<body data-lingua="espanhol" data-lingua-codigo="es" data-lingua-nome="Espanhol">
+
+    <!-- Atalho de acessibilidade para quem navega com o teclado -->
+    <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+    <!-- ========== CABEÇALHO ========== -->
+    <header class="cabecalho">
+        <div class="container">
+            <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+
+            <!-- Botão do modo escuro -->
+            <button type="button" class="tema-botao" id="tema-botao" aria-label="Ativar modo escuro">🌙</button>
+
+            <!-- Planos: passa a "Premium ativo" quando a conta é Premium (js/plano.js) -->
+            <a href="../planos.html" class="botao-premium" data-plano-botao aria-label="Planos e Premium" title="Planos e Premium">⭐ <span class="botao-premium-texto">Premium</span></a>
+
+            <!-- Conta: mostra as iniciais quando a sessão está iniciada (js/api.js) -->
+            <a href="../entrar.html" class="botao-conta" data-conta-botao aria-label="Entrar ou criar conta" title="Entrar ou criar conta">👤</a>
+
+            <!-- Seletor de língua -->
+            <details class="seletor-lingua">
+                <summary aria-label="Mudar de língua"><img src="../img/bandeiras/es.svg" alt="" class="bandeira seletor-bandeira" width="21" height="14"> <span class="seletor-nome">Espanhol</span></summary>
+                <div class="seletor-lista">
+                    <p class="seletor-titulo">Mudar de língua</p>
+                    <a href="../ingles/compreensao.html"><img src="../img/bandeiras/gb.svg" alt="" class="bandeira" width="21" height="14"> Inglês</a>
+                    <a href="../frances/compreensao.html"><img src="../img/bandeiras/fr.svg" alt="" class="bandeira" width="21" height="14"> Francês</a>
+                    <a href="../espanhol/compreensao.html" class="atual" aria-current="true"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a>
+                    <a href="../alemao/compreensao.html"><img src="../img/bandeiras/de.svg" alt="" class="bandeira" width="21" height="14"> Alemão</a>
+                    <a href="../italiano/compreensao.html"><img src="../img/bandeiras/it.svg" alt="" class="bandeira" width="21" height="14"> Italiano</a>
+                    <a href="../index.html" class="seletor-todas">← Ver todas as línguas</a>
+                </div>
+            </details>
+
+            <!-- Menu móvel -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="teste-nivel.html">Teste de nível</a>
+                <a href="exercicios.html">Exercícios</a>
+                <a href="gramatica.html">Gramática</a>
+                <a href="vocabulario.html">Vocabulário</a>
+                <a href="compreensao.html" class="ativo" aria-current="page">Compreensão</a>
+                <a href="escrita-conversacao.html">Escrita e oral</a>
+                <a href="exames.html">Exames</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- ========== CABEÇALHO DA PÁGINA ========== -->
+        <section class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Estás aqui"><a href="../index.html">Línguas</a> <span>/</span> <a href="index.html"><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</a> <span>/</span> Compreensão oral e escrita</nav>
+                <h1>Compreensão oral e escrita</h1>
+                <p>Podcasts, vídeos e textos autênticos em espanhol, com exercícios.</p>
+            </div>
+        </section>
+
+        <!-- ========== COMPREENSÃO ORAL ========== -->
+        <section class="secao">
+            <div class="container">
+                <span class="sobretitulo">Compreensão oral</span>
+                <h2>Podcasts e vídeos recomendados</h2>
+                <p class="subtitulo-secao">Fontes gratuitas e fiáveis em espanhol, criadas para falantes nativos ou para estudantes. Os links abrem num novo separador.</p>
+
+                <div class="grelha grelha-3">
+                    <article class="cartao">
+                        <p class="recurso-tipo">🎙️ Podcast</p>
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span> <span class="etiqueta etiqueta-c2">C2</span>
+                        </div>
+                        <h3 lang="es">Radio Ambulante</h3>
+                        <p class="recurso-fonte">NPR</p>
+                        <p class="texto-suave">Crónicas sobre a América Latina contadas em espanhol nativo, com transcrições.</p>
+                        <a href="https://radioambulante.org" class="cartao-link link-externo" target="_blank" rel="noopener">Ouvir o Radio Ambulante</a>
+                    </article>
+                    <article class="cartao">
+                        <p class="recurso-tipo">📝 Textos</p>
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b1">B1</span> <span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span>
+                        </div>
+                        <h3 lang="es">Centro Virtual Cervantes</h3>
+                        <p class="recurso-fonte">Instituto Cervantes</p>
+                        <p class="texto-suave">Textos, atividades e materiais de referência sobre língua e cultura hispânicas.</p>
+                        <a href="https://cvc.cervantes.es" class="cartao-link link-externo" target="_blank" rel="noopener">Explorar o CVC</a>
+                    </article>
+                    <article class="cartao">
+                        <p class="recurso-tipo">📺 Televisão</p>
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b2">B2</span> <span class="etiqueta etiqueta-c1">C1</span> <span class="etiqueta etiqueta-c2">C2</span>
+                        </div>
+                        <h3 lang="es">RTVE Play</h3>
+                        <p class="recurso-fonte">Radiotelevisión Española</p>
+                        <p class="texto-suave">Séries, documentários e programas de rádio da televisão pública espanhola.</p>
+                        <a href="https://www.rtve.es/play/" class="cartao-link link-externo" target="_blank" rel="noopener">Ver na RTVE</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== COMPREENSÃO ESCRITA (um texto por nível) ========== -->
+        <section class="secao secao-alt" id="leitura">
+            <div class="container">
+                <span class="sobretitulo">Compreensão escrita</span>
+                <h2>Lê e responde</h2>
+                <p class="subtitulo-secao">Um texto autêntico em espanhol para cada nível, com perguntas. Escolhe o teu nível.</p>
+
+                <div class="separadores" role="tablist" aria-label="Escolher o nível do texto">
+                    <button type="button" class="separador ativo" role="tab" aria-selected="true" aria-controls="texto-b1" id="sep-b1"><span class="etiqueta etiqueta-b1">B1</span> <span>Mi primer mes en Valencia</span></button>
+                    <button type="button" class="separador" role="tab" aria-selected="false" aria-controls="texto-b2" id="sep-b2"><span class="etiqueta etiqueta-b2">B2</span> <span>Ciudades con menos coches</span></button>
+                    <button type="button" class="separador" role="tab" aria-selected="false" aria-controls="texto-c1" id="sep-c1"><span class="etiqueta etiqueta-c1">C1</span> <span>Elogio del viaje lento</span> <span class="sep-premium" data-so-gratuito title="Premium">⭐</span></button>
+                    <button type="button" class="separador" role="tab" aria-selected="false" aria-controls="texto-c2" id="sep-c2"><span class="etiqueta etiqueta-c2">C2</span> <span>Elogio del aburrimiento</span> <span class="sep-premium" data-so-gratuito title="Premium">⭐</span></button>
+                </div>
+
+                <div class="painel-texto duas-colunas alinhar-topo" id="texto-b1" role="tabpanel" aria-labelledby="sep-b1">
+                    <article class="cartao texto-leitura" lang="es" id="texto-leitura-b1">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b1">B1</span>
+                            <span class="etiqueta etiqueta-clara">Blogue</span>
+                        </div>
+                        <h3>Mi primer mes en Valencia</h3>
+                        <button type="button" class="botao botao-contorno botao-pequeno botao-ouvir-texto" data-ouvir-alvo="texto-leitura-b1" lang="pt-PT" hidden>🔊 Ouvir o texto</button>
+                            <p>El mes pasado me mudé a Valencia por un nuevo trabajo. Al principio todo era difícil: no conocía a nadie, hacía mucho calor y me perdía cada vez que cogía el autobús. Vivía en un piso pequeño con dos compañeros, pero trabajaban de noche, así que casi nunca nos veíamos.</p>
+                            <p>Las cosas mejoraron cuando me apunté a un club de corredores. Todos los sábados por la mañana corremos junto al mar y después desayunamos juntos. Ahora tengo buenos amigos y conozco mucho mejor la ciudad. Todavía echo de menos a mi familia, pero me alegro de haber venido.</p>
+                    </article>
+                        <div class="cartao quiz">
+                            <h3>Escolhe a opção correta</h3>
+                            <ol class="quiz-lista" lang="es">
+                                <li class="item" data-certa="Por un nuevo trabajo">
+                                    <p class="item-frase">¿Por qué se mudó el autor a Valencia?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-B1-0" value="Por un nuevo trabajo"> <span>Por un nuevo trabajo</span></label><label><input type="radio" name="leitura-B1-0" value="Para estudiar"> <span>Para estudiar</span></label><label><input type="radio" name="leitura-B1-0" value="Para estar cerca de su familia"> <span>Para estar cerca de su familia</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Trabajaban de noche">
+                                    <p class="item-frase">¿Por qué casi nunca veía a sus compañeros de piso?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-B1-1" value="Estaban de vacaciones"> <span>Estaban de vacaciones</span></label><label><input type="radio" name="leitura-B1-1" value="Trabajaban de noche"> <span>Trabajaban de noche</span></label><label><input type="radio" name="leitura-B1-1" value="No le caían bien"> <span>No le caían bien</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Apuntarse a un club de corredores">
+                                    <p class="item-frase">¿Qué le ayudó más?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-B1-2" value="Coger el autobús"> <span>Coger el autobús</span></label><label><input type="radio" name="leitura-B1-2" value="Apuntarse a un club de corredores"> <span>Apuntarse a un club de corredores</span></label><label><input type="radio" name="leitura-B1-2" value="Cambiarse de piso"> <span>Cambiarse de piso</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Contento con su decisión">
+                                    <p class="item-frase">¿Cómo se siente ahora?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-B1-3" value="Contento con su decisión"> <span>Contento con su decisión</span></label><label><input type="radio" name="leitura-B1-3" value="Con ganas de volver a casa"> <span>Con ganas de volver a casa</span></label><label><input type="radio" name="leitura-B1-3" value="Aburrido de la ciudad"> <span>Aburrido de la ciudad</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                            </ol>
+                            <div class="grupo-botoes">
+                                <button type="button" class="botao botao-primario botao-pequeno" data-quiz="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno botao-pequeno" data-quiz="repetir">↺ Repetir</button>
+                            </div>
+                            <p class="ficha-resultado" data-quiz-resultado hidden></p>
+                        </div>
+                </div>
+
+                <div class="painel-texto duas-colunas alinhar-topo" id="texto-b2" role="tabpanel" aria-labelledby="sep-b2" hidden>
+                    <article class="cartao texto-leitura" lang="es" id="texto-leitura-b2">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-b2">B2</span>
+                            <span class="etiqueta etiqueta-clara">Artigo</span>
+                        </div>
+                        <h3>Ciudades con menos coches</h3>
+                        <button type="button" class="botao botao-contorno botao-pequeno botao-ouvir-texto" data-ouvir-alvo="texto-leitura-b2" lang="pt-PT" hidden>🔊 Ouvir o texto</button>
+                            <p>En los últimos años, muchas ciudades españolas han apostado por reducir el tráfico en el centro. Madrid y Barcelona, por ejemplo, han creado zonas de bajas emisiones en las que los coches más contaminantes no pueden circular.</p>
+                            <p>Los defensores de estas medidas afirman que mejoran la calidad del aire y la salud de los vecinos. Sin embargo, algunos comerciantes temen perder clientes y piden más aparcamientos y un transporte público más eficaz.</p>
+                    </article>
+                        <div class="cartao">
+                            <h3>Perguntas de resposta aberta</h3>
+                            <p class="ficha-instrucao">Responde por escrito em espanhol e depois compara com as respostas.</p>
+                            <ul class="lista-pontos" lang="es">
+                                <li>1. ¿Qué han hecho muchas ciudades españolas?</li>
+                                <li>2. ¿Qué vehículos no pueden circular en las zonas de bajas emisiones?</li>
+                                <li>3. Busca en el texto una palabra que signifique «habitantes de un barrio».</li>
+                                <li>4. ¿Qué piden algunos comerciantes?</li>
+                            </ul>
+                            <details class="resposta">
+                                <summary>Ver respostas</summary>
+                                <p lang="es">1. Han apostado por reducir el tráfico en el centro.<br>2. Los coches más contaminantes.<br>3. Vecinos.<br>4. Más aparcamientos y un transporte público más eficaz.</p>
+                            </details>
+                        </div>
+                </div>
+
+                <div class="painel-texto duas-colunas alinhar-topo" id="texto-c1" role="tabpanel" aria-labelledby="sep-c1" hidden data-premium="Texto de nível C1 e exercícios">
+                    <article class="cartao texto-leitura" lang="es" id="texto-leitura-c1">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-c1">C1</span>
+                            <span class="etiqueta etiqueta-clara">Artigo de opinião</span>
+                        </div>
+                        <h3>Elogio del viaje lento</h3>
+                        <button type="button" class="botao botao-contorno botao-pequeno botao-ouvir-texto" data-ouvir-alvo="texto-leitura-c1" lang="pt-PT" hidden>🔊 Ouvir o texto</button>
+                            <p>Durante décadas, las vacaciones ideales consistían en ver el mayor número posible de lugares en el menor tiempo posible. Los vuelos baratos permitían pasar un fin de semana en tres capitales distintas, tachando monumentos como si fueran productos de una lista de la compra. Sin embargo, cada vez más viajeros cuestionan este modelo, que los deja agotados en lugar de inspirados.</p>
+                            <p>El viaje lento propone lo contrario: quedarse más tiempo en un mismo lugar, desplazarse en tren o en autobús y conocer una región a través de su gente y no de sus postales. Sus defensores aseguran que esta forma de viajar es más enriquecedora y, además, más respetuosa con el medio ambiente. Sus críticos, en cambio, señalan que pocos trabajadores pueden permitirse unas vacaciones largas, lo que convierte el viaje lento en una especie de privilegio.</p>
+                    </article>
+                        <div class="cartao quiz">
+                            <h3>Escolhe a opção correta</h3>
+                            <ol class="quiz-lista" lang="es">
+                                <li class="item" data-certa="En ver muchos lugares rápidamente">
+                                    <p class="item-frase">Según el texto, ¿en qué consistían las vacaciones ideales?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C1-0" value="En ver muchos lugares rápidamente"> <span>En ver muchos lugares rápidamente</span></label><label><input type="radio" name="leitura-C1-0" value="En quedarse en casa"> <span>En quedarse en casa</span></label><label><input type="radio" name="leitura-C1-0" value="En viajar solo en tren"> <span>En viajar solo en tren</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Agotados">
+                                    <p class="item-frase">¿Cómo se sienten algunos viajeros con ese modelo?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C1-1" value="Inspirados"> <span>Inspirados</span></label><label><input type="radio" name="leitura-C1-1" value="Agotados"> <span>Agotados</span></label><label><input type="radio" name="leitura-C1-1" value="Indiferentes"> <span>Indiferentes</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Tomar varios vuelos baratos">
+                                    <p class="item-frase">¿Cuál de estos elementos NO forma parte del viaje lento?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C1-2" value="Quedarse más tiempo en un lugar"> <span>Quedarse más tiempo en un lugar</span></label><label><input type="radio" name="leitura-C1-2" value="Viajar en tren o en autobús"> <span>Viajar en tren o en autobús</span></label><label><input type="radio" name="leitura-C1-2" value="Tomar varios vuelos baratos"> <span>Tomar varios vuelos baratos</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="No todo el mundo puede tomarse vacaciones largas">
+                                    <p class="item-frase">¿Cuál es la principal crítica?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C1-3" value="Contamina más"> <span>Contamina más</span></label><label><input type="radio" name="leitura-C1-3" value="No todo el mundo puede tomarse vacaciones largas"> <span>No todo el mundo puede tomarse vacaciones largas</span></label><label><input type="radio" name="leitura-C1-3" value="Es aburrido"> <span>Es aburrido</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                            </ol>
+                            <div class="grupo-botoes">
+                                <button type="button" class="botao botao-primario botao-pequeno" data-quiz="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno botao-pequeno" data-quiz="repetir">↺ Repetir</button>
+                            </div>
+                            <p class="ficha-resultado" data-quiz-resultado hidden></p>
+                        </div>
+                </div>
+
+                <div class="painel-texto duas-colunas alinhar-topo" id="texto-c2" role="tabpanel" aria-labelledby="sep-c2" hidden data-premium="Texto de nível C2 e exercícios">
+                    <article class="cartao texto-leitura" lang="es" id="texto-leitura-c2">
+                        <div class="recurso-meta">
+                            <span class="etiqueta etiqueta-c2">C2</span>
+                            <span class="etiqueta etiqueta-clara">Ensaio</span>
+                        </div>
+                        <h3>Elogio del aburrimiento</h3>
+                        <button type="button" class="botao botao-contorno botao-pequeno botao-ouvir-texto" data-ouvir-alvo="texto-leitura-c2" lang="pt-PT" hidden>🔊 Ouvir o texto</button>
+                            <p>Nos hemos vuelto extraordinariamente intolerantes al aburrimiento. En cuanto una cola avanza despacio o una conversación decae, echamos mano del móvil y llenamos cada segundo de inactividad con un torrente de notificaciones. No es de extrañar, por tanto, que el aburrimiento se haya ganado la fama de algo que hay que erradicar, síntoma de tiempo perdido más que experiencia digna de vivirse.</p>
+                            <p>Y, sin embargo, varios psicólogos sostienen que el aburrimiento dista mucho de ser inútil. Lejos de ser un vacío, funciona como una señal de que lo que estamos haciendo ya no nos satisface y nos empuja hacia nuevas metas. Algunos estudios incluso apuntan a que las personas a las que se permite aburrirse tienen después ideas más originales. Si así fuera, nuestra huida constante del aburrimiento podría estar costándonos más de lo que creemos.</p>
+                    </article>
+                        <div class="cartao quiz">
+                            <h3>Escolhe a opção correta</h3>
+                            <ol class="quiz-lista" lang="es">
+                                <li class="item" data-certa="Echamos mano del móvil">
+                                    <p class="item-frase">Según el autor, ¿qué hacemos en cuanto tenemos un momento libre?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C2-0" value="Hablamos con desconocidos"> <span>Hablamos con desconocidos</span></label><label><input type="radio" name="leitura-C2-0" value="Echamos mano del móvil"> <span>Echamos mano del móvil</span></label><label><input type="radio" name="leitura-C2-0" value="Leemos un libro"> <span>Leemos un libro</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Como algo que hay que eliminar">
+                                    <p class="item-frase">¿Cómo se percibe normalmente el aburrimiento?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C2-1" value="Como algo que hay que eliminar"> <span>Como algo que hay que eliminar</span></label><label><input type="radio" name="leitura-C2-1" value="Como una experiencia útil"> <span>Como una experiencia útil</span></label><label><input type="radio" name="leitura-C2-1" value="Como una señal de inteligencia"> <span>Como una señal de inteligencia</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="indica que necesitamos algo nuevo">
+                                    <p class="item-frase">Según algunos psicólogos, el aburrimiento…</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C2-2" value="no sirve para nada"> <span>no sirve para nada</span></label><label><input type="radio" name="leitura-C2-2" value="indica que necesitamos algo nuevo"> <span>indica que necesitamos algo nuevo</span></label><label><input type="radio" name="leitura-C2-2" value="nos vuelve menos creativos"> <span>nos vuelve menos creativos</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                                <li class="item" data-certa="Huir del aburrimiento puede tener un coste oculto">
+                                    <p class="item-frase">¿Cuál es la idea final del autor?</p>
+                                    <div class="item-opcoes"><label><input type="radio" name="leitura-C2-3" value="Huir del aburrimiento puede tener un coste oculto"> <span>Huir del aburrimiento puede tener un coste oculto</span></label><label><input type="radio" name="leitura-C2-3" value="Hay que prohibir los móviles"> <span>Hay que prohibir los móviles</span></label><label><input type="radio" name="leitura-C2-3" value="El aburrimiento es peligroso"> <span>El aburrimiento es peligroso</span></label></div>
+                                    <p class="item-correcao" hidden></p>
+                                </li>
+                            </ol>
+                            <div class="grupo-botoes">
+                                <button type="button" class="botao botao-primario botao-pequeno" data-quiz="corrigir">✔ Corrigir</button>
+                                <button type="button" class="botao botao-contorno botao-pequeno" data-quiz="repetir">↺ Repetir</button>
+                            </div>
+                            <p class="ficha-resultado" data-quiz-resultado hidden></p>
+                        </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========== ESTRATÉGIAS ========== -->
+        <section class="secao">
+            <div class="container centrado">
+                <span class="sobretitulo">Estratégias</span>
+                <h2>Como compreender melhor</h2>
+                <p class="subtitulo-secao">Não precisas de perceber todas as palavras para compreender um texto ou uma conversa.</p>
+                <div class="grelha grelha-3">
+                    <div class="passo">
+                        <div class="passo-numero">1</div>
+                        <h3>Antecipa o tema</h3>
+                        <p class="texto-suave">Lê o título e pensa no vocabulário que poderá aparecer.</p>
+                    </div>
+                    <div class="passo">
+                        <div class="passo-numero">2</div>
+                        <h3>Procura a ideia geral</h3>
+                        <p class="texto-suave">Na primeira leitura ou audição, foca-te apenas no essencial.</p>
+                    </div>
+                    <div class="passo">
+                        <div class="passo-numero">3</div>
+                        <h3>Deduz pelo contexto</h3>
+                        <p class="texto-suave">Usa as palavras à volta para adivinhar o significado das desconhecidas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grelha">
+                <div>
+                    <a href="../index.html" class="logo" aria-label="Plus Loin — escolher língua">
+                <span class="logo-marca">PL</span>
+                <span>Plus<span class="logo-destaque"> Loin</span></span>
+            </a>
+                    <p>Aprende línguas para além do básico. Do nível B1 ao C2, segundo o Quadro Europeu Comum de Referência para as Línguas.</p>
+                    <a href="teste-nivel.html" class="botao botao-primario botao-pequeno">Fazer o teste de espanhol</a>
+                </div>
+                <div>
+                    <h4><img src="../img/bandeiras/es.svg" alt="" class="bandeira" width="21" height="14"> Espanhol</h4>
+                    <ul>
+                        <li><a href="gramatica.html">Gramática</a></li>
+                        <li><a href="vocabulario.html">Vocabulário</a></li>
+                        <li><a href="compreensao.html">Compreensão</a></li>
+                        <li><a href="escrita-conversacao.html">Escrita e conversação</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Começar</h4>
+                    <ul>
+                        <li><a href="teste-nivel.html">Teste de nível</a></li>
+                        <li><a href="exercicios.html">Percurso de exercícios</a></li>
+                        <li><a href="exames.html">Preparação para exames</a></li>
+                        <li><a href="../index.html#linguas">Mudar de língua</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plus Loin</h4>
+                    <ul>
+                        <li><a href="../planos.html">Planos e preços</a></li>
+                        <li><a href="../conta.html">A minha conta</a></li>
+                        <li><a href="../progresso.html">O meu progresso</a></li>
+                        <li><a href="../sobre.html">Sobre o projeto</a></li>
+                        <li><a href="../sobre.html#creditos">Créditos e fontes</a></li>
+                        <li><a href="../sobre.html#privacidade">Privacidade</a></li>
+                        <li><a href="https://www.coe.int/en/web/common-european-framework-reference-languages" target="_blank" rel="noopener">O que é o QECR?</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-fundo">
+                <p>&copy; <span id="ano">2026</span> Plus Loin · Trabalho final de <strong>Diogo Miranda</strong> · Escola Cidadela</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
